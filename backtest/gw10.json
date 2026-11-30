@@ -2,7 +2,7 @@
   "evaluation_version": "2.0-component-diagnostics",
   "gw": 10,
   "frozen_at": "2026-10-31T14:53:06.228633Z",
-  "evaluated_at": "2026-11-30T10:31:29.792241Z",
+  "evaluated_at": "2026-11-30T23:38:55.566008Z",
   "model_version": "3.8-availability-recovery-set-piece-projection",
   "decision_layer_version": "4.6-input-quality-threshold",
   "decision": "BANK",
@@ -219,5 +219,23 @@
       "expected_to_play_but_zero": false
     }
   ],
-  "three_gw_transfer": null
+  "three_gw_transfer": {
+    "actual_pair_gain": 14,
+    "pairs": [
+      {
+        "out": "João Pedro",
+        "in": "Kostoulas",
+        "out_points": 0,
+        "in_points": 3,
+        "delta": 3
+      },
+      {
+        "out": "Tzolis",
+        "in": "Groß",
+        "out_points": 5,
+        "in_points": 16,
+        "delta": 11
+      }
+    ]
+  }
 }
