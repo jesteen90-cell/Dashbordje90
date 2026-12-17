@@ -317,6 +317,32 @@
       "prev_points": 0.0
     },
     {
+      "id": 165,
+      "name": "João Pedro",
+      "team": "Chelsea",
+      "v3_score": 2.979,
+      "v4_score": 3.4981,
+      "v41_score": 3.5268,
+      "elite_prior": 0.7987,
+      "haul_bonus": 0.0287,
+      "haul_probabilities": {
+        "goal_lambda": 0.2037,
+        "assist_lambda": 0.0951,
+        "p_goal_1": 0.1843,
+        "p_goal_2": 0.0181,
+        "p_goal_3": 0.0012,
+        "p_multi_return": 0.0367,
+        "p10": 0.0216,
+        "p15": 0.0078,
+        "history_weight": 0.5802
+      },
+      "xp": 2.4,
+      "ceiling": 6.24,
+      "expected_minutes": 32.0,
+      "prev_minutes": 2658.0,
+      "prev_points": 177.0
+    },
+    {
       "id": 277,
       "name": "Egan",
       "team": "Hull City",
@@ -341,32 +367,6 @@
       "expected_minutes": 70.0,
       "prev_minutes": 482.0,
       "prev_points": 1.0
-    },
-    {
-      "id": 557,
-      "name": "Tzolis",
-      "team": "Arsenal",
-      "v3_score": 2.862,
-      "v4_score": 3.1306,
-      "v41_score": 3.1371,
-      "elite_prior": 0.4132,
-      "haul_bonus": 0.0066,
-      "haul_probabilities": {
-        "goal_lambda": 0.0228,
-        "assist_lambda": 0.1443,
-        "p_goal_1": 0.0226,
-        "p_goal_2": 0.0003,
-        "p_goal_3": 0.0,
-        "p_multi_return": 0.0125,
-        "p10": 0.0061,
-        "p15": 0.0001,
-        "history_weight": 0.5136
-      },
-      "xp": 2.38,
-      "ceiling": 5.63,
-      "expected_minutes": 44.0,
-      "prev_minutes": 326.0,
-      "prev_points": 16.0
     }
   ],
   "guardrail": "Historical prior is bounded and fades as current-season evidence grows; production promotion still requires frozen regret evidence."
