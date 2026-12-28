@@ -5,17 +5,22 @@
   "recommendation": "wildcard",
   "confidence": "HIGH",
   "scores": {
-    "wildcard": 21.34,
+    "wildcard": 21.54,
     "free_hit": 0.0,
     "bench_boost": 0.42,
-    "triple_captain": 0.53
+    "triple_captain": 0.94
   },
   "tc_decision": "HOLD",
   "chip_roadmap": [
     {
       "gw": 18,
       "chip": "wildcard",
-      "score": 21.34
+      "score": 21.54
+    },
+    {
+      "gw": 19,
+      "chip": "triple_captain",
+      "score": 0.94
     }
   ],
   "collisions": [
@@ -28,12 +33,12 @@
     }
   ],
   "evidence": {
-    "current_xi_xp": 45.52,
-    "bench_xp": 5.99,
-    "bench_reliable_xp": 5.0,
+    "current_xi_xp": 46.35,
+    "bench_xp": 5.97,
+    "bench_reliable_xp": 4.99,
     "best_captain": "Haaland",
-    "best_captain_xp": 6.77,
-    "captain_gap": 1.03,
+    "best_captain_xp": 7.02,
+    "captain_gap": 1.47,
     "tc_half": 1,
     "tc_cutoff_gw": 19,
     "tc_rounds_left": 1,
@@ -45,7 +50,7 @@
       },
       {
         "gw": 18,
-        "xp": 6.77,
+        "xp": 7.02,
         "name": "Haaland"
       }
     ],
@@ -54,11 +59,11 @@
       "xp": 7.15,
       "name": "Haaland"
     },
-    "tc_opportunity_cost": 0.38,
-    "tc_reservation_cost": 0.17,
+    "tc_opportunity_cost": 0.13,
+    "tc_reservation_cost": 0.06,
     "tc_expiry_pressure": 0.875,
-    "tc_terminal_bonus": 0.3,
-    "optimizer_weighted_gain": 24.79,
+    "tc_terminal_bonus": 0.4,
+    "optimizer_weighted_gain": 24.99,
     "planned_changes": 2,
     "free_hit_candidate_gw": 18,
     "bench_boost_candidate_gw": 20,
@@ -67,31 +72,31 @@
     "round_diagnostics": [
       {
         "gw": 18,
-        "xi_xp": 45.52,
-        "captain_xp": 6.77,
-        "blank_stress": 4.6,
+        "xi_xp": 46.34,
+        "captain_xp": 7.02,
+        "blank_stress": 4.28,
         "double_upside": 0
       },
       {
         "gw": 19,
-        "xi_xp": 52.15,
+        "xi_xp": 52.02,
         "captain_xp": 7.15,
         "blank_stress": 0,
-        "double_upside": 2.02
+        "double_upside": 1.4
       },
       {
         "gw": 20,
-        "xi_xp": 52.5,
-        "captain_xp": 6.22,
+        "xi_xp": 52.54,
+        "captain_xp": 5.99,
         "blank_stress": 0,
-        "double_upside": 2.38
+        "double_upside": 1.92
       },
       {
         "gw": 21,
-        "xi_xp": 50.33,
-        "captain_xp": 7.56,
+        "xi_xp": 51.59,
+        "captain_xp": 7.62,
         "blank_stress": 0,
-        "double_upside": 0.2
+        "double_upside": 0.97
       }
     ],
     "exact_fixture_diagnostics": [
