@@ -1,17 +1,17 @@
 {
   "version": "1.1-backtest-ready",
-  "gw": 18,
+  "gw": 19,
   "gws": [
-    18,
     19,
     20,
-    21
+    21,
+    22
   ],
   "weights": {
-    "18": 1.0,
-    "19": 0.9,
-    "20": 0.75,
-    "21": 0.6
+    "19": 1.0,
+    "20": 0.9,
+    "21": 0.75,
+    "22": 0.6
   },
   "current_squad_ids": [
     496,
@@ -30,31 +30,11 @@
     290,
     173
   ],
-  "current_horizon_value": 153.226,
+  "current_horizon_value": 144.857,
   "current_captains": [
     {
-      "gw": 18,
-      "weighted_value": 48.39,
-      "xi_ids": [
-        496,
-        4,
-        8,
-        418,
-        277,
-        173,
-        426,
-        428,
-        290,
-        411,
-        165
-      ],
-      "captain_id": 411,
-      "captain": "Haaland",
-      "captain_xp": 7.019
-    },
-    {
       "gw": 19,
-      "weighted_value": 41.915,
+      "weighted_value": 44.863,
       "xi_ids": [
         496,
         4,
@@ -63,18 +43,18 @@
         173,
         426,
         557,
-        428,
         290,
         411,
-        165
+        165,
+        569
       ],
       "captain_id": 411,
       "captain": "Haaland",
-      "captain_xp": 7.149
+      "captain_xp": 6.913
     },
     {
       "gw": 20,
-      "weighted_value": 34.001,
+      "weighted_value": 39.046,
       "xi_ids": [
         496,
         4,
@@ -83,18 +63,18 @@
         277,
         173,
         426,
-        428,
+        557,
         290,
         411,
         165
       ],
       "captain_id": 411,
       "captain": "Haaland",
-      "captain_xp": 5.986
+      "captain_xp": 5.804
     },
     {
       "gw": 21,
-      "weighted_value": 28.92,
+      "weighted_value": 34.653,
       "xi_ids": [
         496,
         4,
@@ -110,7 +90,27 @@
       ],
       "captain_id": 411,
       "captain": "Haaland",
-      "captain_xp": 7.623
+      "captain_xp": 7.365
+    },
+    {
+      "gw": 22,
+      "weighted_value": 26.295,
+      "xi_ids": [
+        496,
+        4,
+        8,
+        418,
+        277,
+        173,
+        426,
+        428,
+        290,
+        411,
+        165
+      ],
+      "captain_id": 411,
+      "captain": "Haaland",
+      "captain_xp": 5.804
     }
   ],
   "best_premium_forward": null,
@@ -118,8 +118,8 @@
     "structure": "premium_midfielder",
     "premium": "Palmer",
     "premium_id": 154,
-    "support": "Barry",
-    "support_id": 249,
+    "support": "Kostoulas",
+    "support_id": 138,
     "out": [
       "Cunha",
       "João Pedro"
@@ -143,36 +143,16 @@
       290,
       173,
       154,
-      249
+      138
     ],
-    "cost": 152,
-    "bank_after": 2,
-    "horizon_value": 162.889,
-    "delta_vs_current": 9.663,
+    "cost": 149,
+    "bank_after": 5,
+    "horizon_value": 155.699,
+    "delta_vs_current": 10.842,
     "captains": [
       {
-        "gw": 18,
-        "weighted_value": 51.947,
-        "xi_ids": [
-          496,
-          4,
-          8,
-          418,
-          277,
-          173,
-          426,
-          290,
-          154,
-          411,
-          249
-        ],
-        "captain_id": 411,
-        "captain": "Haaland",
-        "captain_xp": 7.019
-      },
-      {
         "gw": 19,
-        "weighted_value": 44.428,
+        "weighted_value": 48.927,
         "xi_ids": [
           496,
           4,
@@ -184,35 +164,35 @@
           290,
           154,
           411,
-          249
+          138
         ],
         "captain_id": 411,
         "captain": "Haaland",
-        "captain_xp": 7.149
+        "captain_xp": 6.913
       },
       {
         "gw": 20,
-        "weighted_value": 35.946,
+        "weighted_value": 42.263,
         "xi_ids": [
           496,
           4,
           8,
-          418,
           277,
           173,
           426,
+          557,
           290,
           154,
           411,
-          249
+          138
         ],
         "captain_id": 411,
         "captain": "Haaland",
-        "captain_xp": 5.986
+        "captain_xp": 5.804
       },
       {
         "gw": 21,
-        "weighted_value": 30.569,
+        "weighted_value": 36.807,
         "xi_ids": [
           496,
           4,
@@ -224,134 +204,36 @@
           290,
           154,
           411,
-          249
+          138
         ],
         "captain_id": 411,
         "captain": "Haaland",
-        "captain_xp": 7.623
+        "captain_xp": 7.365
+      },
+      {
+        "gw": 22,
+        "weighted_value": 27.702,
+        "xi_ids": [
+          496,
+          4,
+          8,
+          418,
+          277,
+          173,
+          426,
+          290,
+          154,
+          411,
+          138
+        ],
+        "captain_id": 411,
+        "captain": "Haaland",
+        "captain_xp": 5.804
       }
     ]
   },
   "verdict": "premium_midfielder",
   "scenarios": [
-    {
-      "structure": "premium_midfielder",
-      "premium": "Palmer",
-      "premium_id": 154,
-      "support": "Barry",
-      "support_id": 249,
-      "out": [
-        "Cunha",
-        "João Pedro"
-      ],
-      "out_ids": [
-        428,
-        165
-      ],
-      "squad_ids": [
-        496,
-        4,
-        8,
-        418,
-        277,
-        426,
-        557,
-        488,
-        411,
-        569,
-        497,
-        290,
-        173,
-        154,
-        249
-      ],
-      "cost": 152,
-      "bank_after": 2,
-      "horizon_value": 162.889,
-      "delta_vs_current": 9.663,
-      "captains": [
-        {
-          "gw": 18,
-          "weighted_value": 51.947,
-          "xi_ids": [
-            496,
-            4,
-            8,
-            418,
-            277,
-            173,
-            426,
-            290,
-            154,
-            411,
-            249
-          ],
-          "captain_id": 411,
-          "captain": "Haaland",
-          "captain_xp": 7.019
-        },
-        {
-          "gw": 19,
-          "weighted_value": 44.428,
-          "xi_ids": [
-            496,
-            4,
-            8,
-            277,
-            173,
-            426,
-            557,
-            290,
-            154,
-            411,
-            249
-          ],
-          "captain_id": 411,
-          "captain": "Haaland",
-          "captain_xp": 7.149
-        },
-        {
-          "gw": 20,
-          "weighted_value": 35.946,
-          "xi_ids": [
-            496,
-            4,
-            8,
-            418,
-            277,
-            173,
-            426,
-            290,
-            154,
-            411,
-            249
-          ],
-          "captain_id": 411,
-          "captain": "Haaland",
-          "captain_xp": 5.986
-        },
-        {
-          "gw": 21,
-          "weighted_value": 30.569,
-          "xi_ids": [
-            496,
-            4,
-            8,
-            418,
-            277,
-            173,
-            426,
-            290,
-            154,
-            411,
-            249
-          ],
-          "captain_id": 411,
-          "captain": "Haaland",
-          "captain_xp": 7.623
-        }
-      ]
-    },
     {
       "structure": "premium_midfielder",
       "premium": "Palmer",
@@ -385,32 +267,12 @@
       ],
       "cost": 149,
       "bank_after": 5,
-      "horizon_value": 162.306,
-      "delta_vs_current": 9.08,
+      "horizon_value": 155.699,
+      "delta_vs_current": 10.842,
       "captains": [
         {
-          "gw": 18,
-          "weighted_value": 51.116,
-          "xi_ids": [
-            496,
-            4,
-            8,
-            418,
-            277,
-            173,
-            426,
-            290,
-            154,
-            411,
-            138
-          ],
-          "captain_id": 411,
-          "captain": "Haaland",
-          "captain_xp": 7.019
-        },
-        {
           "gw": 19,
-          "weighted_value": 45.021,
+          "weighted_value": 48.927,
           "xi_ids": [
             496,
             4,
@@ -426,19 +288,19 @@
           ],
           "captain_id": 411,
           "captain": "Haaland",
-          "captain_xp": 7.149
+          "captain_xp": 6.913
         },
         {
           "gw": 20,
-          "weighted_value": 36.007,
+          "weighted_value": 42.263,
           "xi_ids": [
             496,
             4,
             8,
-            418,
             277,
             173,
             426,
+            557,
             290,
             154,
             411,
@@ -446,11 +308,11 @@
           ],
           "captain_id": 411,
           "captain": "Haaland",
-          "captain_xp": 5.986
+          "captain_xp": 5.804
         },
         {
           "gw": 21,
-          "weighted_value": 30.163,
+          "weighted_value": 36.807,
           "xi_ids": [
             496,
             4,
@@ -466,7 +328,27 @@
           ],
           "captain_id": 411,
           "captain": "Haaland",
-          "captain_xp": 7.623
+          "captain_xp": 7.365
+        },
+        {
+          "gw": 22,
+          "weighted_value": 27.702,
+          "xi_ids": [
+            496,
+            4,
+            8,
+            418,
+            277,
+            173,
+            426,
+            290,
+            154,
+            411,
+            138
+          ],
+          "captain_id": 411,
+          "captain": "Haaland",
+          "captain_xp": 5.804
         }
       ]
     },
@@ -474,15 +356,15 @@
       "structure": "premium_midfielder",
       "premium": "Palmer",
       "premium_id": 154,
-      "support": "N.Jackson",
-      "support_id": 166,
+      "support": "Barry",
+      "support_id": 249,
       "out": [
-        "B.Fernandes",
-        "Gonzalo"
+        "Cunha",
+        "João Pedro"
       ],
       "out_ids": [
-        426,
-        569
+        428,
+        165
       ],
       "squad_ids": [
         496,
@@ -490,25 +372,65 @@
         8,
         418,
         277,
+        426,
         557,
         488,
         411,
-        165,
+        569,
         497,
-        428,
         290,
         173,
         154,
-        166
+        249
       ],
-      "cost": 165,
-      "bank_after": 7,
-      "horizon_value": 159.661,
-      "delta_vs_current": 6.435,
+      "cost": 152,
+      "bank_after": 2,
+      "horizon_value": 154.258,
+      "delta_vs_current": 9.4,
       "captains": [
         {
-          "gw": 18,
-          "weighted_value": 49.765,
+          "gw": 19,
+          "weighted_value": 47.899,
+          "xi_ids": [
+            496,
+            4,
+            8,
+            277,
+            173,
+            426,
+            557,
+            290,
+            154,
+            411,
+            249
+          ],
+          "captain_id": 411,
+          "captain": "Haaland",
+          "captain_xp": 6.913
+        },
+        {
+          "gw": 20,
+          "weighted_value": 41.847,
+          "xi_ids": [
+            496,
+            4,
+            8,
+            277,
+            173,
+            426,
+            557,
+            290,
+            154,
+            411,
+            249
+          ],
+          "captain_id": 411,
+          "captain": "Haaland",
+          "captain_xp": 5.804
+        },
+        {
+          "gw": 21,
+          "weighted_value": 37.036,
           "xi_ids": [
             496,
             4,
@@ -516,75 +438,35 @@
             418,
             277,
             173,
+            426,
             290,
             154,
             411,
-            165,
-            166
+            249
           ],
           "captain_id": 411,
           "captain": "Haaland",
-          "captain_xp": 7.019
+          "captain_xp": 7.365
         },
         {
-          "gw": 19,
-          "weighted_value": 43.813,
+          "gw": 22,
+          "weighted_value": 27.476,
           "xi_ids": [
             496,
             4,
             8,
+            418,
             277,
             173,
-            557,
+            426,
             290,
             154,
             411,
-            165,
-            166
+            249
           ],
           "captain_id": 411,
           "captain": "Haaland",
-          "captain_xp": 7.149
-        },
-        {
-          "gw": 20,
-          "weighted_value": 35.684,
-          "xi_ids": [
-            496,
-            4,
-            8,
-            277,
-            173,
-            428,
-            290,
-            154,
-            411,
-            165,
-            166
-          ],
-          "captain_id": 411,
-          "captain": "Haaland",
-          "captain_xp": 5.986
-        },
-        {
-          "gw": 21,
-          "weighted_value": 30.4,
-          "xi_ids": [
-            496,
-            4,
-            8,
-            277,
-            173,
-            428,
-            290,
-            154,
-            411,
-            165,
-            166
-          ],
-          "captain_id": 411,
-          "captain": "Haaland",
-          "captain_xp": 7.623
+          "captain_xp": 5.804
         }
       ]
     },
@@ -621,32 +503,12 @@
       ],
       "cost": 160,
       "bank_after": 12,
-      "horizon_value": 158.664,
-      "delta_vs_current": 5.438,
+      "horizon_value": 151.492,
+      "delta_vs_current": 6.634,
       "captains": [
         {
-          "gw": 18,
-          "weighted_value": 49.015,
-          "xi_ids": [
-            496,
-            4,
-            8,
-            418,
-            277,
-            173,
-            290,
-            154,
-            411,
-            165,
-            346
-          ],
-          "captain_id": 411,
-          "captain": "Haaland",
-          "captain_xp": 7.019
-        },
-        {
           "gw": 19,
-          "weighted_value": 44.424,
+          "weighted_value": 47.896,
           "xi_ids": [
             496,
             4,
@@ -662,18 +524,18 @@
           ],
           "captain_id": 411,
           "captain": "Haaland",
-          "captain_xp": 7.149
+          "captain_xp": 6.913
         },
         {
           "gw": 20,
-          "weighted_value": 35.606,
+          "weighted_value": 41.067,
           "xi_ids": [
             496,
             4,
             8,
             277,
             173,
-            428,
+            557,
             290,
             154,
             411,
@@ -682,11 +544,11 @@
           ],
           "captain_id": 411,
           "captain": "Haaland",
-          "captain_xp": 5.986
+          "captain_xp": 5.804
         },
         {
           "gw": 21,
-          "weighted_value": 29.62,
+          "weighted_value": 35.586,
           "xi_ids": [
             496,
             4,
@@ -702,7 +564,145 @@
           ],
           "captain_id": 411,
           "captain": "Haaland",
-          "captain_xp": 7.623
+          "captain_xp": 7.365
+        },
+        {
+          "gw": 22,
+          "weighted_value": 26.943,
+          "xi_ids": [
+            496,
+            4,
+            8,
+            277,
+            173,
+            428,
+            290,
+            154,
+            411,
+            165,
+            346
+          ],
+          "captain_id": 411,
+          "captain": "Haaland",
+          "captain_xp": 5.804
+        }
+      ]
+    },
+    {
+      "structure": "premium_midfielder",
+      "premium": "Palmer",
+      "premium_id": 154,
+      "support": "N.Jackson",
+      "support_id": 166,
+      "out": [
+        "B.Fernandes",
+        "Gonzalo"
+      ],
+      "out_ids": [
+        426,
+        569
+      ],
+      "squad_ids": [
+        496,
+        4,
+        8,
+        418,
+        277,
+        557,
+        488,
+        411,
+        165,
+        497,
+        428,
+        290,
+        173,
+        154,
+        166
+      ],
+      "cost": 165,
+      "bank_after": 7,
+      "horizon_value": 150.975,
+      "delta_vs_current": 6.117,
+      "captains": [
+        {
+          "gw": 19,
+          "weighted_value": 46.909,
+          "xi_ids": [
+            496,
+            4,
+            8,
+            277,
+            173,
+            557,
+            290,
+            154,
+            411,
+            165,
+            166
+          ],
+          "captain_id": 411,
+          "captain": "Haaland",
+          "captain_xp": 6.913
+        },
+        {
+          "gw": 20,
+          "weighted_value": 40.87,
+          "xi_ids": [
+            496,
+            4,
+            8,
+            277,
+            173,
+            557,
+            290,
+            154,
+            411,
+            165,
+            166
+          ],
+          "captain_id": 411,
+          "captain": "Haaland",
+          "captain_xp": 5.804
+        },
+        {
+          "gw": 21,
+          "weighted_value": 36.338,
+          "xi_ids": [
+            496,
+            4,
+            8,
+            277,
+            173,
+            428,
+            290,
+            154,
+            411,
+            165,
+            166
+          ],
+          "captain_id": 411,
+          "captain": "Haaland",
+          "captain_xp": 7.365
+        },
+        {
+          "gw": 22,
+          "weighted_value": 26.858,
+          "xi_ids": [
+            496,
+            4,
+            8,
+            277,
+            173,
+            428,
+            290,
+            154,
+            411,
+            165,
+            166
+          ],
+          "captain_id": 411,
+          "captain": "Haaland",
+          "captain_xp": 5.804
         }
       ]
     },
@@ -739,32 +739,12 @@
       ],
       "cost": 161,
       "bank_after": 11,
-      "horizon_value": 157.08,
-      "delta_vs_current": 3.853,
+      "horizon_value": 147.66,
+      "delta_vs_current": 2.803,
       "captains": [
         {
-          "gw": 18,
-          "weighted_value": 49.357,
-          "xi_ids": [
-            496,
-            4,
-            8,
-            418,
-            277,
-            173,
-            290,
-            154,
-            411,
-            165,
-            79
-          ],
-          "captain_id": 411,
-          "captain": "Haaland",
-          "captain_xp": 7.019
-        },
-        {
           "gw": 19,
-          "weighted_value": 43.158,
+          "weighted_value": 46.219,
           "xi_ids": [
             496,
             4,
@@ -780,18 +760,18 @@
           ],
           "captain_id": 411,
           "captain": "Haaland",
-          "captain_xp": 7.149
+          "captain_xp": 6.913
         },
         {
           "gw": 20,
-          "weighted_value": 34.65,
+          "weighted_value": 39.695,
           "xi_ids": [
             496,
             4,
             8,
             277,
             173,
-            428,
+            557,
             290,
             154,
             411,
@@ -800,11 +780,11 @@
           ],
           "captain_id": 411,
           "captain": "Haaland",
-          "captain_xp": 5.986
+          "captain_xp": 5.804
         },
         {
           "gw": 21,
-          "weighted_value": 29.915,
+          "weighted_value": 35.764,
           "xi_ids": [
             496,
             4,
@@ -820,7 +800,27 @@
           ],
           "captain_id": 411,
           "captain": "Haaland",
-          "captain_xp": 7.623
+          "captain_xp": 7.365
+        },
+        {
+          "gw": 22,
+          "weighted_value": 25.982,
+          "xi_ids": [
+            496,
+            4,
+            8,
+            277,
+            173,
+            428,
+            290,
+            154,
+            411,
+            165,
+            79
+          ],
+          "captain_id": 411,
+          "captain": "Haaland",
+          "captain_xp": 5.804
         }
       ]
     },
@@ -857,32 +857,12 @@
       ],
       "cost": 174,
       "bank_after": 20,
-      "horizon_value": 152.516,
-      "delta_vs_current": -0.71,
+      "horizon_value": 143.385,
+      "delta_vs_current": -1.472,
       "captains": [
         {
-          "gw": 18,
-          "weighted_value": 48.247,
-          "xi_ids": [
-            496,
-            4,
-            8,
-            418,
-            277,
-            173,
-            428,
-            290,
-            154,
-            411,
-            106
-          ],
-          "captain_id": 411,
-          "captain": "Haaland",
-          "captain_xp": 7.019
-        },
-        {
           "gw": 19,
-          "weighted_value": 42.463,
+          "weighted_value": 45.556,
           "xi_ids": [
             496,
             4,
@@ -890,19 +870,19 @@
             277,
             173,
             557,
-            428,
             290,
             154,
             411,
+            569,
             106
           ],
           "captain_id": 411,
           "captain": "Haaland",
-          "captain_xp": 7.149
+          "captain_xp": 6.913
         },
         {
           "gw": 20,
-          "weighted_value": 33.346,
+          "weighted_value": 38.334,
           "xi_ids": [
             496,
             4,
@@ -910,7 +890,7 @@
             418,
             277,
             173,
-            428,
+            557,
             290,
             154,
             411,
@@ -918,11 +898,11 @@
           ],
           "captain_id": 411,
           "captain": "Haaland",
-          "captain_xp": 5.986
+          "captain_xp": 5.804
         },
         {
           "gw": 21,
-          "weighted_value": 28.46,
+          "weighted_value": 34.085,
           "xi_ids": [
             496,
             4,
@@ -938,7 +918,27 @@
           ],
           "captain_id": 411,
           "captain": "Haaland",
-          "captain_xp": 7.623
+          "captain_xp": 7.365
+        },
+        {
+          "gw": 22,
+          "weighted_value": 25.41,
+          "xi_ids": [
+            496,
+            4,
+            8,
+            418,
+            277,
+            173,
+            428,
+            290,
+            154,
+            411,
+            106
+          ],
+          "captain_id": 411,
+          "captain": "Haaland",
+          "captain_xp": 5.804
         }
       ]
     },
@@ -975,12 +975,32 @@
       ],
       "cost": 170,
       "bank_after": 49,
-      "horizon_value": 144.255,
-      "delta_vs_current": -8.971,
+      "horizon_value": 136.596,
+      "delta_vs_current": -8.261,
       "captains": [
         {
-          "gw": 18,
-          "weighted_value": 46.04,
+          "gw": 19,
+          "weighted_value": 41.303,
+          "xi_ids": [
+            496,
+            4,
+            8,
+            277,
+            173,
+            426,
+            290,
+            154,
+            165,
+            569,
+            26
+          ],
+          "captain_id": 4,
+          "captain": "Gabriel",
+          "captain_xp": 4.61
+        },
+        {
+          "gw": 20,
+          "weighted_value": 38.559,
           "xi_ids": [
             496,
             4,
@@ -996,51 +1016,11 @@
           ],
           "captain_id": 426,
           "captain": "B.Fernandes",
-          "captain_xp": 5.546
-        },
-        {
-          "gw": 19,
-          "weighted_value": 38.562,
-          "xi_ids": [
-            496,
-            4,
-            8,
-            277,
-            173,
-            426,
-            428,
-            290,
-            154,
-            165,
-            26
-          ],
-          "captain_id": 4,
-          "captain": "Gabriel",
-          "captain_xp": 4.609
-        },
-        {
-          "gw": 20,
-          "weighted_value": 33.63,
-          "xi_ids": [
-            496,
-            4,
-            8,
-            277,
-            173,
-            426,
-            428,
-            290,
-            154,
-            165,
-            26
-          ],
-          "captain_id": 426,
-          "captain": "B.Fernandes",
-          "captain_xp": 5.298
+          "captain_xp": 5.17
         },
         {
           "gw": 21,
-          "weighted_value": 26.023,
+          "weighted_value": 31.149,
           "xi_ids": [
             496,
             4,
@@ -1056,7 +1036,27 @@
           ],
           "captain_id": 426,
           "captain": "B.Fernandes",
-          "captain_xp": 4.869
+          "captain_xp": 4.751
+        },
+        {
+          "gw": 22,
+          "weighted_value": 25.585,
+          "xi_ids": [
+            496,
+            4,
+            8,
+            277,
+            173,
+            426,
+            428,
+            290,
+            154,
+            165,
+            26
+          ],
+          "captain_id": 426,
+          "captain": "B.Fernandes",
+          "captain_xp": 5.507
         }
       ]
     }

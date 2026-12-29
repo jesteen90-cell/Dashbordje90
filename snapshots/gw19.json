@@ -1,0 +1,5391 @@
+{
+  "snapshot_version": "1.0",
+  "frozen_at": "2026-12-29T22:10:45.234162Z",
+  "gw": 19,
+  "deadline_time": "2027-01-01T18:30:00Z",
+  "model_version": "3.8-availability-recovery-set-piece-projection",
+  "decision_layer": {
+    "version": "4.6-input-quality-threshold",
+    "approved_first_move": true,
+    "threshold": 1.25,
+    "base_threshold": 1.15,
+    "controls": {
+      "threshold": 1.25,
+      "minutes_penalty_scale": 1.0,
+      "availability_penalty_scale": 1.0,
+      "volatility_penalty_scale": 1.0
+    },
+    "feedback": {
+      "enabled": true,
+      "component_enabled": true,
+      "base_threshold": 1.15,
+      "effective_threshold": 1.25,
+      "evaluated_gws": 16,
+      "reasons": [],
+      "diagnostics": {
+        "xp_mae": 3.152,
+        "xp_bias": 0.595,
+        "minutes_mae": 21.75,
+        "minutes_bias": 6.88,
+        "expected_to_play_zero_rate": 0.0568,
+        "captain_hit_rate": 0.375,
+        "mean_captain_regret": 4.812,
+        "position_diagnostics": {
+          "GK": {
+            "samples": 16,
+            "xp_mae": 2.623,
+            "xp_bias": 1.623,
+            "minutes_mae": 21.85,
+            "minutes_bias": 21.85
+          },
+          "DEF": {
+            "samples": 60,
+            "xp_mae": 2.95,
+            "xp_bias": 0.525,
+            "minutes_mae": 23.78,
+            "minutes_bias": 7.4
+          },
+          "MID": {
+            "samples": 62,
+            "xp_mae": 3.2,
+            "xp_bias": 0.066,
+            "minutes_mae": 21.27,
+            "minutes_bias": 4.08
+          },
+          "FWD": {
+            "samples": 38,
+            "xp_mae": 3.615,
+            "xp_bias": 1.137,
+            "minutes_mae": 19.31,
+            "minutes_bias": 4.34
+          }
+        }
+      },
+      "adjustment": -0.08,
+      "bytt_samples": 15,
+      "bank_samples": 1,
+      "interval_80_coverage": 0.812,
+      "controls": {
+        "threshold": 1.07,
+        "minutes_penalty_scale": 1.0,
+        "availability_penalty_scale": 1.0,
+        "volatility_penalty_scale": 1.0
+      },
+      "input_quality": {
+        "score": 0.45,
+        "threshold_penalty": 0.18,
+        "strength_quality": "svak tabellprior",
+        "market_active": false,
+        "prior_sources": [
+          "table-shrunk"
+        ]
+      }
+    },
+    "input_quality": {
+      "score": 0.45,
+      "threshold_penalty": 0.18,
+      "strength_quality": "svak tabellprior",
+      "market_active": false,
+      "prior_sources": [
+        "table-shrunk"
+      ]
+    },
+    "premium_structure_feedback": {
+      "enabled": false,
+      "promoted_structure": "none",
+      "candidate_bias": 0,
+      "evaluated_windows": 14,
+      "reason": "no premium structure has a stable realized edge",
+      "version": "1.0",
+      "winner_shares": {
+        "current_structure": 0.7857142857142857,
+        "premium_forward": 0.0,
+        "premium_midfielder": 0.21428571428571427
+      },
+      "verdict_accuracy": 0.5,
+      "mean_regret": 4.85,
+      "min_windows": 6
+    },
+    "explainability": true,
+    "captain_comparison": true,
+    "backtest_adaptive": true,
+    "component_adaptive": true,
+    "premium_structure_adaptive": true,
+    "squad_view_consistent": true
+  },
+  "headline": "GJØR BYTTET",
+  "decision_explanation": {
+    "decision": "BYTT",
+    "why": [
+      "Første trekk modellen vurderer er Cunha → Groß, Tzolis → Barnes.",
+      "Estimert gevinst: +11.88 xP neste 3 GW og +12.44 xP over planhorisonten.",
+      "Datakvalitet 0.45 (svak tabellprior, market av) løfter BYTT-kravet med 0.18 xP.",
+      "Gratisbytte-fleksibilitet verdsettes til 0.45 xP; robust BYTT-terskel er 1.25.",
+      "Ingen harde minutt- eller tilgjengelighetsblokker stopper trekket."
+    ],
+    "weighted_gain": 27.12,
+    "threshold": 1.25,
+    "distance_to_switch": 0,
+    "switch_trigger": "Anbefalingen er robust nok nå.",
+    "horizon_3gw": 11.88,
+    "horizon_plan": 12.44,
+    "premium_structure_bias": 0.0,
+    "input_quality": {
+      "score": 0.45,
+      "threshold_penalty": 0.18,
+      "strength_quality": "svak tabellprior",
+      "market_active": false,
+      "prior_sources": [
+        "table-shrunk"
+      ]
+    }
+  },
+  "recommendation": {
+    "transfers": [
+      {
+        "out": {
+          "id": 428,
+          "name": "Cunha",
+          "team_id": 16,
+          "team": "Man Utd",
+          "position": "MID",
+          "price": 7.7,
+          "selling_price": 7.7,
+          "xp": 1.2,
+          "xp_low": 0,
+          "xp_high": 3.7,
+          "risk": "høy",
+          "volatility": 1.63,
+          "fixture": "Brighton (A)",
+          "fixture_outlook": [
+            {
+              "gw": 19,
+              "label": "BRI A",
+              "difficulty": 2,
+              "difficulty_basis": "opponent-defence",
+              "xp": 1.2
+            },
+            {
+              "gw": 20,
+              "label": "NEW H",
+              "difficulty": 2,
+              "difficulty_basis": "opponent-defence",
+              "xp": 1.86
+            },
+            {
+              "gw": 21,
+              "label": "AST A",
+              "difficulty": 3,
+              "difficulty_basis": "opponent-defence",
+              "xp": 2.04
+            }
+          ],
+          "availability": 0.5,
+          "expected_minutes": 25.8,
+          "news": "Unspecified injury - 50% chance of playing",
+          "change": "out",
+          "set_piece_role": {
+            "penalty_taker_share": 0,
+            "source_version": "2026-08-28-manual-v2"
+          },
+          "form": {
+            "season_multiplier": 0.999,
+            "recent_multiplier": 1.03,
+            "recent_xgi90": 0.647,
+            "recent_minutes": 180.0,
+            "recent_matches": 8,
+            "recent_confidence": 0.333
+          },
+          "historical_prior": {
+            "prev_minutes": 2493.0,
+            "prev_goal90": 0.361,
+            "prev_assist90": 0.144,
+            "goal_prior_used": 0.318,
+            "assist_prior_used": 0.154
+          },
+          "xp_breakdown": {
+            "appearance": 0.59,
+            "goals": 0.3,
+            "assists": 0.16,
+            "clean_sheet": 0.04,
+            "saves": 0,
+            "defensive": 0.0,
+            "bonus": 0.1,
+            "penalty": 0.0,
+            "conceded": 0,
+            "cards": 0,
+            "other_model_components": 0.01,
+            "displayed_sum": 1.2,
+            "reconciled": true
+          },
+          "set_pieces": {
+            "penalty_taker_share": 0.0,
+            "penalty_role": "unknown",
+            "source": "none"
+          }
+        },
+        "in": {
+          "id": 124,
+          "name": "Groß",
+          "team_id": 5,
+          "team": "Brighton",
+          "position": "MID",
+          "price": 6.4,
+          "selling_price": null,
+          "xp": 6.06,
+          "xp_low": 0.07,
+          "xp_high": 12.05,
+          "risk": "middels",
+          "volatility": 0.77,
+          "fixture": "Man Utd (H)",
+          "fixture_outlook": [
+            {
+              "gw": 19,
+              "label": "MAN H",
+              "difficulty": 4,
+              "difficulty_basis": "opponent-defence",
+              "xp": 6.06
+            },
+            {
+              "gw": 20,
+              "label": "BOU H",
+              "difficulty": 3,
+              "difficulty_basis": "opponent-defence",
+              "xp": 5.81
+            },
+            {
+              "gw": 21,
+              "label": "BRE A",
+              "difficulty": 3,
+              "difficulty_basis": "opponent-defence",
+              "xp": 5.11
+            }
+          ],
+          "availability": 1.0,
+          "expected_minutes": 83.9,
+          "news": "",
+          "change": "in",
+          "set_piece_role": {
+            "penalty_taker_share": 0,
+            "source_version": "2026-08-28-manual-v2"
+          },
+          "form": {
+            "season_multiplier": 1.028,
+            "recent_multiplier": 1.05,
+            "recent_xgi90": 0.602,
+            "recent_minutes": 720.0,
+            "recent_matches": 8,
+            "recent_confidence": 0.667
+          },
+          "historical_prior": {
+            "prev_minutes": 1636.0,
+            "prev_goal90": 0.055,
+            "prev_assist90": 0.33,
+            "goal_prior_used": 0.106,
+            "assist_prior_used": 0.277
+          },
+          "xp_breakdown": {
+            "appearance": 1.94,
+            "goals": 1.75,
+            "assists": 1.44,
+            "clean_sheet": 0.36,
+            "saves": 0,
+            "defensive": 0.15,
+            "bonus": 0.62,
+            "penalty": 0.0,
+            "conceded": 0,
+            "cards": -0.21,
+            "other_model_components": 0.01,
+            "displayed_sum": 6.06,
+            "reconciled": true
+          },
+          "set_pieces": {
+            "penalty_taker_share": 0.0,
+            "penalty_role": "unknown",
+            "source": "none"
+          }
+        }
+      },
+      {
+        "out": {
+          "id": 557,
+          "name": "Tzolis",
+          "team_id": 1,
+          "team": "Arsenal",
+          "position": "MID",
+          "price": 6.0,
+          "selling_price": 6.0,
+          "xp": 2.5,
+          "xp_low": 0,
+          "xp_high": 6.01,
+          "risk": "høy",
+          "volatility": 1.1,
+          "fixture": "Ipswich Town (H)",
+          "fixture_outlook": [
+            {
+              "gw": 19,
+              "label": "IPS H",
+              "difficulty": 4,
+              "difficulty_basis": "opponent-defence",
+              "xp": 2.5
+            },
+            {
+              "gw": 20,
+              "label": "BRE H",
+              "difficulty": 2,
+              "difficulty_basis": "opponent-defence",
+              "xp": 2.11
+            },
+            {
+              "gw": 21,
+              "label": "HUL A",
+              "difficulty": 2,
+              "difficulty_basis": "opponent-defence",
+              "xp": 1.98
+            }
+          ],
+          "availability": 1.0,
+          "expected_minutes": 45.6,
+          "news": "",
+          "change": "out",
+          "set_piece_role": {
+            "penalty_taker_share": 0,
+            "source_version": "2026-08-28-manual-v2"
+          },
+          "form": {
+            "season_multiplier": 0.984,
+            "recent_multiplier": 1.012,
+            "recent_xgi90": 0.433,
+            "recent_minutes": 328.0,
+            "recent_matches": 8,
+            "recent_confidence": 0.477
+          },
+          "historical_prior": {
+            "prev_minutes": 326.0,
+            "prev_goal90": 0.0,
+            "prev_assist90": 0.0,
+            "goal_prior_used": 0.147,
+            "assist_prior_used": 0.132
+          },
+          "xp_breakdown": {
+            "appearance": 1.21,
+            "goals": 0.46,
+            "assists": 0.6,
+            "clean_sheet": 0.23,
+            "saves": 0,
+            "defensive": 0.0,
+            "bonus": 0.15,
+            "penalty": 0.0,
+            "conceded": 0,
+            "cards": -0.16,
+            "other_model_components": 0.01,
+            "displayed_sum": 2.5,
+            "reconciled": true
+          },
+          "set_pieces": {
+            "penalty_taker_share": 0.0,
+            "penalty_role": "unknown",
+            "source": "none"
+          }
+        },
+        "in": {
+          "id": 453,
+          "name": "Barnes",
+          "team_id": 17,
+          "team": "Newcastle",
+          "position": "MID",
+          "price": 6.7,
+          "selling_price": null,
+          "xp": 5.39,
+          "xp_low": 0,
+          "xp_high": 11.23,
+          "risk": "middels",
+          "volatility": 0.84,
+          "fixture": "Chelsea (A)",
+          "fixture_outlook": [
+            {
+              "gw": 19,
+              "label": "CHE A",
+              "difficulty": 3,
+              "difficulty_basis": "opponent-defence",
+              "xp": 5.39
+            },
+            {
+              "gw": 20,
+              "label": "MAN A",
+              "difficulty": 3,
+              "difficulty_basis": "opponent-defence",
+              "xp": 5.53
+            },
+            {
+              "gw": 21,
+              "label": "FUL H",
+              "difficulty": 3,
+              "difficulty_basis": "opponent-defence",
+              "xp": 4.92
+            }
+          ],
+          "availability": 1.0,
+          "expected_minutes": 80.0,
+          "news": "",
+          "change": "in",
+          "set_piece_role": {
+            "penalty_taker_share": 0,
+            "source_version": "2026-08-28-manual-v2"
+          },
+          "form": {
+            "season_multiplier": 1.013,
+            "recent_multiplier": 1.064,
+            "recent_xgi90": 0.691,
+            "recent_minutes": 609.0,
+            "recent_matches": 8,
+            "recent_confidence": 0.628
+          },
+          "historical_prior": {
+            "prev_minutes": 1951.0,
+            "prev_goal90": 0.323,
+            "prev_assist90": 0.046,
+            "goal_prior_used": 0.284,
+            "assist_prior_used": 0.088
+          },
+          "xp_breakdown": {
+            "appearance": 1.83,
+            "goals": 2.17,
+            "assists": 0.59,
+            "clean_sheet": 0.24,
+            "saves": 0,
+            "defensive": 0.09,
+            "bonus": 0.52,
+            "penalty": 0.0,
+            "conceded": 0,
+            "cards": -0.05,
+            "displayed_sum": 5.39,
+            "reconciled": true
+          },
+          "set_pieces": {
+            "penalty_taker_share": 0.0,
+            "penalty_role": "unknown",
+            "source": "none"
+          }
+        }
+      }
+    ]
+  },
+  "comparison": {
+    "status": "GJØR DET",
+    "changes": [
+      {
+        "out": {
+          "id": 428,
+          "name": "Cunha",
+          "team_id": 16,
+          "team": "Man Utd",
+          "position": "MID",
+          "price": 7.7,
+          "selling_price": 7.7,
+          "xp": 1.2,
+          "xp_low": 0,
+          "xp_high": 3.7,
+          "risk": "høy",
+          "volatility": 1.63,
+          "fixture": "Brighton (A)",
+          "fixture_outlook": [
+            {
+              "gw": 19,
+              "label": "BRI A",
+              "difficulty": 2,
+              "difficulty_basis": "opponent-defence",
+              "xp": 1.2
+            },
+            {
+              "gw": 20,
+              "label": "NEW H",
+              "difficulty": 2,
+              "difficulty_basis": "opponent-defence",
+              "xp": 1.86
+            },
+            {
+              "gw": 21,
+              "label": "AST A",
+              "difficulty": 3,
+              "difficulty_basis": "opponent-defence",
+              "xp": 2.04
+            }
+          ],
+          "availability": 0.5,
+          "expected_minutes": 25.8,
+          "news": "Unspecified injury - 50% chance of playing",
+          "change": "out",
+          "set_piece_role": {
+            "penalty_taker_share": 0,
+            "source_version": "2026-08-28-manual-v2"
+          },
+          "form": {
+            "season_multiplier": 0.999,
+            "recent_multiplier": 1.03,
+            "recent_xgi90": 0.647,
+            "recent_minutes": 180.0,
+            "recent_matches": 8,
+            "recent_confidence": 0.333
+          },
+          "historical_prior": {
+            "prev_minutes": 2493.0,
+            "prev_goal90": 0.361,
+            "prev_assist90": 0.144,
+            "goal_prior_used": 0.318,
+            "assist_prior_used": 0.154
+          },
+          "xp_breakdown": {
+            "appearance": 0.59,
+            "goals": 0.3,
+            "assists": 0.16,
+            "clean_sheet": 0.04,
+            "saves": 0,
+            "defensive": 0.0,
+            "bonus": 0.1,
+            "penalty": 0.0,
+            "conceded": 0,
+            "cards": 0,
+            "other_model_components": 0.01,
+            "displayed_sum": 1.2,
+            "reconciled": true
+          },
+          "set_pieces": {
+            "penalty_taker_share": 0.0,
+            "penalty_role": "unknown",
+            "source": "none"
+          }
+        },
+        "in": {
+          "id": 124,
+          "name": "Groß",
+          "team_id": 5,
+          "team": "Brighton",
+          "position": "MID",
+          "price": 6.4,
+          "selling_price": null,
+          "xp": 6.06,
+          "xp_low": 0.07,
+          "xp_high": 12.05,
+          "risk": "middels",
+          "volatility": 0.77,
+          "fixture": "Man Utd (H)",
+          "fixture_outlook": [
+            {
+              "gw": 19,
+              "label": "MAN H",
+              "difficulty": 4,
+              "difficulty_basis": "opponent-defence",
+              "xp": 6.06
+            },
+            {
+              "gw": 20,
+              "label": "BOU H",
+              "difficulty": 3,
+              "difficulty_basis": "opponent-defence",
+              "xp": 5.81
+            },
+            {
+              "gw": 21,
+              "label": "BRE A",
+              "difficulty": 3,
+              "difficulty_basis": "opponent-defence",
+              "xp": 5.11
+            }
+          ],
+          "availability": 1.0,
+          "expected_minutes": 83.9,
+          "news": "",
+          "change": "in",
+          "set_piece_role": {
+            "penalty_taker_share": 0,
+            "source_version": "2026-08-28-manual-v2"
+          },
+          "form": {
+            "season_multiplier": 1.028,
+            "recent_multiplier": 1.05,
+            "recent_xgi90": 0.602,
+            "recent_minutes": 720.0,
+            "recent_matches": 8,
+            "recent_confidence": 0.667
+          },
+          "historical_prior": {
+            "prev_minutes": 1636.0,
+            "prev_goal90": 0.055,
+            "prev_assist90": 0.33,
+            "goal_prior_used": 0.106,
+            "assist_prior_used": 0.277
+          },
+          "xp_breakdown": {
+            "appearance": 1.94,
+            "goals": 1.75,
+            "assists": 1.44,
+            "clean_sheet": 0.36,
+            "saves": 0,
+            "defensive": 0.15,
+            "bonus": 0.62,
+            "penalty": 0.0,
+            "conceded": 0,
+            "cards": -0.21,
+            "other_model_components": 0.01,
+            "displayed_sum": 6.06,
+            "reconciled": true
+          },
+          "set_pieces": {
+            "penalty_taker_share": 0.0,
+            "penalty_role": "unknown",
+            "source": "none"
+          }
+        }
+      },
+      {
+        "out": {
+          "id": 557,
+          "name": "Tzolis",
+          "team_id": 1,
+          "team": "Arsenal",
+          "position": "MID",
+          "price": 6.0,
+          "selling_price": 6.0,
+          "xp": 2.5,
+          "xp_low": 0,
+          "xp_high": 6.01,
+          "risk": "høy",
+          "volatility": 1.1,
+          "fixture": "Ipswich Town (H)",
+          "fixture_outlook": [
+            {
+              "gw": 19,
+              "label": "IPS H",
+              "difficulty": 4,
+              "difficulty_basis": "opponent-defence",
+              "xp": 2.5
+            },
+            {
+              "gw": 20,
+              "label": "BRE H",
+              "difficulty": 2,
+              "difficulty_basis": "opponent-defence",
+              "xp": 2.11
+            },
+            {
+              "gw": 21,
+              "label": "HUL A",
+              "difficulty": 2,
+              "difficulty_basis": "opponent-defence",
+              "xp": 1.98
+            }
+          ],
+          "availability": 1.0,
+          "expected_minutes": 45.6,
+          "news": "",
+          "change": "out",
+          "set_piece_role": {
+            "penalty_taker_share": 0,
+            "source_version": "2026-08-28-manual-v2"
+          },
+          "form": {
+            "season_multiplier": 0.984,
+            "recent_multiplier": 1.012,
+            "recent_xgi90": 0.433,
+            "recent_minutes": 328.0,
+            "recent_matches": 8,
+            "recent_confidence": 0.477
+          },
+          "historical_prior": {
+            "prev_minutes": 326.0,
+            "prev_goal90": 0.0,
+            "prev_assist90": 0.0,
+            "goal_prior_used": 0.147,
+            "assist_prior_used": 0.132
+          },
+          "xp_breakdown": {
+            "appearance": 1.21,
+            "goals": 0.46,
+            "assists": 0.6,
+            "clean_sheet": 0.23,
+            "saves": 0,
+            "defensive": 0.0,
+            "bonus": 0.15,
+            "penalty": 0.0,
+            "conceded": 0,
+            "cards": -0.16,
+            "other_model_components": 0.01,
+            "displayed_sum": 2.5,
+            "reconciled": true
+          },
+          "set_pieces": {
+            "penalty_taker_share": 0.0,
+            "penalty_role": "unknown",
+            "source": "none"
+          }
+        },
+        "in": {
+          "id": 453,
+          "name": "Barnes",
+          "team_id": 17,
+          "team": "Newcastle",
+          "position": "MID",
+          "price": 6.7,
+          "selling_price": null,
+          "xp": 5.39,
+          "xp_low": 0,
+          "xp_high": 11.23,
+          "risk": "middels",
+          "volatility": 0.84,
+          "fixture": "Chelsea (A)",
+          "fixture_outlook": [
+            {
+              "gw": 19,
+              "label": "CHE A",
+              "difficulty": 3,
+              "difficulty_basis": "opponent-defence",
+              "xp": 5.39
+            },
+            {
+              "gw": 20,
+              "label": "MAN A",
+              "difficulty": 3,
+              "difficulty_basis": "opponent-defence",
+              "xp": 5.53
+            },
+            {
+              "gw": 21,
+              "label": "FUL H",
+              "difficulty": 3,
+              "difficulty_basis": "opponent-defence",
+              "xp": 4.92
+            }
+          ],
+          "availability": 1.0,
+          "expected_minutes": 80.0,
+          "news": "",
+          "change": "in",
+          "set_piece_role": {
+            "penalty_taker_share": 0,
+            "source_version": "2026-08-28-manual-v2"
+          },
+          "form": {
+            "season_multiplier": 1.013,
+            "recent_multiplier": 1.064,
+            "recent_xgi90": 0.691,
+            "recent_minutes": 609.0,
+            "recent_matches": 8,
+            "recent_confidence": 0.628
+          },
+          "historical_prior": {
+            "prev_minutes": 1951.0,
+            "prev_goal90": 0.323,
+            "prev_assist90": 0.046,
+            "goal_prior_used": 0.284,
+            "assist_prior_used": 0.088
+          },
+          "xp_breakdown": {
+            "appearance": 1.83,
+            "goals": 2.17,
+            "assists": 0.59,
+            "clean_sheet": 0.24,
+            "saves": 0,
+            "defensive": 0.09,
+            "bonus": 0.52,
+            "penalty": 0.0,
+            "conceded": 0,
+            "cards": -0.05,
+            "displayed_sum": 5.39,
+            "reconciled": true
+          },
+          "set_pieces": {
+            "penalty_taker_share": 0.0,
+            "penalty_role": "unknown",
+            "source": "none"
+          }
+        }
+      }
+    ],
+    "current_xi": [
+      {
+        "id": 496,
+        "name": "Kinsky",
+        "team_id": 19,
+        "team": "Spurs",
+        "position": "GK",
+        "price": 4.5,
+        "selling_price": 4.5,
+        "xp": 3.01,
+        "xp_low": 0.05,
+        "xp_high": 5.96,
+        "risk": "middels",
+        "volatility": 0.77,
+        "fixture": "Man City (A)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "MAN A",
+            "difficulty": 4,
+            "difficulty_basis": "opponent-attack",
+            "xp": 3.01
+          },
+          {
+            "gw": 20,
+            "label": "FUL A",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-attack",
+            "xp": 3.55
+          },
+          {
+            "gw": 21,
+            "label": "LEE H",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-attack",
+            "xp": 3.81
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 80.7,
+        "news": "",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 0.903,
+          "recent_multiplier": 0.93,
+          "recent_xgi90": 0.0,
+          "recent_minutes": 720.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.667
+        },
+        "historical_prior": {
+          "prev_minutes": 630.0,
+          "prev_goal90": 0.0,
+          "prev_assist90": 0.0,
+          "goal_prior_used": 0.006,
+          "assist_prior_used": 0.006
+        },
+        "xp_breakdown": {
+          "appearance": 1.9,
+          "goals": 0.01,
+          "assists": 0.0,
+          "clean_sheet": 0.75,
+          "saves": 0.53,
+          "defensive": 0,
+          "bonus": 0.25,
+          "penalty": 0.04,
+          "conceded": -0.48,
+          "cards": 0,
+          "other_model_components": 0.01,
+          "displayed_sum": 3.01,
+          "reconciled": true
+        },
+        "captain": false,
+        "vice": false,
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        },
+        "confirmed_position": 1,
+        "confirmed_multiplier": 1
+      },
+      {
+        "id": 4,
+        "name": "Gabriel",
+        "team_id": 1,
+        "team": "Arsenal",
+        "position": "DEF",
+        "price": 8.4,
+        "selling_price": 8.4,
+        "xp": 4.61,
+        "xp_low": 0,
+        "xp_high": 9.6,
+        "risk": "middels",
+        "volatility": 0.84,
+        "fixture": "Ipswich Town (H)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "IPS H",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-attack",
+            "xp": 4.61
+          },
+          {
+            "gw": 20,
+            "label": "BRE H",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-attack",
+            "xp": 3.92
+          },
+          {
+            "gw": 21,
+            "label": "HUL A",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-attack",
+            "xp": 3.8
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 81.0,
+        "news": "",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 0.939,
+          "recent_multiplier": 0.951,
+          "recent_xgi90": 0.094,
+          "recent_minutes": 630.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.636
+        },
+        "historical_prior": {
+          "prev_minutes": 2750.0,
+          "prev_goal90": 0.098,
+          "prev_assist90": 0.164,
+          "goal_prior_used": 0.088,
+          "assist_prior_used": 0.143
+        },
+        "xp_breakdown": {
+          "appearance": 1.9,
+          "goals": 0.78,
+          "assists": 0.33,
+          "clean_sheet": 1.23,
+          "saves": 0,
+          "defensive": 0.47,
+          "bonus": 0.33,
+          "penalty": 0.0,
+          "conceded": -0.28,
+          "cards": -0.16,
+          "other_model_components": 0.01,
+          "displayed_sum": 4.61,
+          "reconciled": true
+        },
+        "captain": false,
+        "vice": false,
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        },
+        "confirmed_position": 2,
+        "confirmed_multiplier": 1
+      },
+      {
+        "id": 8,
+        "name": "Calafiori",
+        "team_id": 1,
+        "team": "Arsenal",
+        "position": "DEF",
+        "price": 5.5,
+        "selling_price": 5.5,
+        "xp": 3.43,
+        "xp_low": 0,
+        "xp_high": 7.77,
+        "risk": "middels",
+        "volatility": 0.99,
+        "fixture": "Ipswich Town (H)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "IPS H",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-attack",
+            "xp": 3.43
+          },
+          {
+            "gw": 20,
+            "label": "BRE H",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-attack",
+            "xp": 2.89
+          },
+          {
+            "gw": 21,
+            "label": "HUL A",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-attack",
+            "xp": 2.8
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 58.3,
+        "news": "",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 0.955,
+          "recent_multiplier": 0.963,
+          "recent_xgi90": 0.091,
+          "recent_minutes": 321.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.471
+        },
+        "historical_prior": {
+          "prev_minutes": 1697.0,
+          "prev_goal90": 0.053,
+          "prev_assist90": 0.106,
+          "goal_prior_used": 0.054,
+          "assist_prior_used": 0.097
+        },
+        "xp_breakdown": {
+          "appearance": 1.51,
+          "goals": 0.38,
+          "assists": 0.48,
+          "clean_sheet": 1.16,
+          "saves": 0,
+          "defensive": 0.04,
+          "bonus": 0.16,
+          "penalty": 0.0,
+          "conceded": -0.19,
+          "cards": -0.11,
+          "displayed_sum": 3.43,
+          "reconciled": true
+        },
+        "captain": false,
+        "vice": false,
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        },
+        "confirmed_position": 3,
+        "confirmed_multiplier": 1
+      },
+      {
+        "id": 418,
+        "name": "Maguire",
+        "team_id": 16,
+        "team": "Man Utd",
+        "position": "DEF",
+        "price": 4.5,
+        "selling_price": 4.5,
+        "xp": 1.76,
+        "xp_low": 0,
+        "xp_high": 4.46,
+        "risk": "høy",
+        "volatility": 1.2,
+        "fixture": "Brighton (A)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "BRI A",
+            "difficulty": 4,
+            "difficulty_basis": "opponent-attack",
+            "xp": 1.76
+          },
+          {
+            "gw": 20,
+            "label": "NEW H",
+            "difficulty": 4,
+            "difficulty_basis": "opponent-attack",
+            "xp": 2.1
+          },
+          {
+            "gw": 21,
+            "label": "AST A",
+            "difficulty": 4,
+            "difficulty_basis": "opponent-attack",
+            "xp": 2.0
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 72.6,
+        "news": "",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 0.939,
+          "recent_multiplier": 0.978,
+          "recent_xgi90": 0.224,
+          "recent_minutes": 504.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.583
+        },
+        "historical_prior": {
+          "prev_minutes": 1649.0,
+          "prev_goal90": 0.055,
+          "prev_assist90": 0.109,
+          "goal_prior_used": 0.055,
+          "assist_prior_used": 0.099
+        },
+        "xp_breakdown": {
+          "appearance": 1.72,
+          "goals": 0.07,
+          "assists": 0.19,
+          "clean_sheet": 0.43,
+          "saves": 0,
+          "defensive": 0.2,
+          "bonus": 0.07,
+          "penalty": 0.0,
+          "conceded": -0.6,
+          "cards": -0.32,
+          "displayed_sum": 1.76,
+          "reconciled": true
+        },
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        },
+        "captain": false,
+        "vice": false,
+        "confirmed_position": 4,
+        "confirmed_multiplier": 1
+      },
+      {
+        "id": 428,
+        "name": "Cunha",
+        "team_id": 16,
+        "team": "Man Utd",
+        "position": "MID",
+        "price": 7.7,
+        "xp": 0,
+        "xp_low": 0,
+        "xp_high": 0,
+        "risk": "ukjent",
+        "volatility": 0,
+        "fixture": "",
+        "fixture_outlook": [],
+        "availability": 1,
+        "expected_minutes": 0,
+        "news": "Unspecified injury - 50% chance of playing",
+        "confirmed_row_fallback": true,
+        "captain": false,
+        "vice": false,
+        "confirmed_position": 5,
+        "confirmed_multiplier": 0
+      },
+      {
+        "id": 426,
+        "name": "B.Fernandes",
+        "team_id": 16,
+        "team": "Man Utd",
+        "position": "MID",
+        "price": 11.7,
+        "selling_price": 11.7,
+        "xp": 4.34,
+        "xp_low": 0,
+        "xp_high": 9.06,
+        "risk": "middels",
+        "volatility": 0.85,
+        "fixture": "Brighton (A)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "BRI A",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-defence",
+            "xp": 4.34
+          },
+          {
+            "gw": 20,
+            "label": "NEW H",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-defence",
+            "xp": 5.17
+          },
+          {
+            "gw": 21,
+            "label": "AST A",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 4.75
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 79.5,
+        "news": "",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 1.062,
+          "recent_multiplier": 1.079,
+          "recent_xgi90": 0.762,
+          "recent_minutes": 630.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.636
+        },
+        "historical_prior": {
+          "prev_minutes": 3065.0,
+          "prev_goal90": 0.264,
+          "prev_assist90": 0.705,
+          "goal_prior_used": 0.25,
+          "assist_prior_used": 0.576
+        },
+        "xp_breakdown": {
+          "appearance": 1.86,
+          "goals": 1.16,
+          "assists": 0.76,
+          "clean_sheet": 0.12,
+          "saves": 0,
+          "defensive": 0.13,
+          "bonus": 0.53,
+          "penalty": 0.0,
+          "conceded": 0,
+          "cards": -0.22,
+          "displayed_sum": 4.34,
+          "reconciled": true
+        },
+        "captain": false,
+        "vice": true,
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        },
+        "confirmed_position": 6,
+        "confirmed_multiplier": 1
+      },
+      {
+        "id": 557,
+        "name": "Tzolis",
+        "team_id": 1,
+        "team": "Arsenal",
+        "position": "MID",
+        "price": 6.0,
+        "selling_price": 6.0,
+        "xp": 2.5,
+        "xp_low": 0,
+        "xp_high": 6.01,
+        "risk": "høy",
+        "volatility": 1.1,
+        "fixture": "Ipswich Town (H)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "IPS H",
+            "difficulty": 4,
+            "difficulty_basis": "opponent-defence",
+            "xp": 2.5
+          },
+          {
+            "gw": 20,
+            "label": "BRE H",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-defence",
+            "xp": 2.11
+          },
+          {
+            "gw": 21,
+            "label": "HUL A",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-defence",
+            "xp": 1.98
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 45.6,
+        "news": "",
+        "change": "out",
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 0.984,
+          "recent_multiplier": 1.012,
+          "recent_xgi90": 0.433,
+          "recent_minutes": 328.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.477
+        },
+        "historical_prior": {
+          "prev_minutes": 326.0,
+          "prev_goal90": 0.0,
+          "prev_assist90": 0.0,
+          "goal_prior_used": 0.147,
+          "assist_prior_used": 0.132
+        },
+        "xp_breakdown": {
+          "appearance": 1.21,
+          "goals": 0.46,
+          "assists": 0.6,
+          "clean_sheet": 0.23,
+          "saves": 0,
+          "defensive": 0.0,
+          "bonus": 0.15,
+          "penalty": 0.0,
+          "conceded": 0,
+          "cards": -0.16,
+          "other_model_components": 0.01,
+          "displayed_sum": 2.5,
+          "reconciled": true
+        },
+        "captain": false,
+        "vice": false,
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        },
+        "confirmed_position": 7,
+        "confirmed_multiplier": 1
+      },
+      {
+        "id": 488,
+        "name": "I.Sangaré",
+        "team_id": 18,
+        "team": "Nott'm Forest",
+        "position": "MID",
+        "price": 4.6,
+        "selling_price": 4.6,
+        "xp": 1.38,
+        "xp_low": 0,
+        "xp_high": 3.58,
+        "risk": "høy",
+        "volatility": 1.24,
+        "fixture": "Fulham (H)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "FUL H",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 1.38
+          },
+          {
+            "gw": 20,
+            "label": "HUL H",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 1.35
+          },
+          {
+            "gw": 21,
+            "label": "MAN A",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 1.27
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 33.1,
+        "news": "",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 0.955,
+          "recent_multiplier": 0.967,
+          "recent_xgi90": 0.086,
+          "recent_minutes": 255.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.415
+        },
+        "historical_prior": {
+          "prev_minutes": 2073.0,
+          "prev_goal90": 0.087,
+          "prev_assist90": 0.087,
+          "goal_prior_used": 0.121,
+          "assist_prior_used": 0.115
+        },
+        "xp_breakdown": {
+          "appearance": 0.96,
+          "goals": 0.15,
+          "assists": 0.17,
+          "clean_sheet": 0.1,
+          "saves": 0,
+          "defensive": 0.0,
+          "bonus": 0.15,
+          "penalty": 0.0,
+          "conceded": 0,
+          "cards": -0.16,
+          "other_model_components": 0.01,
+          "displayed_sum": 1.38,
+          "reconciled": true
+        },
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        },
+        "captain": false,
+        "vice": false,
+        "confirmed_position": 8,
+        "confirmed_multiplier": 1
+      },
+      {
+        "id": 411,
+        "name": "Haaland",
+        "team_id": 15,
+        "team": "Man City",
+        "position": "FWD",
+        "price": 15.9,
+        "selling_price": 15.9,
+        "xp": 6.91,
+        "xp_low": 0.36,
+        "xp_high": 13.47,
+        "risk": "middels",
+        "volatility": 0.74,
+        "fixture": "Spurs (H)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "SPU H",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 6.91
+          },
+          {
+            "gw": 20,
+            "label": "LEE A",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-defence",
+            "xp": 5.8
+          },
+          {
+            "gw": 21,
+            "label": "NOT H",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 7.37
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 82.8,
+        "news": "",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0.95,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 1.082,
+          "recent_multiplier": 1.101,
+          "recent_xgi90": 0.853,
+          "recent_minutes": 720.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.667
+        },
+        "historical_prior": {
+          "prev_minutes": 2953.0,
+          "prev_goal90": 0.823,
+          "prev_assist90": 0.244,
+          "goal_prior_used": 0.703,
+          "assist_prior_used": 0.222
+        },
+        "xp_breakdown": {
+          "appearance": 1.93,
+          "goals": 3.62,
+          "assists": 0.36,
+          "clean_sheet": 0.0,
+          "saves": 0,
+          "defensive": 0.01,
+          "bonus": 1.01,
+          "penalty": -0.01,
+          "conceded": 0,
+          "cards": 0,
+          "other_model_components": -0.01,
+          "displayed_sum": 6.91,
+          "reconciled": true
+        },
+        "captain": true,
+        "vice": false,
+        "set_pieces": {
+          "penalty_taker_share": 0.95,
+          "penalty_role": "first-choice",
+          "source": "set_piece_roles.json"
+        },
+        "confirmed_position": 9,
+        "confirmed_multiplier": 2
+      },
+      {
+        "id": 165,
+        "name": "João Pedro",
+        "team_id": 6,
+        "team": "Chelsea",
+        "position": "FWD",
+        "price": 7.7,
+        "selling_price": 7.7,
+        "xp": 2.28,
+        "xp_low": 0,
+        "xp_high": 5.99,
+        "risk": "høy",
+        "volatility": 1.27,
+        "fixture": "Newcastle (H)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "NEW H",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-defence",
+            "xp": 2.28
+          },
+          {
+            "gw": 20,
+            "label": "CRY A",
+            "difficulty": 4,
+            "difficulty_basis": "opponent-defence",
+            "xp": 2.98
+          },
+          {
+            "gw": 21,
+            "label": "SUN H",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 2.82
+          }
+        ],
+        "availability": 0.75,
+        "expected_minutes": 31.1,
+        "news": "Knee injury - 75% chance of playing",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 1.049,
+          "recent_multiplier": 1.062,
+          "recent_xgi90": 1.352,
+          "recent_minutes": 93.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.205
+        },
+        "historical_prior": {
+          "prev_minutes": 2658.0,
+          "prev_goal90": 0.508,
+          "prev_assist90": 0.305,
+          "goal_prior_used": 0.458,
+          "assist_prior_used": 0.266
+        },
+        "xp_breakdown": {
+          "appearance": 0.72,
+          "goals": 1.0,
+          "assists": 0.34,
+          "clean_sheet": 0.0,
+          "saves": 0,
+          "defensive": 0.0,
+          "bonus": 0.27,
+          "penalty": 0.0,
+          "conceded": 0,
+          "cards": -0.05,
+          "displayed_sum": 2.28,
+          "reconciled": true
+        },
+        "captain": false,
+        "vice": false,
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        },
+        "confirmed_position": 10,
+        "confirmed_multiplier": 1
+      },
+      {
+        "id": 569,
+        "name": "Gonzalo",
+        "team_id": 10,
+        "team": "Fulham",
+        "position": "FWD",
+        "price": 5.5,
+        "selling_price": 5.5,
+        "xp": 1.91,
+        "xp_low": 0,
+        "xp_high": 4.39,
+        "risk": "middels",
+        "volatility": 1.02,
+        "fixture": "Nott'm Forest (A)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "NOT A",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 1.91
+          },
+          {
+            "gw": 20,
+            "label": "SPU H",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 1.92
+          },
+          {
+            "gw": 21,
+            "label": "NEW A",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 1.96
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 56.8,
+        "news": "",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 1.002,
+          "recent_multiplier": 1.003,
+          "recent_xgi90": 0.375,
+          "recent_minutes": 202.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.359
+        },
+        "historical_prior": {
+          "prev_minutes": 0.0,
+          "prev_goal90": 0.0,
+          "prev_assist90": 0.0,
+          "goal_prior_used": 0.31,
+          "assist_prior_used": 0.15
+        },
+        "xp_breakdown": {
+          "appearance": 1.39,
+          "goals": 0.36,
+          "assists": 0.1,
+          "clean_sheet": 0.0,
+          "saves": 0,
+          "defensive": 0.0,
+          "bonus": 0.11,
+          "penalty": 0.0,
+          "conceded": 0,
+          "cards": -0.06,
+          "other_model_components": 0.01,
+          "displayed_sum": 1.91,
+          "reconciled": true
+        },
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        },
+        "captain": false,
+        "vice": false,
+        "confirmed_position": 11,
+        "confirmed_multiplier": 1
+      }
+    ],
+    "transfer_xi": [
+      {
+        "id": 496,
+        "name": "Kinsky",
+        "team_id": 19,
+        "team": "Spurs",
+        "position": "GK",
+        "price": 4.5,
+        "selling_price": 4.5,
+        "xp": 3.01,
+        "xp_low": 0.05,
+        "xp_high": 5.96,
+        "risk": "middels",
+        "volatility": 0.77,
+        "fixture": "Man City (A)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "MAN A",
+            "difficulty": 4,
+            "difficulty_basis": "opponent-attack",
+            "xp": 3.01
+          },
+          {
+            "gw": 20,
+            "label": "FUL A",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-attack",
+            "xp": 3.55
+          },
+          {
+            "gw": 21,
+            "label": "LEE H",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-attack",
+            "xp": 3.81
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 80.7,
+        "news": "",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 0.903,
+          "recent_multiplier": 0.93,
+          "recent_xgi90": 0.0,
+          "recent_minutes": 720.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.667
+        },
+        "historical_prior": {
+          "prev_minutes": 630.0,
+          "prev_goal90": 0.0,
+          "prev_assist90": 0.0,
+          "goal_prior_used": 0.006,
+          "assist_prior_used": 0.006
+        },
+        "xp_breakdown": {
+          "appearance": 1.9,
+          "goals": 0.01,
+          "assists": 0.0,
+          "clean_sheet": 0.75,
+          "saves": 0.53,
+          "defensive": 0,
+          "bonus": 0.25,
+          "penalty": 0.04,
+          "conceded": -0.48,
+          "cards": 0,
+          "other_model_components": 0.01,
+          "displayed_sum": 3.01,
+          "reconciled": true
+        },
+        "captain": false,
+        "vice": false,
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Gabriel",
+        "team_id": 1,
+        "team": "Arsenal",
+        "position": "DEF",
+        "price": 8.4,
+        "selling_price": 8.4,
+        "xp": 4.61,
+        "xp_low": 0,
+        "xp_high": 9.6,
+        "risk": "middels",
+        "volatility": 0.84,
+        "fixture": "Ipswich Town (H)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "IPS H",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-attack",
+            "xp": 4.61
+          },
+          {
+            "gw": 20,
+            "label": "BRE H",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-attack",
+            "xp": 3.92
+          },
+          {
+            "gw": 21,
+            "label": "HUL A",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-attack",
+            "xp": 3.8
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 81.0,
+        "news": "",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 0.939,
+          "recent_multiplier": 0.951,
+          "recent_xgi90": 0.094,
+          "recent_minutes": 630.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.636
+        },
+        "historical_prior": {
+          "prev_minutes": 2750.0,
+          "prev_goal90": 0.098,
+          "prev_assist90": 0.164,
+          "goal_prior_used": 0.088,
+          "assist_prior_used": 0.143
+        },
+        "xp_breakdown": {
+          "appearance": 1.9,
+          "goals": 0.78,
+          "assists": 0.33,
+          "clean_sheet": 1.23,
+          "saves": 0,
+          "defensive": 0.47,
+          "bonus": 0.33,
+          "penalty": 0.0,
+          "conceded": -0.28,
+          "cards": -0.16,
+          "other_model_components": 0.01,
+          "displayed_sum": 4.61,
+          "reconciled": true
+        },
+        "captain": false,
+        "vice": false,
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        }
+      },
+      {
+        "id": 8,
+        "name": "Calafiori",
+        "team_id": 1,
+        "team": "Arsenal",
+        "position": "DEF",
+        "price": 5.5,
+        "selling_price": 5.5,
+        "xp": 3.43,
+        "xp_low": 0,
+        "xp_high": 7.77,
+        "risk": "middels",
+        "volatility": 0.99,
+        "fixture": "Ipswich Town (H)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "IPS H",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-attack",
+            "xp": 3.43
+          },
+          {
+            "gw": 20,
+            "label": "BRE H",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-attack",
+            "xp": 2.89
+          },
+          {
+            "gw": 21,
+            "label": "HUL A",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-attack",
+            "xp": 2.8
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 58.3,
+        "news": "",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 0.955,
+          "recent_multiplier": 0.963,
+          "recent_xgi90": 0.091,
+          "recent_minutes": 321.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.471
+        },
+        "historical_prior": {
+          "prev_minutes": 1697.0,
+          "prev_goal90": 0.053,
+          "prev_assist90": 0.106,
+          "goal_prior_used": 0.054,
+          "assist_prior_used": 0.097
+        },
+        "xp_breakdown": {
+          "appearance": 1.51,
+          "goals": 0.38,
+          "assists": 0.48,
+          "clean_sheet": 1.16,
+          "saves": 0,
+          "defensive": 0.04,
+          "bonus": 0.16,
+          "penalty": 0.0,
+          "conceded": -0.19,
+          "cards": -0.11,
+          "displayed_sum": 3.43,
+          "reconciled": true
+        },
+        "captain": false,
+        "vice": false,
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        }
+      },
+      {
+        "id": 277,
+        "name": "Egan",
+        "team_id": 11,
+        "team": "Hull City",
+        "position": "DEF",
+        "price": 3.9,
+        "selling_price": 3.9,
+        "xp": 2.97,
+        "xp_low": 0,
+        "xp_high": 6.69,
+        "risk": "middels",
+        "volatility": 0.97,
+        "fixture": "Sunderland (A)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "SUN A",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-attack",
+            "xp": 2.97
+          },
+          {
+            "gw": 20,
+            "label": "NOT A",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-attack",
+            "xp": 2.83
+          },
+          {
+            "gw": 21,
+            "label": "ARS H",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-attack",
+            "xp": 3.19
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 71.3,
+        "news": "",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 0.931,
+          "recent_multiplier": 0.986,
+          "recent_xgi90": 0.269,
+          "recent_minutes": 510.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.586
+        },
+        "historical_prior": {
+          "prev_minutes": 482.0,
+          "prev_goal90": 0.0,
+          "prev_assist90": 0.0,
+          "goal_prior_used": 0.036,
+          "assist_prior_used": 0.052
+        },
+        "xp_breakdown": {
+          "appearance": 1.7,
+          "goals": 0.24,
+          "assists": 0.05,
+          "clean_sheet": 0.98,
+          "saves": 0,
+          "defensive": 0.43,
+          "bonus": 0.11,
+          "penalty": 0.0,
+          "conceded": -0.32,
+          "cards": -0.21,
+          "other_model_components": -0.01,
+          "displayed_sum": 2.97,
+          "reconciled": true
+        },
+        "captain": false,
+        "vice": false,
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        }
+      },
+      {
+        "id": 173,
+        "name": "Thomas",
+        "team_id": 7,
+        "team": "Coventry City",
+        "position": "DEF",
+        "price": 3.9,
+        "selling_price": 3.9,
+        "xp": 2.66,
+        "xp_low": 0,
+        "xp_high": 5.89,
+        "risk": "middels",
+        "volatility": 0.95,
+        "fixture": "Liverpool (A)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "LIV A",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-attack",
+            "xp": 2.66
+          },
+          {
+            "gw": 20,
+            "label": "IPS A",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-attack",
+            "xp": 3.03
+          },
+          {
+            "gw": 21,
+            "label": "EVE H",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-attack",
+            "xp": 2.96
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 70.9,
+        "news": "",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 0.931,
+          "recent_multiplier": 0.943,
+          "recent_xgi90": 0.054,
+          "recent_minutes": 630.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.636
+        },
+        "historical_prior": {
+          "prev_minutes": 0.0,
+          "prev_goal90": 0.0,
+          "prev_assist90": 0.0,
+          "goal_prior_used": 0.055,
+          "assist_prior_used": 0.08
+        },
+        "xp_breakdown": {
+          "appearance": 1.64,
+          "goals": 0.07,
+          "assists": 0.05,
+          "clean_sheet": 0.64,
+          "saves": 0,
+          "defensive": 0.55,
+          "bonus": 0.18,
+          "penalty": 0.0,
+          "conceded": -0.46,
+          "cards": 0,
+          "other_model_components": -0.01,
+          "displayed_sum": 2.66,
+          "reconciled": true
+        },
+        "captain": false,
+        "vice": false,
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        }
+      },
+      {
+        "id": 426,
+        "name": "B.Fernandes",
+        "team_id": 16,
+        "team": "Man Utd",
+        "position": "MID",
+        "price": 11.7,
+        "selling_price": 11.7,
+        "xp": 4.34,
+        "xp_low": 0,
+        "xp_high": 9.06,
+        "risk": "middels",
+        "volatility": 0.85,
+        "fixture": "Brighton (A)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "BRI A",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-defence",
+            "xp": 4.34
+          },
+          {
+            "gw": 20,
+            "label": "NEW H",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-defence",
+            "xp": 5.17
+          },
+          {
+            "gw": 21,
+            "label": "AST A",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 4.75
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 79.5,
+        "news": "",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 1.062,
+          "recent_multiplier": 1.079,
+          "recent_xgi90": 0.762,
+          "recent_minutes": 630.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.636
+        },
+        "historical_prior": {
+          "prev_minutes": 3065.0,
+          "prev_goal90": 0.264,
+          "prev_assist90": 0.705,
+          "goal_prior_used": 0.25,
+          "assist_prior_used": 0.576
+        },
+        "xp_breakdown": {
+          "appearance": 1.86,
+          "goals": 1.16,
+          "assists": 0.76,
+          "clean_sheet": 0.12,
+          "saves": 0,
+          "defensive": 0.13,
+          "bonus": 0.53,
+          "penalty": 0.0,
+          "conceded": 0,
+          "cards": -0.22,
+          "displayed_sum": 4.34,
+          "reconciled": true
+        },
+        "captain": false,
+        "vice": false,
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        }
+      },
+      {
+        "id": 290,
+        "name": "Slater",
+        "team_id": 11,
+        "team": "Hull City",
+        "position": "MID",
+        "price": 4.5,
+        "selling_price": 4.5,
+        "xp": 3.33,
+        "xp_low": 0.0,
+        "xp_high": 6.66,
+        "risk": "middels",
+        "volatility": 0.78,
+        "fixture": "Sunderland (A)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "SUN A",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 3.33
+          },
+          {
+            "gw": 20,
+            "label": "NOT A",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 3.2
+          },
+          {
+            "gw": 21,
+            "label": "ARS H",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-defence",
+            "xp": 3.3
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 84.0,
+        "news": "",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 0.929,
+          "recent_multiplier": 0.948,
+          "recent_xgi90": 0.089,
+          "recent_minutes": 712.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.664
+        },
+        "historical_prior": {
+          "prev_minutes": 0.0,
+          "prev_goal90": 0.0,
+          "prev_assist90": 0.0,
+          "goal_prior_used": 0.2,
+          "assist_prior_used": 0.18
+        },
+        "xp_breakdown": {
+          "appearance": 1.94,
+          "goals": 0.48,
+          "assists": 0.37,
+          "clean_sheet": 0.27,
+          "saves": 0,
+          "defensive": 0.24,
+          "bonus": 0.19,
+          "penalty": 0.0,
+          "conceded": 0,
+          "cards": -0.16,
+          "displayed_sum": 3.33,
+          "reconciled": true
+        },
+        "captain": false,
+        "vice": false,
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        }
+      },
+      {
+        "id": 124,
+        "name": "Groß",
+        "team_id": 5,
+        "team": "Brighton",
+        "position": "MID",
+        "price": 6.4,
+        "selling_price": null,
+        "xp": 6.06,
+        "xp_low": 0.07,
+        "xp_high": 12.05,
+        "risk": "middels",
+        "volatility": 0.77,
+        "fixture": "Man Utd (H)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "MAN H",
+            "difficulty": 4,
+            "difficulty_basis": "opponent-defence",
+            "xp": 6.06
+          },
+          {
+            "gw": 20,
+            "label": "BOU H",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 5.81
+          },
+          {
+            "gw": 21,
+            "label": "BRE A",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 5.11
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 83.9,
+        "news": "",
+        "change": "in",
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 1.028,
+          "recent_multiplier": 1.05,
+          "recent_xgi90": 0.602,
+          "recent_minutes": 720.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.667
+        },
+        "historical_prior": {
+          "prev_minutes": 1636.0,
+          "prev_goal90": 0.055,
+          "prev_assist90": 0.33,
+          "goal_prior_used": 0.106,
+          "assist_prior_used": 0.277
+        },
+        "xp_breakdown": {
+          "appearance": 1.94,
+          "goals": 1.75,
+          "assists": 1.44,
+          "clean_sheet": 0.36,
+          "saves": 0,
+          "defensive": 0.15,
+          "bonus": 0.62,
+          "penalty": 0.0,
+          "conceded": 0,
+          "cards": -0.21,
+          "other_model_components": 0.01,
+          "displayed_sum": 6.06,
+          "reconciled": true
+        },
+        "captain": false,
+        "vice": true,
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        }
+      },
+      {
+        "id": 453,
+        "name": "Barnes",
+        "team_id": 17,
+        "team": "Newcastle",
+        "position": "MID",
+        "price": 6.7,
+        "selling_price": null,
+        "xp": 5.39,
+        "xp_low": 0,
+        "xp_high": 11.23,
+        "risk": "middels",
+        "volatility": 0.84,
+        "fixture": "Chelsea (A)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "CHE A",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 5.39
+          },
+          {
+            "gw": 20,
+            "label": "MAN A",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 5.53
+          },
+          {
+            "gw": 21,
+            "label": "FUL H",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 4.92
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 80.0,
+        "news": "",
+        "change": "in",
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 1.013,
+          "recent_multiplier": 1.064,
+          "recent_xgi90": 0.691,
+          "recent_minutes": 609.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.628
+        },
+        "historical_prior": {
+          "prev_minutes": 1951.0,
+          "prev_goal90": 0.323,
+          "prev_assist90": 0.046,
+          "goal_prior_used": 0.284,
+          "assist_prior_used": 0.088
+        },
+        "xp_breakdown": {
+          "appearance": 1.83,
+          "goals": 2.17,
+          "assists": 0.59,
+          "clean_sheet": 0.24,
+          "saves": 0,
+          "defensive": 0.09,
+          "bonus": 0.52,
+          "penalty": 0.0,
+          "conceded": 0,
+          "cards": -0.05,
+          "displayed_sum": 5.39,
+          "reconciled": true
+        },
+        "captain": false,
+        "vice": false,
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        }
+      },
+      {
+        "id": 411,
+        "name": "Haaland",
+        "team_id": 15,
+        "team": "Man City",
+        "position": "FWD",
+        "price": 15.9,
+        "selling_price": 15.9,
+        "xp": 6.91,
+        "xp_low": 0.36,
+        "xp_high": 13.47,
+        "risk": "middels",
+        "volatility": 0.74,
+        "fixture": "Spurs (H)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "SPU H",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 6.91
+          },
+          {
+            "gw": 20,
+            "label": "LEE A",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-defence",
+            "xp": 5.8
+          },
+          {
+            "gw": 21,
+            "label": "NOT H",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 7.37
+          }
+        ],
+        "availability": 1.0,
+        "expected_minutes": 82.8,
+        "news": "",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0.95,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 1.082,
+          "recent_multiplier": 1.101,
+          "recent_xgi90": 0.853,
+          "recent_minutes": 720.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.667
+        },
+        "historical_prior": {
+          "prev_minutes": 2953.0,
+          "prev_goal90": 0.823,
+          "prev_assist90": 0.244,
+          "goal_prior_used": 0.703,
+          "assist_prior_used": 0.222
+        },
+        "xp_breakdown": {
+          "appearance": 1.93,
+          "goals": 3.62,
+          "assists": 0.36,
+          "clean_sheet": 0.0,
+          "saves": 0,
+          "defensive": 0.01,
+          "bonus": 1.01,
+          "penalty": -0.01,
+          "conceded": 0,
+          "cards": 0,
+          "other_model_components": -0.01,
+          "displayed_sum": 6.91,
+          "reconciled": true
+        },
+        "captain": true,
+        "vice": false,
+        "set_pieces": {
+          "penalty_taker_share": 0.95,
+          "penalty_role": "first-choice",
+          "source": "set_piece_roles.json"
+        }
+      },
+      {
+        "id": 165,
+        "name": "João Pedro",
+        "team_id": 6,
+        "team": "Chelsea",
+        "position": "FWD",
+        "price": 7.7,
+        "selling_price": 7.7,
+        "xp": 2.28,
+        "xp_low": 0,
+        "xp_high": 5.99,
+        "risk": "høy",
+        "volatility": 1.27,
+        "fixture": "Newcastle (H)",
+        "fixture_outlook": [
+          {
+            "gw": 19,
+            "label": "NEW H",
+            "difficulty": 2,
+            "difficulty_basis": "opponent-defence",
+            "xp": 2.28
+          },
+          {
+            "gw": 20,
+            "label": "CRY A",
+            "difficulty": 4,
+            "difficulty_basis": "opponent-defence",
+            "xp": 2.98
+          },
+          {
+            "gw": 21,
+            "label": "SUN H",
+            "difficulty": 3,
+            "difficulty_basis": "opponent-defence",
+            "xp": 2.82
+          }
+        ],
+        "availability": 0.75,
+        "expected_minutes": 31.1,
+        "news": "Knee injury - 75% chance of playing",
+        "change": null,
+        "set_piece_role": {
+          "penalty_taker_share": 0,
+          "source_version": "2026-08-28-manual-v2"
+        },
+        "form": {
+          "season_multiplier": 1.049,
+          "recent_multiplier": 1.062,
+          "recent_xgi90": 1.352,
+          "recent_minutes": 93.0,
+          "recent_matches": 8,
+          "recent_confidence": 0.205
+        },
+        "historical_prior": {
+          "prev_minutes": 2658.0,
+          "prev_goal90": 0.508,
+          "prev_assist90": 0.305,
+          "goal_prior_used": 0.458,
+          "assist_prior_used": 0.266
+        },
+        "xp_breakdown": {
+          "appearance": 0.72,
+          "goals": 1.0,
+          "assists": 0.34,
+          "clean_sheet": 0.0,
+          "saves": 0,
+          "defensive": 0.0,
+          "bonus": 0.27,
+          "penalty": 0.0,
+          "conceded": 0,
+          "cards": -0.05,
+          "displayed_sum": 2.28,
+          "reconciled": true
+        },
+        "captain": false,
+        "vice": false,
+        "set_pieces": {
+          "penalty_taker_share": 0.0,
+          "penalty_role": "unknown",
+          "source": "none"
+        }
+      }
+    ]
+  },
+  "lineup": [
+    {
+      "id": 496,
+      "name": "Kinsky",
+      "team_id": 19,
+      "team": "Spurs",
+      "position": "GK",
+      "price": 4.5,
+      "selling_price": 4.5,
+      "xp": 3.01,
+      "xp_low": 0.05,
+      "xp_high": 5.96,
+      "risk": "middels",
+      "volatility": 0.77,
+      "fixture": "Man City (A)",
+      "fixture_outlook": [
+        {
+          "gw": 19,
+          "label": "MAN A",
+          "difficulty": 4,
+          "difficulty_basis": "opponent-attack",
+          "xp": 3.01
+        },
+        {
+          "gw": 20,
+          "label": "FUL A",
+          "difficulty": 2,
+          "difficulty_basis": "opponent-attack",
+          "xp": 3.55
+        },
+        {
+          "gw": 21,
+          "label": "LEE H",
+          "difficulty": 2,
+          "difficulty_basis": "opponent-attack",
+          "xp": 3.81
+        }
+      ],
+      "availability": 1.0,
+      "expected_minutes": 80.7,
+      "news": "",
+      "change": null,
+      "set_piece_role": {
+        "penalty_taker_share": 0,
+        "source_version": "2026-08-28-manual-v2"
+      },
+      "form": {
+        "season_multiplier": 0.903,
+        "recent_multiplier": 0.93,
+        "recent_xgi90": 0.0,
+        "recent_minutes": 720.0,
+        "recent_matches": 8,
+        "recent_confidence": 0.667
+      },
+      "historical_prior": {
+        "prev_minutes": 630.0,
+        "prev_goal90": 0.0,
+        "prev_assist90": 0.0,
+        "goal_prior_used": 0.006,
+        "assist_prior_used": 0.006
+      },
+      "xp_breakdown": {
+        "appearance": 1.9,
+        "goals": 0.01,
+        "assists": 0.0,
+        "clean_sheet": 0.75,
+        "saves": 0.53,
+        "defensive": 0,
+        "bonus": 0.25,
+        "penalty": 0.04,
+        "conceded": -0.48,
+        "cards": 0,
+        "other_model_components": 0.01,
+        "displayed_sum": 3.01,
+        "reconciled": true
+      },
+      "captain": false,
+      "vice": false,
+      "set_pieces": {
+        "penalty_taker_share": 0.0,
+        "penalty_role": "unknown",
+        "source": "none"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Gabriel",
+      "team_id": 1,
+      "team": "Arsenal",
+      "position": "DEF",
+      "price": 8.4,
+      "selling_price": 8.4,
+      "xp": 4.61,
+      "xp_low": 0,
+      "xp_high": 9.6,
+      "risk": "middels",
+      "volatility": 0.84,
+      "fixture": "Ipswich Town (H)",
+      "fixture_outlook": [
+        {
+          "gw": 19,
+          "label": "IPS H",
+          "difficulty": 2,
+          "difficulty_basis": "opponent-attack",
+          "xp": 4.61
+        },
+        {
+          "gw": 20,
+          "label": "BRE H",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-attack",
+          "xp": 3.92
+        },
+        {
+          "gw": 21,
+          "label": "HUL A",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-attack",
+          "xp": 3.8
+        }
+      ],
+      "availability": 1.0,
+      "expected_minutes": 81.0,
+      "news": "",
+      "change": null,
+      "set_piece_role": {
+        "penalty_taker_share": 0,
+        "source_version": "2026-08-28-manual-v2"
+      },
+      "form": {
+        "season_multiplier": 0.939,
+        "recent_multiplier": 0.951,
+        "recent_xgi90": 0.094,
+        "recent_minutes": 630.0,
+        "recent_matches": 8,
+        "recent_confidence": 0.636
+      },
+      "historical_prior": {
+        "prev_minutes": 2750.0,
+        "prev_goal90": 0.098,
+        "prev_assist90": 0.164,
+        "goal_prior_used": 0.088,
+        "assist_prior_used": 0.143
+      },
+      "xp_breakdown": {
+        "appearance": 1.9,
+        "goals": 0.78,
+        "assists": 0.33,
+        "clean_sheet": 1.23,
+        "saves": 0,
+        "defensive": 0.47,
+        "bonus": 0.33,
+        "penalty": 0.0,
+        "conceded": -0.28,
+        "cards": -0.16,
+        "other_model_components": 0.01,
+        "displayed_sum": 4.61,
+        "reconciled": true
+      },
+      "captain": false,
+      "vice": false,
+      "set_pieces": {
+        "penalty_taker_share": 0.0,
+        "penalty_role": "unknown",
+        "source": "none"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Calafiori",
+      "team_id": 1,
+      "team": "Arsenal",
+      "position": "DEF",
+      "price": 5.5,
+      "selling_price": 5.5,
+      "xp": 3.43,
+      "xp_low": 0,
+      "xp_high": 7.77,
+      "risk": "middels",
+      "volatility": 0.99,
+      "fixture": "Ipswich Town (H)",
+      "fixture_outlook": [
+        {
+          "gw": 19,
+          "label": "IPS H",
+          "difficulty": 2,
+          "difficulty_basis": "opponent-attack",
+          "xp": 3.43
+        },
+        {
+          "gw": 20,
+          "label": "BRE H",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-attack",
+          "xp": 2.89
+        },
+        {
+          "gw": 21,
+          "label": "HUL A",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-attack",
+          "xp": 2.8
+        }
+      ],
+      "availability": 1.0,
+      "expected_minutes": 58.3,
+      "news": "",
+      "change": null,
+      "set_piece_role": {
+        "penalty_taker_share": 0,
+        "source_version": "2026-08-28-manual-v2"
+      },
+      "form": {
+        "season_multiplier": 0.955,
+        "recent_multiplier": 0.963,
+        "recent_xgi90": 0.091,
+        "recent_minutes": 321.0,
+        "recent_matches": 8,
+        "recent_confidence": 0.471
+      },
+      "historical_prior": {
+        "prev_minutes": 1697.0,
+        "prev_goal90": 0.053,
+        "prev_assist90": 0.106,
+        "goal_prior_used": 0.054,
+        "assist_prior_used": 0.097
+      },
+      "xp_breakdown": {
+        "appearance": 1.51,
+        "goals": 0.38,
+        "assists": 0.48,
+        "clean_sheet": 1.16,
+        "saves": 0,
+        "defensive": 0.04,
+        "bonus": 0.16,
+        "penalty": 0.0,
+        "conceded": -0.19,
+        "cards": -0.11,
+        "displayed_sum": 3.43,
+        "reconciled": true
+      },
+      "captain": false,
+      "vice": false,
+      "set_pieces": {
+        "penalty_taker_share": 0.0,
+        "penalty_role": "unknown",
+        "source": "none"
+      }
+    },
+    {
+      "id": 277,
+      "name": "Egan",
+      "team_id": 11,
+      "team": "Hull City",
+      "position": "DEF",
+      "price": 3.9,
+      "selling_price": 3.9,
+      "xp": 2.97,
+      "xp_low": 0,
+      "xp_high": 6.69,
+      "risk": "middels",
+      "volatility": 0.97,
+      "fixture": "Sunderland (A)",
+      "fixture_outlook": [
+        {
+          "gw": 19,
+          "label": "SUN A",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-attack",
+          "xp": 2.97
+        },
+        {
+          "gw": 20,
+          "label": "NOT A",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-attack",
+          "xp": 2.83
+        },
+        {
+          "gw": 21,
+          "label": "ARS H",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-attack",
+          "xp": 3.19
+        }
+      ],
+      "availability": 1.0,
+      "expected_minutes": 71.3,
+      "news": "",
+      "change": null,
+      "set_piece_role": {
+        "penalty_taker_share": 0,
+        "source_version": "2026-08-28-manual-v2"
+      },
+      "form": {
+        "season_multiplier": 0.931,
+        "recent_multiplier": 0.986,
+        "recent_xgi90": 0.269,
+        "recent_minutes": 510.0,
+        "recent_matches": 8,
+        "recent_confidence": 0.586
+      },
+      "historical_prior": {
+        "prev_minutes": 482.0,
+        "prev_goal90": 0.0,
+        "prev_assist90": 0.0,
+        "goal_prior_used": 0.036,
+        "assist_prior_used": 0.052
+      },
+      "xp_breakdown": {
+        "appearance": 1.7,
+        "goals": 0.24,
+        "assists": 0.05,
+        "clean_sheet": 0.98,
+        "saves": 0,
+        "defensive": 0.43,
+        "bonus": 0.11,
+        "penalty": 0.0,
+        "conceded": -0.32,
+        "cards": -0.21,
+        "other_model_components": -0.01,
+        "displayed_sum": 2.97,
+        "reconciled": true
+      },
+      "captain": false,
+      "vice": false,
+      "set_pieces": {
+        "penalty_taker_share": 0.0,
+        "penalty_role": "unknown",
+        "source": "none"
+      }
+    },
+    {
+      "id": 173,
+      "name": "Thomas",
+      "team_id": 7,
+      "team": "Coventry City",
+      "position": "DEF",
+      "price": 3.9,
+      "selling_price": 3.9,
+      "xp": 2.66,
+      "xp_low": 0,
+      "xp_high": 5.89,
+      "risk": "middels",
+      "volatility": 0.95,
+      "fixture": "Liverpool (A)",
+      "fixture_outlook": [
+        {
+          "gw": 19,
+          "label": "LIV A",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-attack",
+          "xp": 2.66
+        },
+        {
+          "gw": 20,
+          "label": "IPS A",
+          "difficulty": 2,
+          "difficulty_basis": "opponent-attack",
+          "xp": 3.03
+        },
+        {
+          "gw": 21,
+          "label": "EVE H",
+          "difficulty": 2,
+          "difficulty_basis": "opponent-attack",
+          "xp": 2.96
+        }
+      ],
+      "availability": 1.0,
+      "expected_minutes": 70.9,
+      "news": "",
+      "change": null,
+      "set_piece_role": {
+        "penalty_taker_share": 0,
+        "source_version": "2026-08-28-manual-v2"
+      },
+      "form": {
+        "season_multiplier": 0.931,
+        "recent_multiplier": 0.943,
+        "recent_xgi90": 0.054,
+        "recent_minutes": 630.0,
+        "recent_matches": 8,
+        "recent_confidence": 0.636
+      },
+      "historical_prior": {
+        "prev_minutes": 0.0,
+        "prev_goal90": 0.0,
+        "prev_assist90": 0.0,
+        "goal_prior_used": 0.055,
+        "assist_prior_used": 0.08
+      },
+      "xp_breakdown": {
+        "appearance": 1.64,
+        "goals": 0.07,
+        "assists": 0.05,
+        "clean_sheet": 0.64,
+        "saves": 0,
+        "defensive": 0.55,
+        "bonus": 0.18,
+        "penalty": 0.0,
+        "conceded": -0.46,
+        "cards": 0,
+        "other_model_components": -0.01,
+        "displayed_sum": 2.66,
+        "reconciled": true
+      },
+      "captain": false,
+      "vice": false,
+      "set_pieces": {
+        "penalty_taker_share": 0.0,
+        "penalty_role": "unknown",
+        "source": "none"
+      }
+    },
+    {
+      "id": 426,
+      "name": "B.Fernandes",
+      "team_id": 16,
+      "team": "Man Utd",
+      "position": "MID",
+      "price": 11.7,
+      "selling_price": 11.7,
+      "xp": 4.34,
+      "xp_low": 0,
+      "xp_high": 9.06,
+      "risk": "middels",
+      "volatility": 0.85,
+      "fixture": "Brighton (A)",
+      "fixture_outlook": [
+        {
+          "gw": 19,
+          "label": "BRI A",
+          "difficulty": 2,
+          "difficulty_basis": "opponent-defence",
+          "xp": 4.34
+        },
+        {
+          "gw": 20,
+          "label": "NEW H",
+          "difficulty": 2,
+          "difficulty_basis": "opponent-defence",
+          "xp": 5.17
+        },
+        {
+          "gw": 21,
+          "label": "AST A",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-defence",
+          "xp": 4.75
+        }
+      ],
+      "availability": 1.0,
+      "expected_minutes": 79.5,
+      "news": "",
+      "change": null,
+      "set_piece_role": {
+        "penalty_taker_share": 0,
+        "source_version": "2026-08-28-manual-v2"
+      },
+      "form": {
+        "season_multiplier": 1.062,
+        "recent_multiplier": 1.079,
+        "recent_xgi90": 0.762,
+        "recent_minutes": 630.0,
+        "recent_matches": 8,
+        "recent_confidence": 0.636
+      },
+      "historical_prior": {
+        "prev_minutes": 3065.0,
+        "prev_goal90": 0.264,
+        "prev_assist90": 0.705,
+        "goal_prior_used": 0.25,
+        "assist_prior_used": 0.576
+      },
+      "xp_breakdown": {
+        "appearance": 1.86,
+        "goals": 1.16,
+        "assists": 0.76,
+        "clean_sheet": 0.12,
+        "saves": 0,
+        "defensive": 0.13,
+        "bonus": 0.53,
+        "penalty": 0.0,
+        "conceded": 0,
+        "cards": -0.22,
+        "displayed_sum": 4.34,
+        "reconciled": true
+      },
+      "captain": false,
+      "vice": false,
+      "set_pieces": {
+        "penalty_taker_share": 0.0,
+        "penalty_role": "unknown",
+        "source": "none"
+      }
+    },
+    {
+      "id": 290,
+      "name": "Slater",
+      "team_id": 11,
+      "team": "Hull City",
+      "position": "MID",
+      "price": 4.5,
+      "selling_price": 4.5,
+      "xp": 3.33,
+      "xp_low": 0.0,
+      "xp_high": 6.66,
+      "risk": "middels",
+      "volatility": 0.78,
+      "fixture": "Sunderland (A)",
+      "fixture_outlook": [
+        {
+          "gw": 19,
+          "label": "SUN A",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-defence",
+          "xp": 3.33
+        },
+        {
+          "gw": 20,
+          "label": "NOT A",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-defence",
+          "xp": 3.2
+        },
+        {
+          "gw": 21,
+          "label": "ARS H",
+          "difficulty": 2,
+          "difficulty_basis": "opponent-defence",
+          "xp": 3.3
+        }
+      ],
+      "availability": 1.0,
+      "expected_minutes": 84.0,
+      "news": "",
+      "change": null,
+      "set_piece_role": {
+        "penalty_taker_share": 0,
+        "source_version": "2026-08-28-manual-v2"
+      },
+      "form": {
+        "season_multiplier": 0.929,
+        "recent_multiplier": 0.948,
+        "recent_xgi90": 0.089,
+        "recent_minutes": 712.0,
+        "recent_matches": 8,
+        "recent_confidence": 0.664
+      },
+      "historical_prior": {
+        "prev_minutes": 0.0,
+        "prev_goal90": 0.0,
+        "prev_assist90": 0.0,
+        "goal_prior_used": 0.2,
+        "assist_prior_used": 0.18
+      },
+      "xp_breakdown": {
+        "appearance": 1.94,
+        "goals": 0.48,
+        "assists": 0.37,
+        "clean_sheet": 0.27,
+        "saves": 0,
+        "defensive": 0.24,
+        "bonus": 0.19,
+        "penalty": 0.0,
+        "conceded": 0,
+        "cards": -0.16,
+        "displayed_sum": 3.33,
+        "reconciled": true
+      },
+      "captain": false,
+      "vice": false,
+      "set_pieces": {
+        "penalty_taker_share": 0.0,
+        "penalty_role": "unknown",
+        "source": "none"
+      }
+    },
+    {
+      "id": 124,
+      "name": "Groß",
+      "team_id": 5,
+      "team": "Brighton",
+      "position": "MID",
+      "price": 6.4,
+      "selling_price": null,
+      "xp": 6.06,
+      "xp_low": 0.07,
+      "xp_high": 12.05,
+      "risk": "middels",
+      "volatility": 0.77,
+      "fixture": "Man Utd (H)",
+      "fixture_outlook": [
+        {
+          "gw": 19,
+          "label": "MAN H",
+          "difficulty": 4,
+          "difficulty_basis": "opponent-defence",
+          "xp": 6.06
+        },
+        {
+          "gw": 20,
+          "label": "BOU H",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-defence",
+          "xp": 5.81
+        },
+        {
+          "gw": 21,
+          "label": "BRE A",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-defence",
+          "xp": 5.11
+        }
+      ],
+      "availability": 1.0,
+      "expected_minutes": 83.9,
+      "news": "",
+      "change": "in",
+      "set_piece_role": {
+        "penalty_taker_share": 0,
+        "source_version": "2026-08-28-manual-v2"
+      },
+      "form": {
+        "season_multiplier": 1.028,
+        "recent_multiplier": 1.05,
+        "recent_xgi90": 0.602,
+        "recent_minutes": 720.0,
+        "recent_matches": 8,
+        "recent_confidence": 0.667
+      },
+      "historical_prior": {
+        "prev_minutes": 1636.0,
+        "prev_goal90": 0.055,
+        "prev_assist90": 0.33,
+        "goal_prior_used": 0.106,
+        "assist_prior_used": 0.277
+      },
+      "xp_breakdown": {
+        "appearance": 1.94,
+        "goals": 1.75,
+        "assists": 1.44,
+        "clean_sheet": 0.36,
+        "saves": 0,
+        "defensive": 0.15,
+        "bonus": 0.62,
+        "penalty": 0.0,
+        "conceded": 0,
+        "cards": -0.21,
+        "other_model_components": 0.01,
+        "displayed_sum": 6.06,
+        "reconciled": true
+      },
+      "captain": false,
+      "vice": true,
+      "set_pieces": {
+        "penalty_taker_share": 0.0,
+        "penalty_role": "unknown",
+        "source": "none"
+      }
+    },
+    {
+      "id": 453,
+      "name": "Barnes",
+      "team_id": 17,
+      "team": "Newcastle",
+      "position": "MID",
+      "price": 6.7,
+      "selling_price": null,
+      "xp": 5.39,
+      "xp_low": 0,
+      "xp_high": 11.23,
+      "risk": "middels",
+      "volatility": 0.84,
+      "fixture": "Chelsea (A)",
+      "fixture_outlook": [
+        {
+          "gw": 19,
+          "label": "CHE A",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-defence",
+          "xp": 5.39
+        },
+        {
+          "gw": 20,
+          "label": "MAN A",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-defence",
+          "xp": 5.53
+        },
+        {
+          "gw": 21,
+          "label": "FUL H",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-defence",
+          "xp": 4.92
+        }
+      ],
+      "availability": 1.0,
+      "expected_minutes": 80.0,
+      "news": "",
+      "change": "in",
+      "set_piece_role": {
+        "penalty_taker_share": 0,
+        "source_version": "2026-08-28-manual-v2"
+      },
+      "form": {
+        "season_multiplier": 1.013,
+        "recent_multiplier": 1.064,
+        "recent_xgi90": 0.691,
+        "recent_minutes": 609.0,
+        "recent_matches": 8,
+        "recent_confidence": 0.628
+      },
+      "historical_prior": {
+        "prev_minutes": 1951.0,
+        "prev_goal90": 0.323,
+        "prev_assist90": 0.046,
+        "goal_prior_used": 0.284,
+        "assist_prior_used": 0.088
+      },
+      "xp_breakdown": {
+        "appearance": 1.83,
+        "goals": 2.17,
+        "assists": 0.59,
+        "clean_sheet": 0.24,
+        "saves": 0,
+        "defensive": 0.09,
+        "bonus": 0.52,
+        "penalty": 0.0,
+        "conceded": 0,
+        "cards": -0.05,
+        "displayed_sum": 5.39,
+        "reconciled": true
+      },
+      "captain": false,
+      "vice": false,
+      "set_pieces": {
+        "penalty_taker_share": 0.0,
+        "penalty_role": "unknown",
+        "source": "none"
+      }
+    },
+    {
+      "id": 411,
+      "name": "Haaland",
+      "team_id": 15,
+      "team": "Man City",
+      "position": "FWD",
+      "price": 15.9,
+      "selling_price": 15.9,
+      "xp": 6.91,
+      "xp_low": 0.36,
+      "xp_high": 13.47,
+      "risk": "middels",
+      "volatility": 0.74,
+      "fixture": "Spurs (H)",
+      "fixture_outlook": [
+        {
+          "gw": 19,
+          "label": "SPU H",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-defence",
+          "xp": 6.91
+        },
+        {
+          "gw": 20,
+          "label": "LEE A",
+          "difficulty": 2,
+          "difficulty_basis": "opponent-defence",
+          "xp": 5.8
+        },
+        {
+          "gw": 21,
+          "label": "NOT H",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-defence",
+          "xp": 7.37
+        }
+      ],
+      "availability": 1.0,
+      "expected_minutes": 82.8,
+      "news": "",
+      "change": null,
+      "set_piece_role": {
+        "penalty_taker_share": 0.95,
+        "source_version": "2026-08-28-manual-v2"
+      },
+      "form": {
+        "season_multiplier": 1.082,
+        "recent_multiplier": 1.101,
+        "recent_xgi90": 0.853,
+        "recent_minutes": 720.0,
+        "recent_matches": 8,
+        "recent_confidence": 0.667
+      },
+      "historical_prior": {
+        "prev_minutes": 2953.0,
+        "prev_goal90": 0.823,
+        "prev_assist90": 0.244,
+        "goal_prior_used": 0.703,
+        "assist_prior_used": 0.222
+      },
+      "xp_breakdown": {
+        "appearance": 1.93,
+        "goals": 3.62,
+        "assists": 0.36,
+        "clean_sheet": 0.0,
+        "saves": 0,
+        "defensive": 0.01,
+        "bonus": 1.01,
+        "penalty": -0.01,
+        "conceded": 0,
+        "cards": 0,
+        "other_model_components": -0.01,
+        "displayed_sum": 6.91,
+        "reconciled": true
+      },
+      "captain": true,
+      "vice": false,
+      "set_pieces": {
+        "penalty_taker_share": 0.95,
+        "penalty_role": "first-choice",
+        "source": "set_piece_roles.json"
+      }
+    },
+    {
+      "id": 165,
+      "name": "João Pedro",
+      "team_id": 6,
+      "team": "Chelsea",
+      "position": "FWD",
+      "price": 7.7,
+      "selling_price": 7.7,
+      "xp": 2.28,
+      "xp_low": 0,
+      "xp_high": 5.99,
+      "risk": "høy",
+      "volatility": 1.27,
+      "fixture": "Newcastle (H)",
+      "fixture_outlook": [
+        {
+          "gw": 19,
+          "label": "NEW H",
+          "difficulty": 2,
+          "difficulty_basis": "opponent-defence",
+          "xp": 2.28
+        },
+        {
+          "gw": 20,
+          "label": "CRY A",
+          "difficulty": 4,
+          "difficulty_basis": "opponent-defence",
+          "xp": 2.98
+        },
+        {
+          "gw": 21,
+          "label": "SUN H",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-defence",
+          "xp": 2.82
+        }
+      ],
+      "availability": 0.75,
+      "expected_minutes": 31.1,
+      "news": "Knee injury - 75% chance of playing",
+      "change": null,
+      "set_piece_role": {
+        "penalty_taker_share": 0,
+        "source_version": "2026-08-28-manual-v2"
+      },
+      "form": {
+        "season_multiplier": 1.049,
+        "recent_multiplier": 1.062,
+        "recent_xgi90": 1.352,
+        "recent_minutes": 93.0,
+        "recent_matches": 8,
+        "recent_confidence": 0.205
+      },
+      "historical_prior": {
+        "prev_minutes": 2658.0,
+        "prev_goal90": 0.508,
+        "prev_assist90": 0.305,
+        "goal_prior_used": 0.458,
+        "assist_prior_used": 0.266
+      },
+      "xp_breakdown": {
+        "appearance": 0.72,
+        "goals": 1.0,
+        "assists": 0.34,
+        "clean_sheet": 0.0,
+        "saves": 0,
+        "defensive": 0.0,
+        "bonus": 0.27,
+        "penalty": 0.0,
+        "conceded": 0,
+        "cards": -0.05,
+        "displayed_sum": 2.28,
+        "reconciled": true
+      },
+      "captain": false,
+      "vice": false,
+      "set_pieces": {
+        "penalty_taker_share": 0.0,
+        "penalty_role": "unknown",
+        "source": "none"
+      }
+    }
+  ],
+  "bench": [
+    {
+      "id": 418,
+      "name": "Maguire",
+      "team_id": 16,
+      "team": "Man Utd",
+      "position": "DEF",
+      "price": 4.5,
+      "selling_price": 4.5,
+      "xp": 1.76,
+      "xp_low": 0,
+      "xp_high": 4.46,
+      "risk": "høy",
+      "volatility": 1.2,
+      "fixture": "Brighton (A)",
+      "fixture_outlook": [
+        {
+          "gw": 19,
+          "label": "BRI A",
+          "difficulty": 4,
+          "difficulty_basis": "opponent-attack",
+          "xp": 1.76
+        },
+        {
+          "gw": 20,
+          "label": "NEW H",
+          "difficulty": 4,
+          "difficulty_basis": "opponent-attack",
+          "xp": 2.1
+        },
+        {
+          "gw": 21,
+          "label": "AST A",
+          "difficulty": 4,
+          "difficulty_basis": "opponent-attack",
+          "xp": 2.0
+        }
+      ],
+      "availability": 1.0,
+      "expected_minutes": 72.6,
+      "news": "",
+      "change": null,
+      "set_piece_role": {
+        "penalty_taker_share": 0,
+        "source_version": "2026-08-28-manual-v2"
+      },
+      "form": {
+        "season_multiplier": 0.939,
+        "recent_multiplier": 0.978,
+        "recent_xgi90": 0.224,
+        "recent_minutes": 504.0,
+        "recent_matches": 8,
+        "recent_confidence": 0.583
+      },
+      "historical_prior": {
+        "prev_minutes": 1649.0,
+        "prev_goal90": 0.055,
+        "prev_assist90": 0.109,
+        "goal_prior_used": 0.055,
+        "assist_prior_used": 0.099
+      },
+      "xp_breakdown": {
+        "appearance": 1.72,
+        "goals": 0.07,
+        "assists": 0.19,
+        "clean_sheet": 0.43,
+        "saves": 0,
+        "defensive": 0.2,
+        "bonus": 0.07,
+        "penalty": 0.0,
+        "conceded": -0.6,
+        "cards": -0.32,
+        "displayed_sum": 1.76,
+        "reconciled": true
+      },
+      "set_pieces": {
+        "penalty_taker_share": 0.0,
+        "penalty_role": "unknown",
+        "source": "none"
+      }
+    },
+    {
+      "id": 569,
+      "name": "Gonzalo",
+      "team_id": 10,
+      "team": "Fulham",
+      "position": "FWD",
+      "price": 5.5,
+      "selling_price": 5.5,
+      "xp": 1.91,
+      "xp_low": 0,
+      "xp_high": 4.39,
+      "risk": "middels",
+      "volatility": 1.02,
+      "fixture": "Nott'm Forest (A)",
+      "fixture_outlook": [
+        {
+          "gw": 19,
+          "label": "NOT A",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-defence",
+          "xp": 1.91
+        },
+        {
+          "gw": 20,
+          "label": "SPU H",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-defence",
+          "xp": 1.92
+        },
+        {
+          "gw": 21,
+          "label": "NEW A",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-defence",
+          "xp": 1.96
+        }
+      ],
+      "availability": 1.0,
+      "expected_minutes": 56.8,
+      "news": "",
+      "change": null,
+      "set_piece_role": {
+        "penalty_taker_share": 0,
+        "source_version": "2026-08-28-manual-v2"
+      },
+      "form": {
+        "season_multiplier": 1.002,
+        "recent_multiplier": 1.003,
+        "recent_xgi90": 0.375,
+        "recent_minutes": 202.0,
+        "recent_matches": 8,
+        "recent_confidence": 0.359
+      },
+      "historical_prior": {
+        "prev_minutes": 0.0,
+        "prev_goal90": 0.0,
+        "prev_assist90": 0.0,
+        "goal_prior_used": 0.31,
+        "assist_prior_used": 0.15
+      },
+      "xp_breakdown": {
+        "appearance": 1.39,
+        "goals": 0.36,
+        "assists": 0.1,
+        "clean_sheet": 0.0,
+        "saves": 0,
+        "defensive": 0.0,
+        "bonus": 0.11,
+        "penalty": 0.0,
+        "conceded": 0,
+        "cards": -0.06,
+        "other_model_components": 0.01,
+        "displayed_sum": 1.91,
+        "reconciled": true
+      },
+      "set_pieces": {
+        "penalty_taker_share": 0.0,
+        "penalty_role": "unknown",
+        "source": "none"
+      }
+    },
+    {
+      "id": 488,
+      "name": "I.Sangaré",
+      "team_id": 18,
+      "team": "Nott'm Forest",
+      "position": "MID",
+      "price": 4.6,
+      "selling_price": 4.6,
+      "xp": 1.38,
+      "xp_low": 0,
+      "xp_high": 3.58,
+      "risk": "høy",
+      "volatility": 1.24,
+      "fixture": "Fulham (H)",
+      "fixture_outlook": [
+        {
+          "gw": 19,
+          "label": "FUL H",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-defence",
+          "xp": 1.38
+        },
+        {
+          "gw": 20,
+          "label": "HUL H",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-defence",
+          "xp": 1.35
+        },
+        {
+          "gw": 21,
+          "label": "MAN A",
+          "difficulty": 3,
+          "difficulty_basis": "opponent-defence",
+          "xp": 1.27
+        }
+      ],
+      "availability": 1.0,
+      "expected_minutes": 33.1,
+      "news": "",
+      "change": null,
+      "set_piece_role": {
+        "penalty_taker_share": 0,
+        "source_version": "2026-08-28-manual-v2"
+      },
+      "form": {
+        "season_multiplier": 0.955,
+        "recent_multiplier": 0.967,
+        "recent_xgi90": 0.086,
+        "recent_minutes": 255.0,
+        "recent_matches": 8,
+        "recent_confidence": 0.415
+      },
+      "historical_prior": {
+        "prev_minutes": 2073.0,
+        "prev_goal90": 0.087,
+        "prev_assist90": 0.087,
+        "goal_prior_used": 0.121,
+        "assist_prior_used": 0.115
+      },
+      "xp_breakdown": {
+        "appearance": 0.96,
+        "goals": 0.15,
+        "assists": 0.17,
+        "clean_sheet": 0.1,
+        "saves": 0,
+        "defensive": 0.0,
+        "bonus": 0.15,
+        "penalty": 0.0,
+        "conceded": 0,
+        "cards": -0.16,
+        "other_model_components": 0.01,
+        "displayed_sum": 1.38,
+        "reconciled": true
+      },
+      "set_pieces": {
+        "penalty_taker_share": 0.0,
+        "penalty_role": "unknown",
+        "source": "none"
+      }
+    },
+    {
+      "id": 497,
+      "name": "Dubravka",
+      "team_id": 19,
+      "team": "Spurs",
+      "position": "GK",
+      "price": 3.8,
+      "selling_price": 3.8,
+      "xp": 0,
+      "xp_low": 0,
+      "xp_high": 0.76,
+      "risk": "lav",
+      "volatility": 0.59,
+      "fixture": "Man City (A)",
+      "fixture_outlook": [
+        {
+          "gw": 19,
+          "label": "MAN A",
+          "difficulty": 4,
+          "difficulty_basis": "opponent-attack",
+          "xp": 0.0
+        },
+        {
+          "gw": 20,
+          "label": "FUL A",
+          "difficulty": 2,
+          "difficulty_basis": "opponent-attack",
+          "xp": 0.0
+        },
+        {
+          "gw": 21,
+          "label": "LEE H",
+          "difficulty": 2,
+          "difficulty_basis": "opponent-attack",
+          "xp": 0.0
+        }
+      ],
+      "availability": 0.0,
+      "expected_minutes": 0.0,
+      "news": "Knee injury - Expected back 3 Jan",
+      "change": null,
+      "set_piece_role": {
+        "penalty_taker_share": 0,
+        "source_version": "2026-08-28-manual-v2"
+      },
+      "form": {
+        "season_multiplier": 1.0,
+        "recent_multiplier": 1.0,
+        "recent_xgi90": 0.0,
+        "recent_minutes": 0.0,
+        "recent_matches": 8,
+        "recent_confidence": 0.0
+      },
+      "historical_prior": {
+        "prev_minutes": 3150.0,
+        "prev_goal90": 0.0,
+        "prev_assist90": 0.0,
+        "goal_prior_used": 0.003,
+        "assist_prior_used": 0.003
+      },
+      "xp_breakdown": {
+        "appearance": 0.0,
+        "goals": 0.0,
+        "assists": 0.0,
+        "clean_sheet": 0.0,
+        "saves": 0.0,
+        "defensive": 0,
+        "bonus": 0.0,
+        "penalty": 0.0,
+        "conceded": 0.0,
+        "cards": 0,
+        "displayed_sum": 0.0,
+        "reconciled": true
+      },
+      "set_pieces": {
+        "penalty_taker_share": 0.0,
+        "penalty_role": "unknown",
+        "source": "none"
+      }
+    }
+  ],
+  "captain_comparison": [
+    {
+      "id": 411,
+      "name": "Haaland",
+      "team": "Man City",
+      "position": "FWD",
+      "xp": 6.91,
+      "ceiling": 13.47,
+      "expected_minutes": 83.0,
+      "availability": 1.0,
+      "score": 8.635,
+      "p10_plus": 0.2943,
+      "p15_plus": 0.1146,
+      "p_goal_2plus": 0.1687,
+      "p_multi_return": 0.1998,
+      "captain": true,
+      "vice": false
+    },
+    {
+      "id": 124,
+      "name": "Groß",
+      "team": "Brighton",
+      "position": "MID",
+      "xp": 6.06,
+      "ceiling": 12.05,
+      "expected_minutes": 84.0,
+      "availability": 1.0,
+      "score": 7.336,
+      "p10_plus": 0.165,
+      "p15_plus": 0.0119,
+      "p_goal_2plus": 0.0246,
+      "p_multi_return": 0.0984,
+      "captain": false,
+      "vice": true
+    },
+    {
+      "id": 453,
+      "name": "Barnes",
+      "team": "Newcastle",
+      "position": "MID",
+      "xp": 5.39,
+      "ceiling": 11.23,
+      "expected_minutes": 80.0,
+      "availability": 1.0,
+      "score": 6.696,
+      "p10_plus": 0.1275,
+      "p15_plus": 0.0183,
+      "p_goal_2plus": 0.0416,
+      "p_multi_return": 0.079,
+      "captain": false,
+      "vice": false
+    },
+    {
+      "id": 4,
+      "name": "Gabriel",
+      "team": "Arsenal",
+      "position": "DEF",
+      "xp": 4.61,
+      "ceiling": 9.6,
+      "expected_minutes": 81.0,
+      "availability": 1.0,
+      "score": 5.615,
+      "p10_plus": 0.0422,
+      "p15_plus": 0.0021,
+      "p_goal_2plus": 0.0048,
+      "p_multi_return": 0.0108,
+      "captain": false,
+      "vice": false
+    },
+    {
+      "id": 426,
+      "name": "B.Fernandes",
+      "team": "Man Utd",
+      "position": "MID",
+      "xp": 4.34,
+      "ceiling": 9.06,
+      "expected_minutes": 80.0,
+      "availability": 1.0,
+      "score": 5.576,
+      "p10_plus": 0.102,
+      "p15_plus": 0.0197,
+      "p_goal_2plus": 0.0449,
+      "p_multi_return": 0.1423,
+      "captain": false,
+      "vice": false
+    }
+  ],
+  "candidates": [
+    {
+      "status": "GJØR DET",
+      "edge": 12.34,
+      "short_gain": 11.88,
+      "horizon_gain": 12.44,
+      "bank_after": 1.3,
+      "gate_misses": [],
+      "pairs": [
+        {
+          "out": {
+            "id": 428,
+            "name": "Cunha",
+            "team_id": 16,
+            "team": "Man Utd",
+            "position": "MID",
+            "price": 7.7,
+            "selling_price": 7.7,
+            "xp": 1.2,
+            "xp_low": 0,
+            "xp_high": 3.7,
+            "risk": "høy",
+            "volatility": 1.63,
+            "fixture": "Brighton (A)",
+            "fixture_outlook": [
+              {
+                "gw": 19,
+                "label": "BRI A",
+                "difficulty": 2,
+                "difficulty_basis": "opponent-defence",
+                "xp": 1.2
+              },
+              {
+                "gw": 20,
+                "label": "NEW H",
+                "difficulty": 2,
+                "difficulty_basis": "opponent-defence",
+                "xp": 1.86
+              },
+              {
+                "gw": 21,
+                "label": "AST A",
+                "difficulty": 3,
+                "difficulty_basis": "opponent-defence",
+                "xp": 2.04
+              }
+            ],
+            "availability": 0.5,
+            "expected_minutes": 25.8,
+            "news": "Unspecified injury - 50% chance of playing",
+            "change": null,
+            "set_piece_role": {
+              "penalty_taker_share": 0,
+              "source_version": "2026-08-28-manual-v2"
+            },
+            "form": {
+              "season_multiplier": 0.999,
+              "recent_multiplier": 1.03,
+              "recent_xgi90": 0.647,
+              "recent_minutes": 180.0,
+              "recent_matches": 8,
+              "recent_confidence": 0.333
+            },
+            "historical_prior": {
+              "prev_minutes": 2493.0,
+              "prev_goal90": 0.361,
+              "prev_assist90": 0.144,
+              "goal_prior_used": 0.318,
+              "assist_prior_used": 0.154
+            },
+            "xp_breakdown": {
+              "appearance": 0.59,
+              "goals": 0.3,
+              "assists": 0.16,
+              "clean_sheet": 0.04,
+              "saves": 0,
+              "defensive": 0.0,
+              "bonus": 0.1,
+              "penalty": 0.0,
+              "conceded": 0,
+              "cards": 0,
+              "other_model_components": 0.01,
+              "displayed_sum": 1.2,
+              "reconciled": true
+            },
+            "set_pieces": {
+              "penalty_taker_share": 0.0,
+              "penalty_role": "unknown",
+              "source": "none"
+            }
+          },
+          "in": {
+            "id": 124,
+            "name": "Groß",
+            "team_id": 5,
+            "team": "Brighton",
+            "position": "MID",
+            "price": 6.4,
+            "selling_price": null,
+            "xp": 6.06,
+            "xp_low": 0.07,
+            "xp_high": 12.05,
+            "risk": "middels",
+            "volatility": 0.77,
+            "fixture": "Man Utd (H)",
+            "fixture_outlook": [
+              {
+                "gw": 19,
+                "label": "MAN H",
+                "difficulty": 4,
+                "difficulty_basis": "opponent-defence",
+                "xp": 6.06
+              },
+              {
+                "gw": 20,
+                "label": "BOU H",
+                "difficulty": 3,
+                "difficulty_basis": "opponent-defence",
+                "xp": 5.81
+              },
+              {
+                "gw": 21,
+                "label": "BRE A",
+                "difficulty": 3,
+                "difficulty_basis": "opponent-defence",
+                "xp": 5.11
+              }
+            ],
+            "availability": 1.0,
+            "expected_minutes": 83.9,
+            "news": "",
+            "change": null,
+            "set_piece_role": {
+              "penalty_taker_share": 0,
+              "source_version": "2026-08-28-manual-v2"
+            },
+            "form": {
+              "season_multiplier": 1.028,
+              "recent_multiplier": 1.05,
+              "recent_xgi90": 0.602,
+              "recent_minutes": 720.0,
+              "recent_matches": 8,
+              "recent_confidence": 0.667
+            },
+            "historical_prior": {
+              "prev_minutes": 1636.0,
+              "prev_goal90": 0.055,
+              "prev_assist90": 0.33,
+              "goal_prior_used": 0.106,
+              "assist_prior_used": 0.277
+            },
+            "xp_breakdown": {
+              "appearance": 1.94,
+              "goals": 1.75,
+              "assists": 1.44,
+              "clean_sheet": 0.36,
+              "saves": 0,
+              "defensive": 0.15,
+              "bonus": 0.62,
+              "penalty": 0.0,
+              "conceded": 0,
+              "cards": -0.21,
+              "other_model_components": 0.01,
+              "displayed_sum": 6.06,
+              "reconciled": true
+            },
+            "set_pieces": {
+              "penalty_taker_share": 0.0,
+              "penalty_role": "unknown",
+              "source": "none"
+            }
+          }
+        }
+      ],
+      "budget_flexibility": {
+        "grade": "GOD",
+        "score": 0.75,
+        "note": "Gir nyttig spillerom til neste trekk."
+      },
+      "market_timing": {
+        "incoming": {
+          "score": 0.018,
+          "label": "rolig",
+          "net_transfers": 1792,
+          "transfers_in": 3506,
+          "transfers_out": 1714,
+          "cost_change_event": 0,
+          "prediction": false
+        },
+        "outgoing": {
+          "score": -0.024,
+          "label": "rolig",
+          "net_transfers": -2383,
+          "transfers_in": 13,
+          "transfers_out": 2396,
+          "cost_change_event": 0,
+          "prediction": false
+        },
+        "shadow_only": true
+      },
+      "timing_notes": []
+    },
+    {
+      "status": "GJØR DET",
+      "edge": 11.08,
+      "short_gain": 10.74,
+      "horizon_gain": 11.18,
+      "bank_after": 1.0,
+      "gate_misses": [],
+      "pairs": [
+        {
+          "out": {
+            "id": 428,
+            "name": "Cunha",
+            "team_id": 16,
+            "team": "Man Utd",
+            "position": "MID",
+            "price": 7.7,
+            "selling_price": 7.7,
+            "xp": 1.2,
+            "xp_low": 0,
+            "xp_high": 3.7,
+            "risk": "høy",
+            "volatility": 1.63,
+            "fixture": "Brighton (A)",
+            "fixture_outlook": [
+              {
+                "gw": 19,
+                "label": "BRI A",
+                "difficulty": 2,
+                "difficulty_basis": "opponent-defence",
+                "xp": 1.2
+              },
+              {
+                "gw": 20,
+                "label": "NEW H",
+                "difficulty": 2,
+                "difficulty_basis": "opponent-defence",
+                "xp": 1.86
+              },
+              {
+                "gw": 21,
+                "label": "AST A",
+                "difficulty": 3,
+                "difficulty_basis": "opponent-defence",
+                "xp": 2.04
+              }
+            ],
+            "availability": 0.5,
+            "expected_minutes": 25.8,
+            "news": "Unspecified injury - 50% chance of playing",
+            "change": null,
+            "set_piece_role": {
+              "penalty_taker_share": 0,
+              "source_version": "2026-08-28-manual-v2"
+            },
+            "form": {
+              "season_multiplier": 0.999,
+              "recent_multiplier": 1.03,
+              "recent_xgi90": 0.647,
+              "recent_minutes": 180.0,
+              "recent_matches": 8,
+              "recent_confidence": 0.333
+            },
+            "historical_prior": {
+              "prev_minutes": 2493.0,
+              "prev_goal90": 0.361,
+              "prev_assist90": 0.144,
+              "goal_prior_used": 0.318,
+              "assist_prior_used": 0.154
+            },
+            "xp_breakdown": {
+              "appearance": 0.59,
+              "goals": 0.3,
+              "assists": 0.16,
+              "clean_sheet": 0.04,
+              "saves": 0,
+              "defensive": 0.0,
+              "bonus": 0.1,
+              "penalty": 0.0,
+              "conceded": 0,
+              "cards": 0,
+              "other_model_components": 0.01,
+              "displayed_sum": 1.2,
+              "reconciled": true
+            },
+            "set_pieces": {
+              "penalty_taker_share": 0.0,
+              "penalty_role": "unknown",
+              "source": "none"
+            }
+          },
+          "in": {
+            "id": 453,
+            "name": "Barnes",
+            "team_id": 17,
+            "team": "Newcastle",
+            "position": "MID",
+            "price": 6.7,
+            "selling_price": null,
+            "xp": 5.39,
+            "xp_low": 0,
+            "xp_high": 11.23,
+            "risk": "middels",
+            "volatility": 0.84,
+            "fixture": "Chelsea (A)",
+            "fixture_outlook": [
+              {
+                "gw": 19,
+                "label": "CHE A",
+                "difficulty": 3,
+                "difficulty_basis": "opponent-defence",
+                "xp": 5.39
+              },
+              {
+                "gw": 20,
+                "label": "MAN A",
+                "difficulty": 3,
+                "difficulty_basis": "opponent-defence",
+                "xp": 5.53
+              },
+              {
+                "gw": 21,
+                "label": "FUL H",
+                "difficulty": 3,
+                "difficulty_basis": "opponent-defence",
+                "xp": 4.92
+              }
+            ],
+            "availability": 1.0,
+            "expected_minutes": 80.0,
+            "news": "",
+            "change": null,
+            "set_piece_role": {
+              "penalty_taker_share": 0,
+              "source_version": "2026-08-28-manual-v2"
+            },
+            "form": {
+              "season_multiplier": 1.013,
+              "recent_multiplier": 1.064,
+              "recent_xgi90": 0.691,
+              "recent_minutes": 609.0,
+              "recent_matches": 8,
+              "recent_confidence": 0.628
+            },
+            "historical_prior": {
+              "prev_minutes": 1951.0,
+              "prev_goal90": 0.323,
+              "prev_assist90": 0.046,
+              "goal_prior_used": 0.284,
+              "assist_prior_used": 0.088
+            },
+            "xp_breakdown": {
+              "appearance": 1.83,
+              "goals": 2.17,
+              "assists": 0.59,
+              "clean_sheet": 0.24,
+              "saves": 0,
+              "defensive": 0.09,
+              "bonus": 0.52,
+              "penalty": 0.0,
+              "conceded": 0,
+              "cards": -0.05,
+              "displayed_sum": 5.39,
+              "reconciled": true
+            },
+            "set_pieces": {
+              "penalty_taker_share": 0.0,
+              "penalty_role": "unknown",
+              "source": "none"
+            }
+          }
+        }
+      ],
+      "budget_flexibility": {
+        "grade": "GOD",
+        "score": 0.75,
+        "note": "Gir nyttig spillerom til neste trekk."
+      },
+      "market_timing": {
+        "incoming": {
+          "score": 0.039,
+          "label": "rolig",
+          "net_transfers": 3918,
+          "transfers_in": 6572,
+          "transfers_out": 2654,
+          "cost_change_event": 0,
+          "prediction": false
+        },
+        "outgoing": {
+          "score": -0.024,
+          "label": "rolig",
+          "net_transfers": -2383,
+          "transfers_in": 13,
+          "transfers_out": 2396,
+          "cost_change_event": 0,
+          "prediction": false
+        },
+        "shadow_only": true
+      },
+      "timing_notes": []
+    },
+    {
+      "status": "GJØR DET",
+      "edge": 9.86,
+      "short_gain": 9.59,
+      "horizon_gain": 9.96,
+      "bank_after": 2.6,
+      "gate_misses": [],
+      "pairs": [
+        {
+          "out": {
+            "id": 428,
+            "name": "Cunha",
+            "team_id": 16,
+            "team": "Man Utd",
+            "position": "MID",
+            "price": 7.7,
+            "selling_price": 7.7,
+            "xp": 1.2,
+            "xp_low": 0,
+            "xp_high": 3.7,
+            "risk": "høy",
+            "volatility": 1.63,
+            "fixture": "Brighton (A)",
+            "fixture_outlook": [
+              {
+                "gw": 19,
+                "label": "BRI A",
+                "difficulty": 2,
+                "difficulty_basis": "opponent-defence",
+                "xp": 1.2
+              },
+              {
+                "gw": 20,
+                "label": "NEW H",
+                "difficulty": 2,
+                "difficulty_basis": "opponent-defence",
+                "xp": 1.86
+              },
+              {
+                "gw": 21,
+                "label": "AST A",
+                "difficulty": 3,
+                "difficulty_basis": "opponent-defence",
+                "xp": 2.04
+              }
+            ],
+            "availability": 0.5,
+            "expected_minutes": 25.8,
+            "news": "Unspecified injury - 50% chance of playing",
+            "change": null,
+            "set_piece_role": {
+              "penalty_taker_share": 0,
+              "source_version": "2026-08-28-manual-v2"
+            },
+            "form": {
+              "season_multiplier": 0.999,
+              "recent_multiplier": 1.03,
+              "recent_xgi90": 0.647,
+              "recent_minutes": 180.0,
+              "recent_matches": 8,
+              "recent_confidence": 0.333
+            },
+            "historical_prior": {
+              "prev_minutes": 2493.0,
+              "prev_goal90": 0.361,
+              "prev_assist90": 0.144,
+              "goal_prior_used": 0.318,
+              "assist_prior_used": 0.154
+            },
+            "xp_breakdown": {
+              "appearance": 0.59,
+              "goals": 0.3,
+              "assists": 0.16,
+              "clean_sheet": 0.04,
+              "saves": 0,
+              "defensive": 0.0,
+              "bonus": 0.1,
+              "penalty": 0.0,
+              "conceded": 0,
+              "cards": 0,
+              "other_model_components": 0.01,
+              "displayed_sum": 1.2,
+              "reconciled": true
+            },
+            "set_pieces": {
+              "penalty_taker_share": 0.0,
+              "penalty_role": "unknown",
+              "source": "none"
+            }
+          },
+          "in": {
+            "id": 127,
+            "name": "Gomez",
+            "team_id": 5,
+            "team": "Brighton",
+            "position": "MID",
+            "price": 5.1,
+            "selling_price": null,
+            "xp": 5.19,
+            "xp_low": 0,
+            "xp_high": 10.42,
+            "risk": "middels",
+            "volatility": 0.78,
+            "fixture": "Man Utd (H)",
+            "fixture_outlook": [
+              {
+                "gw": 19,
+                "label": "MAN H",
+                "difficulty": 4,
+                "difficulty_basis": "opponent-defence",
+                "xp": 5.19
+              },
+              {
+                "gw": 20,
+                "label": "BOU H",
+                "difficulty": 3,
+                "difficulty_basis": "opponent-defence",
+                "xp": 5.01
+              },
+              {
+                "gw": 21,
+                "label": "BRE A",
+                "difficulty": 3,
+                "difficulty_basis": "opponent-defence",
+                "xp": 4.49
+              }
+            ],
+            "availability": 1.0,
+            "expected_minutes": 79.7,
+            "news": "",
+            "change": null,
+            "set_piece_role": {
+              "penalty_taker_share": 0,
+              "source_version": "2026-08-28-manual-v2"
+            },
+            "form": {
+              "season_multiplier": 0.997,
+              "recent_multiplier": 1.034,
+              "recent_xgi90": 0.529,
+              "recent_minutes": 617.0,
+              "recent_matches": 8,
+              "recent_confidence": 0.632
+            },
+            "historical_prior": {
+              "prev_minutes": 2117.0,
+              "prev_goal90": 0.213,
+              "prev_assist90": 0.043,
+              "goal_prior_used": 0.209,
+              "assist_prior_used": 0.084
+            },
+            "xp_breakdown": {
+              "appearance": 1.93,
+              "goals": 1.44,
+              "assists": 0.84,
+              "clean_sheet": 0.39,
+              "saves": 0,
+              "defensive": 0.39,
+              "bonus": 0.3,
+              "penalty": 0.0,
+              "conceded": 0,
+              "cards": -0.11,
+              "other_model_components": 0.01,
+              "displayed_sum": 5.19,
+              "reconciled": true
+            },
+            "set_pieces": {
+              "penalty_taker_share": 0.0,
+              "penalty_role": "unknown",
+              "source": "none"
+            }
+          }
+        }
+      ],
+      "budget_flexibility": {
+        "grade": "HØY",
+        "score": 1.0,
+        "note": "God reserve til senere oppgraderinger."
+      },
+      "market_timing": {
+        "incoming": {
+          "score": 0.023,
+          "label": "rolig",
+          "net_transfers": 2312,
+          "transfers_in": 3422,
+          "transfers_out": 1110,
+          "cost_change_event": 0,
+          "prediction": false
+        },
+        "outgoing": {
+          "score": -0.024,
+          "label": "rolig",
+          "net_transfers": -2383,
+          "transfers_in": 13,
+          "transfers_out": 2396,
+          "cost_change_event": 0,
+          "prediction": false
+        },
+        "shadow_only": true
+      },
+      "timing_notes": []
+    },
+    {
+      "status": "GJØR DET",
+      "edge": 8.64,
+      "short_gain": 8.11,
+      "horizon_gain": 8.74,
+      "bank_after": 0.9,
+      "gate_misses": [],
+      "pairs": [
+        {
+          "out": {
+            "id": 557,
+            "name": "Tzolis",
+            "team_id": 1,
+            "team": "Arsenal",
+            "position": "MID",
+            "price": 6.0,
+            "selling_price": 6.0,
+            "xp": 2.5,
+            "xp_low": 0,
+            "xp_high": 6.01,
+            "risk": "høy",
+            "volatility": 1.1,
+            "fixture": "Ipswich Town (H)",
+            "fixture_outlook": [
+              {
+                "gw": 19,
+                "label": "IPS H",
+                "difficulty": 4,
+                "difficulty_basis": "opponent-defence",
+                "xp": 2.5
+              },
+              {
+                "gw": 20,
+                "label": "BRE H",
+                "difficulty": 2,
+                "difficulty_basis": "opponent-defence",
+                "xp": 2.11
+              },
+              {
+                "gw": 21,
+                "label": "HUL A",
+                "difficulty": 2,
+                "difficulty_basis": "opponent-defence",
+                "xp": 1.98
+              }
+            ],
+            "availability": 1.0,
+            "expected_minutes": 45.6,
+            "news": "",
+            "change": null,
+            "set_piece_role": {
+              "penalty_taker_share": 0,
+              "source_version": "2026-08-28-manual-v2"
+            },
+            "form": {
+              "season_multiplier": 0.984,
+              "recent_multiplier": 1.012,
+              "recent_xgi90": 0.433,
+              "recent_minutes": 328.0,
+              "recent_matches": 8,
+              "recent_confidence": 0.477
+            },
+            "historical_prior": {
+              "prev_minutes": 326.0,
+              "prev_goal90": 0.0,
+              "prev_assist90": 0.0,
+              "goal_prior_used": 0.147,
+              "assist_prior_used": 0.132
+            },
+            "xp_breakdown": {
+              "appearance": 1.21,
+              "goals": 0.46,
+              "assists": 0.6,
+              "clean_sheet": 0.23,
+              "saves": 0,
+              "defensive": 0.0,
+              "bonus": 0.15,
+              "penalty": 0.0,
+              "conceded": 0,
+              "cards": -0.16,
+              "other_model_components": 0.01,
+              "displayed_sum": 2.5,
+              "reconciled": true
+            },
+            "set_pieces": {
+              "penalty_taker_share": 0.0,
+              "penalty_role": "unknown",
+              "source": "none"
+            }
+          },
+          "in": {
+            "id": 127,
+            "name": "Gomez",
+            "team_id": 5,
+            "team": "Brighton",
+            "position": "MID",
+            "price": 5.1,
+            "selling_price": null,
+            "xp": 5.19,
+            "xp_low": 0,
+            "xp_high": 10.42,
+            "risk": "middels",
+            "volatility": 0.78,
+            "fixture": "Man Utd (H)",
+            "fixture_outlook": [
+              {
+                "gw": 19,
+                "label": "MAN H",
+                "difficulty": 4,
+                "difficulty_basis": "opponent-defence",
+                "xp": 5.19
+              },
+              {
+                "gw": 20,
+                "label": "BOU H",
+                "difficulty": 3,
+                "difficulty_basis": "opponent-defence",
+                "xp": 5.01
+              },
+              {
+                "gw": 21,
+                "label": "BRE A",
+                "difficulty": 3,
+                "difficulty_basis": "opponent-defence",
+                "xp": 4.49
+              }
+            ],
+            "availability": 1.0,
+            "expected_minutes": 79.7,
+            "news": "",
+            "change": null,
+            "set_piece_role": {
+              "penalty_taker_share": 0,
+              "source_version": "2026-08-28-manual-v2"
+            },
+            "form": {
+              "season_multiplier": 0.997,
+              "recent_multiplier": 1.034,
+              "recent_xgi90": 0.529,
+              "recent_minutes": 617.0,
+              "recent_matches": 8,
+              "recent_confidence": 0.632
+            },
+            "historical_prior": {
+              "prev_minutes": 2117.0,
+              "prev_goal90": 0.213,
+              "prev_assist90": 0.043,
+              "goal_prior_used": 0.209,
+              "assist_prior_used": 0.084
+            },
+            "xp_breakdown": {
+              "appearance": 1.93,
+              "goals": 1.44,
+              "assists": 0.84,
+              "clean_sheet": 0.39,
+              "saves": 0,
+              "defensive": 0.39,
+              "bonus": 0.3,
+              "penalty": 0.0,
+              "conceded": 0,
+              "cards": -0.11,
+              "other_model_components": 0.01,
+              "displayed_sum": 5.19,
+              "reconciled": true
+            },
+            "set_pieces": {
+              "penalty_taker_share": 0.0,
+              "penalty_role": "unknown",
+              "source": "none"
+            }
+          }
+        }
+      ],
+      "budget_flexibility": {
+        "grade": "GOD",
+        "score": 0.75,
+        "note": "Gir nyttig spillerom til neste trekk."
+      },
+      "market_timing": {
+        "incoming": {
+          "score": 0.023,
+          "label": "rolig",
+          "net_transfers": 2312,
+          "transfers_in": 3422,
+          "transfers_out": 1110,
+          "cost_change_event": 0,
+          "prediction": false
+        },
+        "outgoing": {
+          "score": 0.005,
+          "label": "rolig",
+          "net_transfers": 483,
+          "transfers_in": 690,
+          "transfers_out": 207,
+          "cost_change_event": 0,
+          "prediction": false
+        },
+        "shadow_only": true
+      },
+      "timing_notes": []
+    },
+    {
+      "status": "GJØR DET",
+      "edge": 7.59,
+      "short_gain": 7.6,
+      "horizon_gain": 7.69,
+      "bank_after": 1.1,
+      "gate_misses": [],
+      "pairs": [
+        {
+          "out": {
+            "id": 428,
+            "name": "Cunha",
+            "team_id": 16,
+            "team": "Man Utd",
+            "position": "MID",
+            "price": 7.7,
+            "selling_price": 7.7,
+            "xp": 1.2,
+            "xp_low": 0,
+            "xp_high": 3.7,
+            "risk": "høy",
+            "volatility": 1.63,
+            "fixture": "Brighton (A)",
+            "fixture_outlook": [
+              {
+                "gw": 19,
+                "label": "BRI A",
+                "difficulty": 2,
+                "difficulty_basis": "opponent-defence",
+                "xp": 1.2
+              },
+              {
+                "gw": 20,
+                "label": "NEW H",
+                "difficulty": 2,
+                "difficulty_basis": "opponent-defence",
+                "xp": 1.86
+              },
+              {
+                "gw": 21,
+                "label": "AST A",
+                "difficulty": 3,
+                "difficulty_basis": "opponent-defence",
+                "xp": 2.04
+              }
+            ],
+            "availability": 0.5,
+            "expected_minutes": 25.8,
+            "news": "Unspecified injury - 50% chance of playing",
+            "change": null,
+            "set_piece_role": {
+              "penalty_taker_share": 0,
+              "source_version": "2026-08-28-manual-v2"
+            },
+            "form": {
+              "season_multiplier": 0.999,
+              "recent_multiplier": 1.03,
+              "recent_xgi90": 0.647,
+              "recent_minutes": 180.0,
+              "recent_matches": 8,
+              "recent_confidence": 0.333
+            },
+            "historical_prior": {
+              "prev_minutes": 2493.0,
+              "prev_goal90": 0.361,
+              "prev_assist90": 0.144,
+              "goal_prior_used": 0.318,
+              "assist_prior_used": 0.154
+            },
+            "xp_breakdown": {
+              "appearance": 0.59,
+              "goals": 0.3,
+              "assists": 0.16,
+              "clean_sheet": 0.04,
+              "saves": 0,
+              "defensive": 0.0,
+              "bonus": 0.1,
+              "penalty": 0.0,
+              "conceded": 0,
+              "cards": 0,
+              "other_model_components": 0.01,
+              "displayed_sum": 1.2,
+              "reconciled": true
+            },
+            "set_pieces": {
+              "penalty_taker_share": 0.0,
+              "penalty_role": "unknown",
+              "source": "none"
+            }
+          },
+          "in": {
+            "id": 236,
+            "name": "Dewsbury-Hall",
+            "team_id": 9,
+            "team": "Everton",
+            "position": "MID",
+            "price": 6.6,
+            "selling_price": null,
+            "xp": 3.9,
+            "xp_low": 0.12,
+            "xp_high": 7.69,
+            "risk": "middels",
+            "volatility": 0.76,
+            "fixture": "Leeds (A)",
+            "fixture_outlook": [
+              {
+                "gw": 19,
+                "label": "LEE A",
+                "difficulty": 2,
+                "difficulty_basis": "opponent-defence",
+                "xp": 3.9
+              },
+              {
+                "gw": 20,
+                "label": "AST H",
+                "difficulty": 2,
+                "difficulty_basis": "opponent-defence",
+                "xp": 4.27
+              },
+              {
+                "gw": 21,
+                "label": "COV A",
+                "difficulty": 4,
+                "difficulty_basis": "opponent-defence",
+                "xp": 4.53
+              }
+            ],
+            "availability": 1.0,
+            "expected_minutes": 85.9,
+            "news": "",
+            "change": null,
+            "set_piece_role": {
+              "penalty_taker_share": 0,
+              "source_version": "2026-08-28-manual-v2"
+            },
+            "form": {
+              "season_multiplier": 0.986,
+              "recent_multiplier": 1.009,
+              "recent_xgi90": 0.395,
+              "recent_minutes": 696.0,
+              "recent_matches": 8,
+              "recent_confidence": 0.659
+            },
+            "historical_prior": {
+              "prev_minutes": 2629.0,
+              "prev_goal90": 0.274,
+              "prev_assist90": 0.24,
+              "goal_prior_used": 0.255,
+              "assist_prior_used": 0.224
+            },
+            "xp_breakdown": {
+              "appearance": 1.97,
+              "goals": 0.71,
+              "assists": 0.28,
+              "clean_sheet": 0.16,
+              "saves": 0,
+              "defensive": 0.28,
+              "bonus": 0.61,
+              "penalty": 0.0,
+              "conceded": 0,
+              "cards": -0.11,
+              "displayed_sum": 3.9,
+              "reconciled": true
+            },
+            "set_pieces": {
+              "penalty_taker_share": 0.0,
+              "penalty_role": "unknown",
+              "source": "none"
+            }
+          }
+        }
+      ],
+      "budget_flexibility": {
+        "grade": "GOD",
+        "score": 0.75,
+        "note": "Gir nyttig spillerom til neste trekk."
+      },
+      "market_timing": {
+        "incoming": {
+          "score": -0.015,
+          "label": "rolig",
+          "net_transfers": -1536,
+          "transfers_in": 302,
+          "transfers_out": 1838,
+          "cost_change_event": 0,
+          "prediction": false
+        },
+        "outgoing": {
+          "score": -0.024,
+          "label": "rolig",
+          "net_transfers": -2383,
+          "transfers_in": 13,
+          "transfers_out": 2396,
+          "cost_change_event": 0,
+          "prediction": false
+        },
+        "shadow_only": true
+      },
+      "timing_notes": []
+    },
+    {
+      "status": "GJØR DET",
+      "edge": 7.43,
+      "short_gain": 6.42,
+      "horizon_gain": 7.53,
+      "bank_after": 1.2,
+      "gate_misses": [],
+      "pairs": [
+        {
+          "out": {
+            "id": 165,
+            "name": "João Pedro",
+            "team_id": 6,
+            "team": "Chelsea",
+            "position": "FWD",
+            "price": 7.7,
+            "selling_price": 7.7,
+            "xp": 2.28,
+            "xp_low": 0,
+            "xp_high": 5.99,
+            "risk": "høy",
+            "volatility": 1.27,
+            "fixture": "Newcastle (H)",
+            "fixture_outlook": [
+              {
+                "gw": 19,
+                "label": "NEW H",
+                "difficulty": 2,
+                "difficulty_basis": "opponent-defence",
+                "xp": 2.28
+              },
+              {
+                "gw": 20,
+                "label": "CRY A",
+                "difficulty": 4,
+                "difficulty_basis": "opponent-defence",
+                "xp": 2.98
+              },
+              {
+                "gw": 21,
+                "label": "SUN H",
+                "difficulty": 3,
+                "difficulty_basis": "opponent-defence",
+                "xp": 2.82
+              }
+            ],
+            "availability": 0.75,
+            "expected_minutes": 31.1,
+            "news": "Knee injury - 75% chance of playing",
+            "change": null,
+            "set_piece_role": {
+              "penalty_taker_share": 0,
+              "source_version": "2026-08-28-manual-v2"
+            },
+            "form": {
+              "season_multiplier": 1.049,
+              "recent_multiplier": 1.062,
+              "recent_xgi90": 1.352,
+              "recent_minutes": 93.0,
+              "recent_matches": 8,
+              "recent_confidence": 0.205
+            },
+            "historical_prior": {
+              "prev_minutes": 2658.0,
+              "prev_goal90": 0.508,
+              "prev_assist90": 0.305,
+              "goal_prior_used": 0.458,
+              "assist_prior_used": 0.266
+            },
+            "xp_breakdown": {
+              "appearance": 0.72,
+              "goals": 1.0,
+              "assists": 0.34,
+              "clean_sheet": 0.0,
+              "saves": 0,
+              "defensive": 0.0,
+              "bonus": 0.27,
+              "penalty": 0.0,
+              "conceded": 0,
+              "cards": -0.05,
+              "displayed_sum": 2.28,
+              "reconciled": true
+            },
+            "set_pieces": {
+              "penalty_taker_share": 0.0,
+              "penalty_role": "unknown",
+              "source": "none"
+            }
+          },
+          "in": {
+            "id": 346,
+            "name": "Calvert-Lewin",
+            "team_id": 13,
+            "team": "Leeds",
+            "position": "FWD",
+            "price": 6.5,
+            "selling_price": null,
+            "xp": 5.44,
+            "xp_low": 0,
+            "xp_high": 10.93,
+            "risk": "middels",
+            "volatility": 0.79,
+            "fixture": "Everton (H)",
+            "fixture_outlook": [
+              {
+                "gw": 19,
+                "label": "EVE H",
+                "difficulty": 3,
+                "difficulty_basis": "opponent-defence",
+                "xp": 5.44
+              },
+              {
+                "gw": 20,
+                "label": "MAN H",
+                "difficulty": 3,
+                "difficulty_basis": "opponent-defence",
+                "xp": 5.09
+              },
+              {
+                "gw": 21,
+                "label": "SPU A",
+                "difficulty": 2,
+                "difficulty_basis": "opponent-defence",
+                "xp": 3.97
+              }
+            ],
+            "availability": 1.0,
+            "expected_minutes": 83.8,
+            "news": "",
+            "change": null,
+            "set_piece_role": {
+              "penalty_taker_share": 0,
+              "source_version": "2026-08-28-manual-v2"
+            },
+            "form": {
+              "season_multiplier": 1.044,
+              "recent_multiplier": 1.117,
+              "recent_xgi90": 0.947,
+              "recent_minutes": 682.0,
+              "recent_matches": 8,
+              "recent_confidence": 0.655
+            },
+            "historical_prior": {
+              "prev_minutes": 2721.0,
+              "prev_goal90": 0.463,
+              "prev_assist90": 0.066,
+              "goal_prior_used": 0.425,
+              "assist_prior_used": 0.087
+            },
+            "xp_breakdown": {
+              "appearance": 1.96,
+              "goals": 2.6,
+              "assists": 0.39,
+              "clean_sheet": 0.0,
+              "saves": 0,
+              "defensive": 0.0,
+              "bonus": 0.65,
+              "penalty": 0.0,
+              "conceded": 0,
+              "cards": -0.16,
+              "displayed_sum": 5.44,
+              "reconciled": true
+            },
+            "set_pieces": {
+              "penalty_taker_share": 0.0,
+              "penalty_role": "unknown",
+              "source": "none"
+            }
+          }
+        }
+      ],
+      "budget_flexibility": {
+        "grade": "GOD",
+        "score": 0.75,
+        "note": "Gir nyttig spillerom til neste trekk."
+      },
+      "market_timing": {
+        "incoming": {
+          "score": 0.123,
+          "label": "rolig",
+          "net_transfers": 12306,
+          "transfers_in": 14059,
+          "transfers_out": 1753,
+          "cost_change_event": 0,
+          "prediction": false
+        },
+        "outgoing": {
+          "score": 0.071,
+          "label": "rolig",
+          "net_transfers": 7129,
+          "transfers_in": 9870,
+          "transfers_out": 2741,
+          "cost_change_event": 0,
+          "prediction": false
+        },
+        "shadow_only": true
+      },
+      "timing_notes": []
+    }
+  ],
+  "future": [
+    {
+      "gw": 19,
+      "captain": "Haaland",
+      "captain_xp": 6.91,
+      "captain_range": [
+        0.36,
+        13.47
+      ],
+      "xi_xp": 45.0,
+      "bank": 0.6,
+      "action": {
+        "gw": 19,
+        "action": "transfer",
+        "transfers": 2,
+        "hit": 4,
+        "pairs": [
+          {
+            "out": {
+              "id": 428,
+              "name": "Cunha",
+              "team": "Man Utd",
+              "price": 7.7,
+              "selling_price": 7.7
+            },
+            "in": {
+              "id": 124,
+              "name": "Groß",
+              "team": "Brighton",
+              "price": 6.4
+            }
+          },
+          {
+            "out": {
+              "id": 557,
+              "name": "Tzolis",
+              "team": "Arsenal",
+              "price": 6.0,
+              "selling_price": 6.0
+            },
+            "in": {
+              "id": 453,
+              "name": "Barnes",
+              "team": "Newcastle",
+              "price": 6.7
+            }
+          }
+        ],
+        "label": "Cunha → Groß + Tzolis → Barnes (-4)"
+      }
+    },
+    {
+      "gw": 20,
+      "captain": "Groß",
+      "captain_xp": 5.81,
+      "captain_range": [
+        0.04,
+        11.59
+      ],
+      "xi_xp": 47.23,
+      "bank": 0.3,
+      "action": {
+        "gw": 20,
+        "action": "transfer",
+        "transfers": 1,
+        "hit": 0,
+        "pairs": [
+          {
+            "out": {
+              "id": 8,
+              "name": "Calafiori",
+              "team": "Arsenal",
+              "price": 5.5,
+              "selling_price": 5.5
+            },
+            "in": {
+              "id": 115,
+              "name": "De Cuyper",
+              "team": "Brighton",
+              "price": 5.8
+            }
+          }
+        ],
+        "label": "Calafiori → De Cuyper"
+      }
+    },
+    {
+      "gw": 21,
+      "captain": "Haaland",
+      "captain_xp": 7.37,
+      "captain_range": [
+        0.45,
+        14.28
+      ],
+      "xi_xp": 48.92,
+      "bank": 1.0,
+      "action": {
+        "gw": 21,
+        "action": "transfer",
+        "transfers": 1,
+        "hit": 0,
+        "pairs": [
+          {
+            "out": {
+              "id": 165,
+              "name": "João Pedro",
+              "team": "Chelsea",
+              "price": 7.7,
+              "selling_price": 7.7
+            },
+            "in": {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "Aston Villa",
+              "price": 7.0
+            }
+          }
+        ],
+        "label": "João Pedro → N.Jackson"
+      }
+    },
+    {
+      "gw": 22,
+      "captain": "Haaland",
+      "captain_xp": 5.8,
+      "captain_range": [
+        0.2,
+        11.41
+      ],
+      "xi_xp": 50.92,
+      "bank": 0.0,
+      "action": {
+        "gw": 22,
+        "action": "transfer",
+        "transfers": 1,
+        "hit": 0,
+        "pairs": [
+          {
+            "out": {
+              "id": 569,
+              "name": "Gonzalo",
+              "team": "Fulham",
+              "price": 5.5,
+              "selling_price": 5.5
+            },
+            "in": {
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "Leeds",
+              "price": 6.5
+            }
+          }
+        ],
+        "label": "Gonzalo → Calvert-Lewin"
+      }
+    }
+  ],
+  "optimizer": {
+    "weighted_gain": 27.12,
+    "plan": [
+      {
+        "gw": 19,
+        "action": "transfer",
+        "transfers": 2,
+        "hit": 4,
+        "pairs": [
+          {
+            "out": {
+              "id": 428,
+              "name": "Cunha",
+              "team": "Man Utd",
+              "price": 7.7,
+              "selling_price": 7.7
+            },
+            "in": {
+              "id": 124,
+              "name": "Groß",
+              "team": "Brighton",
+              "price": 6.4
+            }
+          },
+          {
+            "out": {
+              "id": 557,
+              "name": "Tzolis",
+              "team": "Arsenal",
+              "price": 6.0,
+              "selling_price": 6.0
+            },
+            "in": {
+              "id": 453,
+              "name": "Barnes",
+              "team": "Newcastle",
+              "price": 6.7
+            }
+          }
+        ],
+        "label": "Cunha → Groß + Tzolis → Barnes (-4)"
+      },
+      {
+        "gw": 20,
+        "action": "transfer",
+        "transfers": 1,
+        "hit": 0,
+        "pairs": [
+          {
+            "out": {
+              "id": 8,
+              "name": "Calafiori",
+              "team": "Arsenal",
+              "price": 5.5,
+              "selling_price": 5.5
+            },
+            "in": {
+              "id": 115,
+              "name": "De Cuyper",
+              "team": "Brighton",
+              "price": 5.8
+            }
+          }
+        ],
+        "label": "Calafiori → De Cuyper"
+      },
+      {
+        "gw": 21,
+        "action": "transfer",
+        "transfers": 1,
+        "hit": 0,
+        "pairs": [
+          {
+            "out": {
+              "id": 165,
+              "name": "João Pedro",
+              "team": "Chelsea",
+              "price": 7.7,
+              "selling_price": 7.7
+            },
+            "in": {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "Aston Villa",
+              "price": 7.0
+            }
+          }
+        ],
+        "label": "João Pedro → N.Jackson"
+      },
+      {
+        "gw": 22,
+        "action": "transfer",
+        "transfers": 1,
+        "hit": 0,
+        "pairs": [
+          {
+            "out": {
+              "id": 569,
+              "name": "Gonzalo",
+              "team": "Fulham",
+              "price": 5.5,
+              "selling_price": 5.5
+            },
+            "in": {
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "Leeds",
+              "price": 6.5
+            }
+          }
+        ],
+        "label": "Gonzalo → Calvert-Lewin"
+      }
+    ],
+    "selling_price_aware": true,
+    "reentry_pool": true,
+    "captain_horizon_search": true
+  },
+  "source_snapshot_gw": 17,
+  "free_transfers_assumed": 1,
+  "generated_at": "2026-12-29T22:10:43.267590Z"
+}
