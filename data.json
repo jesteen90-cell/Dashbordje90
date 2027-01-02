@@ -1,21 +1,21 @@
 {
   "model_version": "3.8-availability-recovery-set-piece-projection",
-  "generated_at": "2027-01-01T22:11:38.876941Z",
+  "generated_at": "2027-01-02T02:45:50.925007Z",
   "gw": 20,
   "deadline_time": "2027-01-05T18:00:00Z",
-  "headline": "VENT – SJEKK IGJEN",
+  "headline": "GJØR BYTTET",
   "summary": "Modell 3.8 kombinerer GW-spesifikk skade/recovery, live salgspriser når FPL leverer dem, bekreftede strafferoller, adaptiv lagstyrke, recent-xGI og fler-GW transferplanlegging.",
   "source_snapshot_gw": 18,
   "free_transfers_assumed": 1,
   "budget": {
     "bank": 0.0,
-    "squad_market_value": 98.1,
-    "squad_selling_value": 98.1,
-    "market_budget_total": 98.1,
-    "selling_budget_total": 98.1,
+    "squad_market_value": 98.2,
+    "squad_selling_value": 98.2,
+    "market_budget_total": 98.2,
+    "selling_budget_total": 98.2,
     "bank_raw": 0,
-    "squad_market_value_raw": 981,
-    "squad_selling_value_raw": 981,
+    "squad_market_value_raw": 982,
+    "squad_selling_value_raw": 982,
     "currency": "GBP",
     "selling_value_live": false,
     "selling_value_note": "Lagverdien er markedspris. Faktisk FPL-salgsverdi kan være lavere for spillere som har steget i pris."
@@ -1241,8 +1241,8 @@
       "team_id": 6,
       "team": "Chelsea",
       "position": "FWD",
-      "price": 7.8,
-      "selling_price": 7.8,
+      "price": 7.9,
+      "selling_price": 7.9,
       "xp": 3.92,
       "xp_low": 0,
       "xp_high": 9.11,
@@ -2680,8 +2680,8 @@
         "team_id": 6,
         "team": "Chelsea",
         "position": "FWD",
-        "price": 7.8,
-        "selling_price": 7.8,
+        "price": 7.9,
+        "selling_price": 7.9,
         "xp": 3.92,
         "xp_low": 0,
         "xp_high": 9.11,
@@ -3675,8 +3675,8 @@
         "team_id": 6,
         "team": "Chelsea",
         "position": "FWD",
-        "price": 7.8,
-        "selling_price": 7.8,
+        "price": 7.9,
+        "selling_price": 7.9,
         "xp": 3.92,
         "xp_low": 0,
         "xp_high": 9.11,
@@ -4137,8 +4137,8 @@
               "id": 165,
               "name": "João Pedro",
               "team": "Chelsea",
-              "price": 7.8,
-              "selling_price": 7.8
+              "price": 7.9,
+              "selling_price": 7.9
             },
             "in": {
               "id": 166,
@@ -4252,27 +4252,6 @@
           }
         ],
         "label": "Cunha → Barnes + Tzolis → Groß (-4)"
-      },
-      "plan_intelligence": {
-        "version": "1.0",
-        "free_transfers_before": 1,
-        "free_transfers_used": 1,
-        "free_transfers_after": 1,
-        "bank_before": 0.0,
-        "bank_after": 0.4,
-        "bank_change": 0.4,
-        "expected_team_score": 44.7,
-        "confidence": "LAVERE",
-        "why": [
-          "Planlagt Cunha → Barnes for å forbedre fler-runders forventet verdi.",
-          "Planlagt Tzolis → Groß for å forbedre fler-runders forventet verdi.",
-          "Trekket koster 4 poeng og må derfor gi ekstra stor fler-runders gevinst.",
-          "Trekket frigjør omtrent £0.4m til senere oppgraderinger."
-        ],
-        "change_triggers": [
-          "Planen revurderes hvis forventede minutter, skadebildet eller priser endrer seg før den aktuelle fristen."
-        ],
-        "note": "Dette er en rullerende plan, ikke et løfte. Den bygges på nytt når ferske data kommer."
       }
     },
     {
@@ -4284,7 +4263,7 @@
         14.32
       ],
       "xi_xp": 46.89,
-      "bank": 1.2,
+      "bank": 1.3,
       "action": {
         "gw": 21,
         "action": "transfer",
@@ -4296,8 +4275,8 @@
               "id": 165,
               "name": "João Pedro",
               "team": "Chelsea",
-              "price": 7.8,
-              "selling_price": 7.8
+              "price": 7.9,
+              "selling_price": 7.9
             },
             "in": {
               "id": 166,
@@ -4308,25 +4287,6 @@
           }
         ],
         "label": "João Pedro → N.Jackson"
-      },
-      "plan_intelligence": {
-        "version": "1.0",
-        "free_transfers_before": 1,
-        "free_transfers_used": 1,
-        "free_transfers_after": 1,
-        "bank_before": 0.4,
-        "bank_after": 1.2,
-        "bank_change": 0.8,
-        "expected_team_score": 46.9,
-        "confidence": "MIDDELS",
-        "why": [
-          "Planlagt João Pedro → N.Jackson for å forbedre fler-runders forventet verdi.",
-          "Trekket frigjør omtrent £0.8m til senere oppgraderinger."
-        ],
-        "change_triggers": [
-          "Planen revurderes hvis forventede minutter, skadebildet eller priser endrer seg før den aktuelle fristen."
-        ],
-        "note": "Dette er en rullerende plan, ikke et løfte. Den bygges på nytt når ferske data kommer."
       }
     },
     {
@@ -4338,7 +4298,7 @@
         11.95
       ],
       "xi_xp": 48.84,
-      "bank": 0.1,
+      "bank": 0.2,
       "action": {
         "gw": 22,
         "action": "transfer",
@@ -4362,25 +4322,6 @@
           }
         ],
         "label": "Gonzalo → Calvert-Lewin"
-      },
-      "plan_intelligence": {
-        "version": "1.0",
-        "free_transfers_before": 1,
-        "free_transfers_used": 1,
-        "free_transfers_after": 1,
-        "bank_before": 1.2,
-        "bank_after": 0.1,
-        "bank_change": -1.1,
-        "expected_team_score": 48.8,
-        "confidence": "MIDDELS",
-        "why": [
-          "Planlagt Gonzalo → Calvert-Lewin for å forbedre fler-runders forventet verdi.",
-          "Trekket bruker omtrent £1.1m av bankreserven."
-        ],
-        "change_triggers": [
-          "Planen revurderes hvis forventede minutter, skadebildet eller priser endrer seg før den aktuelle fristen."
-        ],
-        "note": "Dette er en rullerende plan, ikke et løfte. Den bygges på nytt når ferske data kommer."
       }
     },
     {
@@ -4391,8 +4332,8 @@
         0.29,
         12.8
       ],
-      "xi_xp": 49.29,
-      "bank": 0.4,
+      "xi_xp": 49.28,
+      "bank": 0.5,
       "action": {
         "gw": 23,
         "action": "transfer",
@@ -4416,25 +4357,6 @@
           }
         ],
         "label": "Calafiori → Van Hecke"
-      },
-      "plan_intelligence": {
-        "version": "1.0",
-        "free_transfers_before": 1,
-        "free_transfers_used": 1,
-        "free_transfers_after": 1,
-        "bank_before": 0.1,
-        "bank_after": 0.4,
-        "bank_change": 0.3,
-        "expected_team_score": 49.3,
-        "confidence": "MIDDELS",
-        "why": [
-          "Planlagt Calafiori → Van Hecke for å forbedre fler-runders forventet verdi.",
-          "Trekket frigjør omtrent £0.3m til senere oppgraderinger."
-        ],
-        "change_triggers": [
-          "Planen revurderes hvis forventede minutter, skadebildet eller priser endrer seg før den aktuelle fristen."
-        ],
-        "note": "Dette er en rullerende plan, ikke et løfte. Den bygges på nytt når ferske data kommer."
       }
     }
   ],
@@ -4617,192 +4539,26 @@
       },
       "market_timing": {
         "incoming": {
-          "score": 0.089,
+          "score": 0.133,
           "label": "rolig",
-          "net_transfers": 8862,
-          "transfers_in": 9738,
-          "transfers_out": 876,
+          "net_transfers": 13298,
+          "transfers_in": 14622,
+          "transfers_out": 1324,
           "cost_change_event": 0,
           "prediction": false
         },
         "outgoing": {
-          "score": -0.009,
+          "score": -0.014,
           "label": "rolig",
-          "net_transfers": -948,
-          "transfers_in": 10,
-          "transfers_out": 958,
+          "net_transfers": -1407,
+          "transfers_in": 17,
+          "transfers_out": 1424,
           "cost_change_event": 0,
           "prediction": false
         },
         "shadow_only": true
       },
-      "timing_notes": [],
-      "timing_value_shadow": {
-        "version": "1.0",
-        "label": "VENT PÅ MER INFO",
-        "note": "Informasjonsverdien er høyere enn prisrisikoen akkurat nå.",
-        "hours_to_deadline": 91.8,
-        "affordability_fragility": 0.1,
-        "incoming_price_pressure_risk": 0.089,
-        "outgoing_price_pressure_risk": 0.009,
-        "lock_risk": 0.007,
-        "information_value": 0.904,
-        "net_early_action_case": -0.897,
-        "price_prediction": false,
-        "affects_ranking": false
-      },
-      "option_value_shadow": {
-        "version": "1.1",
-        "total": 1.178,
-        "vs_bank": -0.322,
-        "components": {
-          "bank_value": 0.128,
-          "free_transfer_value": 0.45,
-          "upgrade_surface_value": 0.6
-        },
-        "future_free_transfers": 1,
-        "affordable_upgrade_paths": 12,
-        "top_upgrade_paths": [
-          {
-            "out_id": 497,
-            "out_name": "Dubravka",
-            "in_id": 57,
-            "in_name": "Petrović",
-            "gain": 7.06,
-            "cost": 4.5
-          },
-          {
-            "out_id": 488,
-            "out_name": "I.Sangaré",
-            "in_id": 127,
-            "in_name": "Gomez",
-            "gain": 6.59,
-            "cost": 5.1
-          },
-          {
-            "out_id": 557,
-            "out_name": "Tzolis",
-            "in_id": 124,
-            "in_name": "Groß",
-            "gain": 5.68,
-            "cost": 6.4
-          },
-          {
-            "out_id": 8,
-            "out_name": "Calafiori",
-            "in_id": 115,
-            "in_name": "De Cuyper",
-            "gain": 4.17,
-            "cost": 5.9
-          },
-          {
-            "out_id": 165,
-            "out_name": "João Pedro",
-            "in_id": 346,
-            "in_name": "Calvert-Lewin",
-            "gain": 4.16,
-            "cost": 6.6
-          }
-        ],
-        "affects_ranking": false
-      },
-      "robustness_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "label": "ROBUST",
-        "score": 0.55,
-        "weighted_gain": {
-          "gw1": 4.317,
-          "gw3": 9.987,
-          "plan": 11.473
-        },
-        "spread": 7.156,
-        "rule": "Must not replace validated ranking; pre-deadline disagreement warning only."
-      },
-      "bench_adjustment_shadow": {
-        "version": "1.0",
-        "applied": true,
-        "affects_ranking": false,
-        "bench_cover_player": "Thomas",
-        "bench_cover_expected": 3.21,
-        "raw_next_gw_gain": 4.32,
-        "bench_adjusted_next_gw_gain": 2.47,
-        "adjustment": -1.85,
-        "bench_adjusted_short_gain": 9.31,
-        "bench_adjusted_horizon_gain": 9.62,
-        "note": "Skadebytter sammenlignes mot forventet autosub-verdi når utgående spiller sannsynligvis ikke spiller."
-      },
-      "absence_severity_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "severity": "USIKKER",
-        "replacement_urgency": "LAV/MIDDELS",
-        "availability_used": 100.0,
-        "expected_minutes_used": 0.0,
-        "bench_adjusted_next_gw_gain": 2.47,
-        "reason": "Det er usikkerhet rundt tilgjengelighet/minutter. Vent på ferskere lagnytt når timing tillater det."
-      },
-      "transfer_necessity_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "score": 4.53,
-        "label": "FORNUFTIG",
-        "reasons": [
-          "Benkekorrigert 3-GW-gevinst er +9.3 p.",
-          "Langsiktig gevinst er sterk nok til å være relevant selv om GW2-effekten er liten."
-        ],
-        "bench_adjusted_next_gw_gain": 2.47,
-        "three_gw_gain": 9.31,
-        "plan_gain": 9.62
-      },
-      "transfer_regret_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "regret_make_transfer": 0.56,
-        "regret_save_ft": 0.83,
-        "regret_gap_save_minus_make": 0.27,
-        "verdict": "BYTT HAR LAVERE ANGERRISIKO",
-        "inputs": {
-          "bench_adjusted_next_gw_gain": 2.47,
-          "three_gw_gain": 9.31,
-          "plan_gain": 9.62,
-          "necessity": "FORNUFTIG",
-          "information_value": 0.9,
-          "budget_lock_risk": 0.01,
-          "robustness": "ROBUST"
-        }
-      },
-      "decision_confidence_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "score": 0.81,
-        "components": {
-          "kortsiktig_sportslig": 1,
-          "langsiktig_verdi": 1,
-          "spilletid_og_fravaer": 0.6,
-          "benkedekning": 0.81,
-          "robusthet": 0.9,
-          "budsjett_og_pris": 0.9,
-          "ft_fleksibilitet": 0.72,
-          "informasjonsklarhet": 0.48,
-          "angerrisiko": 0.86,
-          "datakvalitet": 0.45
-        },
-        "weakest": [
-          {
-            "key": "datakvalitet",
-            "score": 0.45
-          },
-          {
-            "key": "informasjonsklarhet",
-            "score": 0.48
-          },
-          {
-            "key": "spilletid_og_fravaer",
-            "score": 0.6
-          }
-        ]
-      }
+      "timing_notes": []
     },
     {
       "status": "GJØR DET",
@@ -4983,192 +4739,26 @@
       },
       "market_timing": {
         "incoming": {
-          "score": -0.004,
+          "score": -0.006,
           "label": "rolig",
-          "net_transfers": -424,
-          "transfers_in": 2011,
-          "transfers_out": 2435,
+          "net_transfers": -633,
+          "transfers_in": 2966,
+          "transfers_out": 3599,
           "cost_change_event": 0,
           "prediction": false
         },
         "outgoing": {
-          "score": -0.009,
+          "score": -0.014,
           "label": "rolig",
-          "net_transfers": -948,
-          "transfers_in": 10,
-          "transfers_out": 958,
+          "net_transfers": -1407,
+          "transfers_in": 17,
+          "transfers_out": 1424,
           "cost_change_event": 0,
           "prediction": false
         },
         "shadow_only": true
       },
-      "timing_notes": [],
-      "timing_value_shadow": {
-        "version": "1.0",
-        "label": "VENT PÅ MER INFO",
-        "note": "Informasjonsverdien er høyere enn prisrisikoen akkurat nå.",
-        "hours_to_deadline": 91.8,
-        "affordability_fragility": 0.1,
-        "incoming_price_pressure_risk": 0.0,
-        "outgoing_price_pressure_risk": 0.009,
-        "lock_risk": 0.0,
-        "information_value": 0.904,
-        "net_early_action_case": -0.904,
-        "price_prediction": false,
-        "affects_ranking": false
-      },
-      "option_value_shadow": {
-        "version": "1.1",
-        "total": 1.242,
-        "vs_bank": -0.258,
-        "components": {
-          "bank_value": 0.192,
-          "free_transfer_value": 0.45,
-          "upgrade_surface_value": 0.6
-        },
-        "future_free_transfers": 1,
-        "affordable_upgrade_paths": 12,
-        "top_upgrade_paths": [
-          {
-            "out_id": 497,
-            "out_name": "Dubravka",
-            "in_id": 572,
-            "in_name": "Tzolakis",
-            "gain": 8.95,
-            "cost": 4.8
-          },
-          {
-            "out_id": 569,
-            "out_name": "Gonzalo",
-            "in_id": 346,
-            "in_name": "Calvert-Lewin",
-            "gain": 7.51,
-            "cost": 6.6
-          },
-          {
-            "out_id": 488,
-            "out_name": "I.Sangaré",
-            "in_id": 127,
-            "in_name": "Gomez",
-            "gain": 6.59,
-            "cost": 5.1
-          },
-          {
-            "out_id": 557,
-            "out_name": "Tzolis",
-            "in_id": 453,
-            "in_name": "Barnes",
-            "gain": 6.41,
-            "cost": 6.8
-          },
-          {
-            "out_id": 418,
-            "out_name": "Maguire",
-            "in_id": 504,
-            "in_name": "Vuskovic",
-            "gain": 4.23,
-            "cost": 5.7
-          }
-        ],
-        "affects_ranking": false
-      },
-      "robustness_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "label": "ROBUST",
-        "score": 0.563,
-        "weighted_gain": {
-          "gw1": 3.972,
-          "gw3": 8.793,
-          "plan": 10.396
-        },
-        "spread": 6.424,
-        "rule": "Must not replace validated ranking; pre-deadline disagreement warning only."
-      },
-      "bench_adjustment_shadow": {
-        "version": "1.0",
-        "applied": true,
-        "affects_ranking": false,
-        "bench_cover_player": "Thomas",
-        "bench_cover_expected": 3.21,
-        "raw_next_gw_gain": 3.97,
-        "bench_adjusted_next_gw_gain": 2.12,
-        "adjustment": -1.85,
-        "bench_adjusted_short_gain": 7.94,
-        "bench_adjusted_horizon_gain": 8.55,
-        "note": "Skadebytter sammenlignes mot forventet autosub-verdi når utgående spiller sannsynligvis ikke spiller."
-      },
-      "absence_severity_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "severity": "USIKKER",
-        "replacement_urgency": "LAV/MIDDELS",
-        "availability_used": 100.0,
-        "expected_minutes_used": 0.0,
-        "bench_adjusted_next_gw_gain": 2.12,
-        "reason": "Det er usikkerhet rundt tilgjengelighet/minutter. Vent på ferskere lagnytt når timing tillater det."
-      },
-      "transfer_necessity_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "score": 4.26,
-        "label": "FORNUFTIG",
-        "reasons": [
-          "Benkekorrigert 3-GW-gevinst er +7.9 p.",
-          "Langsiktig gevinst er sterk nok til å være relevant selv om GW2-effekten er liten."
-        ],
-        "bench_adjusted_next_gw_gain": 2.12,
-        "three_gw_gain": 7.94,
-        "plan_gain": 8.55
-      },
-      "transfer_regret_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "regret_make_transfer": 0.56,
-        "regret_save_ft": 0.83,
-        "regret_gap_save_minus_make": 0.27,
-        "verdict": "BYTT HAR LAVERE ANGERRISIKO",
-        "inputs": {
-          "bench_adjusted_next_gw_gain": 2.12,
-          "three_gw_gain": 7.94,
-          "plan_gain": 8.55,
-          "necessity": "FORNUFTIG",
-          "information_value": 0.9,
-          "budget_lock_risk": 0.0,
-          "robustness": "ROBUST"
-        }
-      },
-      "decision_confidence_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "score": 0.81,
-        "components": {
-          "kortsiktig_sportslig": 0.99,
-          "langsiktig_verdi": 1,
-          "spilletid_og_fravaer": 0.6,
-          "benkedekning": 0.8,
-          "robusthet": 0.9,
-          "budsjett_og_pris": 0.9,
-          "ft_fleksibilitet": 0.72,
-          "informasjonsklarhet": 0.48,
-          "angerrisiko": 0.86,
-          "datakvalitet": 0.45
-        },
-        "weakest": [
-          {
-            "key": "datakvalitet",
-            "score": 0.45
-          },
-          {
-            "key": "informasjonsklarhet",
-            "score": 0.48
-          },
-          {
-            "key": "spilletid_og_fravaer",
-            "score": 0.6
-          }
-        ]
-      }
+      "timing_notes": []
     },
     {
       "status": "GJØR DET",
@@ -5348,192 +4938,26 @@
       },
       "market_timing": {
         "incoming": {
-          "score": 0.001,
+          "score": 0.003,
           "label": "rolig",
-          "net_transfers": 143,
-          "transfers_in": 1531,
-          "transfers_out": 1388,
+          "net_transfers": 347,
+          "transfers_in": 2409,
+          "transfers_out": 2062,
           "cost_change_event": 0,
           "prediction": false
         },
         "outgoing": {
-          "score": -0.009,
+          "score": -0.014,
           "label": "rolig",
-          "net_transfers": -948,
-          "transfers_in": 10,
-          "transfers_out": 958,
+          "net_transfers": -1407,
+          "transfers_in": 17,
+          "transfers_out": 1424,
           "cost_change_event": 0,
           "prediction": false
         },
         "shadow_only": true
       },
-      "timing_notes": [],
-      "timing_value_shadow": {
-        "version": "1.0",
-        "label": "VENT PÅ MER INFO",
-        "note": "Informasjonsverdien er høyere enn prisrisikoen akkurat nå.",
-        "hours_to_deadline": 91.8,
-        "affordability_fragility": 0.1,
-        "incoming_price_pressure_risk": 0.001,
-        "outgoing_price_pressure_risk": 0.009,
-        "lock_risk": 0.0,
-        "information_value": 0.904,
-        "net_early_action_case": -0.904,
-        "price_prediction": false,
-        "affects_ranking": false
-      },
-      "option_value_shadow": {
-        "version": "1.1",
-        "total": 1.29,
-        "vs_bank": -0.21,
-        "components": {
-          "bank_value": 0.24,
-          "free_transfer_value": 0.45,
-          "upgrade_surface_value": 0.6
-        },
-        "future_free_transfers": 1,
-        "affordable_upgrade_paths": 13,
-        "top_upgrade_paths": [
-          {
-            "out_id": 497,
-            "out_name": "Dubravka",
-            "in_id": 572,
-            "in_name": "Tzolakis",
-            "gain": 8.95,
-            "cost": 4.8
-          },
-          {
-            "out_id": 488,
-            "out_name": "I.Sangaré",
-            "in_id": 453,
-            "in_name": "Barnes",
-            "gain": 8.89,
-            "cost": 6.8
-          },
-          {
-            "out_id": 569,
-            "out_name": "Gonzalo",
-            "in_id": 346,
-            "in_name": "Calvert-Lewin",
-            "gain": 7.51,
-            "cost": 6.6
-          },
-          {
-            "out_id": 557,
-            "out_name": "Tzolis",
-            "in_id": 453,
-            "in_name": "Barnes",
-            "gain": 6.41,
-            "cost": 6.8
-          },
-          {
-            "out_id": 418,
-            "out_name": "Maguire",
-            "in_id": 115,
-            "in_name": "De Cuyper",
-            "gain": 5.14,
-            "cost": 5.9
-          }
-        ],
-        "affects_ranking": false
-      },
-      "robustness_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "label": "ROBUST",
-        "score": 0.626,
-        "weighted_gain": {
-          "gw1": 3.162,
-          "gw3": 6.834,
-          "plan": 8.02
-        },
-        "spread": 4.858,
-        "rule": "Must not replace validated ranking; pre-deadline disagreement warning only."
-      },
-      "bench_adjustment_shadow": {
-        "version": "1.0",
-        "applied": true,
-        "affects_ranking": false,
-        "bench_cover_player": "Thomas",
-        "bench_cover_expected": 3.21,
-        "raw_next_gw_gain": 3.16,
-        "bench_adjusted_next_gw_gain": 1.31,
-        "adjustment": -1.85,
-        "bench_adjusted_short_gain": 5.73,
-        "bench_adjusted_horizon_gain": 6.17,
-        "note": "Skadebytter sammenlignes mot forventet autosub-verdi når utgående spiller sannsynligvis ikke spiller."
-      },
-      "absence_severity_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "severity": "USIKKER",
-        "replacement_urgency": "LAV/MIDDELS",
-        "availability_used": 100.0,
-        "expected_minutes_used": 0.0,
-        "bench_adjusted_next_gw_gain": 1.31,
-        "reason": "Det er usikkerhet rundt tilgjengelighet/minutter. Vent på ferskere lagnytt når timing tillater det."
-      },
-      "transfer_necessity_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "score": 3.38,
-        "label": "FORNUFTIG",
-        "reasons": [
-          "Benkekorrigert 3-GW-gevinst er +5.7 p.",
-          "Langsiktig gevinst er sterk nok til å være relevant selv om GW2-effekten er liten."
-        ],
-        "bench_adjusted_next_gw_gain": 1.31,
-        "three_gw_gain": 5.73,
-        "plan_gain": 6.17
-      },
-      "transfer_regret_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "regret_make_transfer": 0.56,
-        "regret_save_ft": 0.83,
-        "regret_gap_save_minus_make": 0.27,
-        "verdict": "BYTT HAR LAVERE ANGERRISIKO",
-        "inputs": {
-          "bench_adjusted_next_gw_gain": 1.31,
-          "three_gw_gain": 5.73,
-          "plan_gain": 6.17,
-          "necessity": "FORNUFTIG",
-          "information_value": 0.9,
-          "budget_lock_risk": 0.0,
-          "robustness": "ROBUST"
-        }
-      },
-      "decision_confidence_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "score": 0.77,
-        "components": {
-          "kortsiktig_sportslig": 0.83,
-          "langsiktig_verdi": 0.88,
-          "spilletid_og_fravaer": 0.6,
-          "benkedekning": 0.77,
-          "robusthet": 0.9,
-          "budsjett_og_pris": 0.9,
-          "ft_fleksibilitet": 0.72,
-          "informasjonsklarhet": 0.48,
-          "angerrisiko": 0.86,
-          "datakvalitet": 0.45
-        },
-        "weakest": [
-          {
-            "key": "datakvalitet",
-            "score": 0.45
-          },
-          {
-            "key": "informasjonsklarhet",
-            "score": 0.48
-          },
-          {
-            "key": "spilletid_og_fravaer",
-            "score": 0.6
-          }
-        ]
-      }
+      "timing_notes": []
     },
     {
       "status": "VURDERES",
@@ -5716,199 +5140,33 @@
       },
       "market_timing": {
         "incoming": {
-          "score": 0.076,
+          "score": 0.117,
           "label": "rolig",
-          "net_transfers": 7581,
-          "transfers_in": 8743,
-          "transfers_out": 1162,
+          "net_transfers": 11746,
+          "transfers_in": 13489,
+          "transfers_out": 1743,
           "cost_change_event": 0,
           "prediction": false
         },
         "outgoing": {
-          "score": -0.009,
+          "score": -0.014,
           "label": "rolig",
-          "net_transfers": -948,
-          "transfers_in": 10,
-          "transfers_out": 958,
+          "net_transfers": -1407,
+          "transfers_in": 17,
+          "transfers_out": 1424,
           "cost_change_event": 0,
           "prediction": false
         },
         "shadow_only": true
       },
-      "timing_notes": [],
-      "timing_value_shadow": {
-        "version": "1.0",
-        "label": "VENT PÅ MER INFO",
-        "note": "Informasjonsverdien er høyere enn prisrisikoen akkurat nå.",
-        "hours_to_deadline": 91.8,
-        "affordability_fragility": 0.1,
-        "incoming_price_pressure_risk": 0.076,
-        "outgoing_price_pressure_risk": 0.009,
-        "lock_risk": 0.006,
-        "information_value": 0.904,
-        "net_early_action_case": -0.898,
-        "price_prediction": false,
-        "affects_ranking": false
-      },
-      "option_value_shadow": {
-        "version": "1.1",
-        "total": 1.242,
-        "vs_bank": -0.258,
-        "components": {
-          "bank_value": 0.192,
-          "free_transfer_value": 0.45,
-          "upgrade_surface_value": 0.6
-        },
-        "future_free_transfers": 1,
-        "affordable_upgrade_paths": 13,
-        "top_upgrade_paths": [
-          {
-            "out_id": 497,
-            "out_name": "Dubravka",
-            "in_id": 572,
-            "in_name": "Tzolakis",
-            "gain": 8.95,
-            "cost": 4.8
-          },
-          {
-            "out_id": 569,
-            "out_name": "Gonzalo",
-            "in_id": 346,
-            "in_name": "Calvert-Lewin",
-            "gain": 7.51,
-            "cost": 6.6
-          },
-          {
-            "out_id": 488,
-            "out_name": "I.Sangaré",
-            "in_id": 127,
-            "in_name": "Gomez",
-            "gain": 6.59,
-            "cost": 5.1
-          },
-          {
-            "out_id": 557,
-            "out_name": "Tzolis",
-            "in_id": 453,
-            "in_name": "Barnes",
-            "gain": 6.41,
-            "cost": 6.8
-          },
-          {
-            "out_id": 418,
-            "out_name": "Maguire",
-            "in_id": 504,
-            "in_name": "Vuskovic",
-            "gain": 4.23,
-            "cost": 5.7
-          }
-        ],
-        "affects_ranking": false
-      },
-      "robustness_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "label": "ROBUST",
-        "score": 0.62,
-        "weighted_gain": {
-          "gw1": 2.641,
-          "gw3": 6.451,
-          "plan": 7.653
-        },
-        "spread": 5.012,
-        "rule": "Must not replace validated ranking; pre-deadline disagreement warning only."
-      },
-      "bench_adjustment_shadow": {
-        "version": "1.0",
-        "applied": true,
-        "affects_ranking": false,
-        "bench_cover_player": "Thomas",
-        "bench_cover_expected": 3.21,
-        "raw_next_gw_gain": 2.64,
-        "bench_adjusted_next_gw_gain": 0.79,
-        "adjustment": -1.85,
-        "bench_adjusted_short_gain": 5.39,
-        "bench_adjusted_horizon_gain": 5.8,
-        "note": "Skadebytter sammenlignes mot forventet autosub-verdi når utgående spiller sannsynligvis ikke spiller."
-      },
-      "absence_severity_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "severity": "USIKKER",
-        "replacement_urgency": "LAV/MIDDELS",
-        "availability_used": 100.0,
-        "expected_minutes_used": 0.0,
-        "bench_adjusted_next_gw_gain": 0.79,
-        "reason": "Det er usikkerhet rundt tilgjengelighet/minutter. Vent på ferskere lagnytt når timing tillater det."
-      },
-      "transfer_necessity_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "score": 3.11,
-        "label": "LUKSUSBYTTE",
-        "reasons": [
-          "Benkekorrigert 3-GW-gevinst er +5.4 p.",
-          "Langsiktig gevinst er sterk nok til å være relevant selv om GW2-effekten er liten."
-        ],
-        "bench_adjusted_next_gw_gain": 0.79,
-        "three_gw_gain": 5.39,
-        "plan_gain": 5.8
-      },
-      "transfer_regret_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "regret_make_transfer": 0.62,
-        "regret_save_ft": 0.76,
-        "regret_gap_save_minus_make": 0.14,
-        "verdict": "BYTT HAR LAVERE ANGERRISIKO",
-        "inputs": {
-          "bench_adjusted_next_gw_gain": 0.79,
-          "three_gw_gain": 5.39,
-          "plan_gain": 5.8,
-          "necessity": "LUKSUSBYTTE",
-          "information_value": 0.9,
-          "budget_lock_risk": 0.01,
-          "robustness": "ROBUST"
-        }
-      },
-      "decision_confidence_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "score": 0.72,
-        "components": {
-          "kortsiktig_sportslig": 0.77,
-          "langsiktig_verdi": 0.85,
-          "spilletid_og_fravaer": 0.6,
-          "benkedekning": 0.75,
-          "robusthet": 0.9,
-          "budsjett_og_pris": 0.9,
-          "ft_fleksibilitet": 0.48,
-          "informasjonsklarhet": 0.48,
-          "angerrisiko": 0.81,
-          "datakvalitet": 0.45
-        },
-        "weakest": [
-          {
-            "key": "datakvalitet",
-            "score": 0.45
-          },
-          {
-            "key": "informasjonsklarhet",
-            "score": 0.48
-          },
-          {
-            "key": "ft_fleksibilitet",
-            "score": 0.48
-          }
-        ]
-      }
+      "timing_notes": []
     },
     {
       "status": "GJØR DET",
       "edge": 7.36,
       "short_gain": 7.14,
       "horizon_gain": 7.46,
-      "bank_after": 1.0,
+      "bank_after": 1.1,
       "gate_misses": [],
       "pairs": [
         {
@@ -5998,7 +5256,7 @@
             "team_id": 9,
             "team": "Everton",
             "position": "MID",
-            "price": 6.6,
+            "price": 6.5,
             "selling_price": null,
             "xp": 4.11,
             "xp_low": 0.04,
@@ -6039,8 +5297,8 @@
             },
             "form": {
               "season_multiplier": 0.985,
-              "recent_multiplier": 1.008,
-              "recent_xgi90": 0.393,
+              "recent_multiplier": 1.007,
+              "recent_xgi90": 0.387,
               "recent_minutes": 705.0,
               "recent_matches": 8,
               "recent_confidence": 0.662
@@ -6081,192 +5339,26 @@
       },
       "market_timing": {
         "incoming": {
-          "score": -0.024,
-          "label": "rolig",
-          "net_transfers": -2355,
-          "transfers_in": 244,
-          "transfers_out": 2599,
-          "cost_change_event": 0,
+          "score": -0.037,
+          "label": "falt allerede",
+          "net_transfers": -3653,
+          "transfers_in": 355,
+          "transfers_out": 4008,
+          "cost_change_event": -1,
           "prediction": false
         },
         "outgoing": {
-          "score": -0.009,
+          "score": -0.014,
           "label": "rolig",
-          "net_transfers": -948,
-          "transfers_in": 10,
-          "transfers_out": 958,
+          "net_transfers": -1407,
+          "transfers_in": 17,
+          "transfers_out": 1424,
           "cost_change_event": 0,
           "prediction": false
         },
         "shadow_only": true
       },
-      "timing_notes": [],
-      "timing_value_shadow": {
-        "version": "1.0",
-        "label": "VENT PÅ MER INFO",
-        "note": "Informasjonsverdien er høyere enn prisrisikoen akkurat nå.",
-        "hours_to_deadline": 91.8,
-        "affordability_fragility": 0.1,
-        "incoming_price_pressure_risk": 0.0,
-        "outgoing_price_pressure_risk": 0.009,
-        "lock_risk": 0.0,
-        "information_value": 0.904,
-        "net_early_action_case": -0.904,
-        "price_prediction": false,
-        "affects_ranking": false
-      },
-      "option_value_shadow": {
-        "version": "1.1",
-        "total": 1.21,
-        "vs_bank": -0.29,
-        "components": {
-          "bank_value": 0.16,
-          "free_transfer_value": 0.45,
-          "upgrade_surface_value": 0.6
-        },
-        "future_free_transfers": 1,
-        "affordable_upgrade_paths": 13,
-        "top_upgrade_paths": [
-          {
-            "out_id": 497,
-            "out_name": "Dubravka",
-            "in_id": 572,
-            "in_name": "Tzolakis",
-            "gain": 8.95,
-            "cost": 4.8
-          },
-          {
-            "out_id": 488,
-            "out_name": "I.Sangaré",
-            "in_id": 127,
-            "in_name": "Gomez",
-            "gain": 6.59,
-            "cost": 5.1
-          },
-          {
-            "out_id": 557,
-            "out_name": "Tzolis",
-            "in_id": 453,
-            "in_name": "Barnes",
-            "gain": 6.41,
-            "cost": 6.8
-          },
-          {
-            "out_id": 569,
-            "out_name": "Gonzalo",
-            "in_id": 79,
-            "in_name": "Evanilson",
-            "gain": 4.74,
-            "cost": 6.5
-          },
-          {
-            "out_id": 8,
-            "out_name": "Calafiori",
-            "in_id": 115,
-            "in_name": "De Cuyper",
-            "gain": 4.17,
-            "cost": 5.9
-          }
-        ],
-        "affects_ranking": false
-      },
-      "robustness_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "label": "ROBUST",
-        "score": 0.632,
-        "weighted_gain": {
-          "gw1": 2.753,
-          "gw3": 6.441,
-          "plan": 7.461
-        },
-        "spread": 4.708,
-        "rule": "Must not replace validated ranking; pre-deadline disagreement warning only."
-      },
-      "bench_adjustment_shadow": {
-        "version": "1.0",
-        "applied": true,
-        "affects_ranking": false,
-        "bench_cover_player": "Thomas",
-        "bench_cover_expected": 3.21,
-        "raw_next_gw_gain": 2.75,
-        "bench_adjusted_next_gw_gain": 0.9,
-        "adjustment": -1.85,
-        "bench_adjusted_short_gain": 5.29,
-        "bench_adjusted_horizon_gain": 5.61,
-        "note": "Skadebytter sammenlignes mot forventet autosub-verdi når utgående spiller sannsynligvis ikke spiller."
-      },
-      "absence_severity_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "severity": "USIKKER",
-        "replacement_urgency": "LAV/MIDDELS",
-        "availability_used": 100.0,
-        "expected_minutes_used": 0.0,
-        "bench_adjusted_next_gw_gain": 0.9,
-        "reason": "Det er usikkerhet rundt tilgjengelighet/minutter. Vent på ferskere lagnytt når timing tillater det."
-      },
-      "transfer_necessity_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "score": 3.12,
-        "label": "LUKSUSBYTTE",
-        "reasons": [
-          "Benkekorrigert 3-GW-gevinst er +5.3 p.",
-          "Langsiktig gevinst er sterk nok til å være relevant selv om GW2-effekten er liten."
-        ],
-        "bench_adjusted_next_gw_gain": 0.9,
-        "three_gw_gain": 5.29,
-        "plan_gain": 5.61
-      },
-      "transfer_regret_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "regret_make_transfer": 0.62,
-        "regret_save_ft": 0.76,
-        "regret_gap_save_minus_make": 0.14,
-        "verdict": "BYTT HAR LAVERE ANGERRISIKO",
-        "inputs": {
-          "bench_adjusted_next_gw_gain": 0.9,
-          "three_gw_gain": 5.29,
-          "plan_gain": 5.61,
-          "necessity": "LUKSUSBYTTE",
-          "information_value": 0.9,
-          "budget_lock_risk": 0.0,
-          "robustness": "ROBUST"
-        }
-      },
-      "decision_confidence_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "score": 0.72,
-        "components": {
-          "kortsiktig_sportslig": 0.78,
-          "langsiktig_verdi": 0.85,
-          "spilletid_og_fravaer": 0.6,
-          "benkedekning": 0.75,
-          "robusthet": 0.9,
-          "budsjett_og_pris": 0.9,
-          "ft_fleksibilitet": 0.48,
-          "informasjonsklarhet": 0.48,
-          "angerrisiko": 0.81,
-          "datakvalitet": 0.45
-        },
-        "weakest": [
-          {
-            "key": "datakvalitet",
-            "score": 0.45
-          },
-          {
-            "key": "informasjonsklarhet",
-            "score": 0.48
-          },
-          {
-            "key": "ft_fleksibilitet",
-            "score": 0.48
-          }
-        ]
-      }
+      "timing_notes": []
     },
     {
       "status": "GJØR DET",
@@ -6447,192 +5539,26 @@
       },
       "market_timing": {
         "incoming": {
-          "score": 0.001,
+          "score": 0.003,
           "label": "rolig",
-          "net_transfers": 143,
-          "transfers_in": 1531,
-          "transfers_out": 1388,
+          "net_transfers": 347,
+          "transfers_in": 2409,
+          "transfers_out": 2062,
           "cost_change_event": 0,
           "prediction": false
         },
         "outgoing": {
-          "score": 0.005,
+          "score": 0.008,
           "label": "rolig",
-          "net_transfers": 513,
-          "transfers_in": 862,
-          "transfers_out": 349,
+          "net_transfers": 791,
+          "transfers_in": 1344,
+          "transfers_out": 553,
           "cost_change_event": 0,
           "prediction": false
         },
         "shadow_only": true
       },
-      "timing_notes": [],
-      "timing_value_shadow": {
-        "version": "1.0",
-        "label": "VENT PÅ MER INFO",
-        "note": "Informasjonsverdien er høyere enn prisrisikoen akkurat nå.",
-        "hours_to_deadline": 91.8,
-        "affordability_fragility": 0.1,
-        "incoming_price_pressure_risk": 0.001,
-        "outgoing_price_pressure_risk": 0.0,
-        "lock_risk": 0.0,
-        "information_value": 0.872,
-        "net_early_action_case": -0.872,
-        "price_prediction": false,
-        "affects_ranking": false
-      },
-      "option_value_shadow": {
-        "version": "1.1",
-        "total": 1.194,
-        "vs_bank": -0.306,
-        "components": {
-          "bank_value": 0.144,
-          "free_transfer_value": 0.45,
-          "upgrade_surface_value": 0.6
-        },
-        "future_free_transfers": 1,
-        "affordable_upgrade_paths": 12,
-        "top_upgrade_paths": [
-          {
-            "out_id": 428,
-            "out_name": "Cunha",
-            "in_id": 453,
-            "in_name": "Barnes",
-            "gain": 7.16,
-            "cost": 6.8
-          },
-          {
-            "out_id": 497,
-            "out_name": "Dubravka",
-            "in_id": 57,
-            "in_name": "Petrović",
-            "gain": 7.06,
-            "cost": 4.5
-          },
-          {
-            "out_id": 488,
-            "out_name": "I.Sangaré",
-            "in_id": 45,
-            "in_name": "McGinn",
-            "gain": 6.53,
-            "cost": 5.3
-          },
-          {
-            "out_id": 8,
-            "out_name": "Calafiori",
-            "in_id": 115,
-            "in_name": "De Cuyper",
-            "gain": 4.17,
-            "cost": 5.9
-          },
-          {
-            "out_id": 165,
-            "out_name": "João Pedro",
-            "in_id": 346,
-            "in_name": "Calvert-Lewin",
-            "gain": 4.16,
-            "cost": 6.6
-          }
-        ],
-        "affects_ranking": false
-      },
-      "robustness_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "label": "ROBUST",
-        "score": 0.655,
-        "weighted_gain": {
-          "gw1": 2.152,
-          "gw3": 5.124,
-          "plan": 6.265
-        },
-        "spread": 4.113,
-        "rule": "Must not replace validated ranking; pre-deadline disagreement warning only."
-      },
-      "bench_adjustment_shadow": {
-        "version": "1.0",
-        "applied": false,
-        "affects_ranking": false,
-        "bench_cover_player": null,
-        "bench_cover_expected": 0.0,
-        "raw_next_gw_gain": 2.15,
-        "bench_adjusted_next_gw_gain": 2.15,
-        "adjustment": 0.0,
-        "bench_adjusted_short_gain": 5.77,
-        "bench_adjusted_horizon_gain": 6.26,
-        "note": "Skadebytter sammenlignes mot forventet autosub-verdi når utgående spiller sannsynligvis ikke spiller."
-      },
-      "absence_severity_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "severity": "USIKKER",
-        "replacement_urgency": "LAV/MIDDELS",
-        "availability_used": 100.0,
-        "expected_minutes_used": 0.0,
-        "bench_adjusted_next_gw_gain": 2.15,
-        "reason": "Det er usikkerhet rundt tilgjengelighet/minutter. Vent på ferskere lagnytt når timing tillater det."
-      },
-      "transfer_necessity_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "score": 3.69,
-        "label": "FORNUFTIG",
-        "reasons": [
-          "Benkekorrigert 3-GW-gevinst er +5.8 p.",
-          "Langsiktig gevinst er sterk nok til å være relevant selv om GW2-effekten er liten."
-        ],
-        "bench_adjusted_next_gw_gain": 2.15,
-        "three_gw_gain": 5.77,
-        "plan_gain": 6.26
-      },
-      "transfer_regret_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "regret_make_transfer": 0.55,
-        "regret_save_ft": 0.83,
-        "regret_gap_save_minus_make": 0.28,
-        "verdict": "BYTT HAR LAVERE ANGERRISIKO",
-        "inputs": {
-          "bench_adjusted_next_gw_gain": 2.15,
-          "three_gw_gain": 5.77,
-          "plan_gain": 6.26,
-          "necessity": "FORNUFTIG",
-          "information_value": 0.87,
-          "budget_lock_risk": 0.0,
-          "robustness": "ROBUST"
-        }
-      },
-      "decision_confidence_shadow": {
-        "version": "1.0-shadow",
-        "affects_ranking": false,
-        "score": 0.78,
-        "components": {
-          "kortsiktig_sportslig": 0.92,
-          "langsiktig_verdi": 0.88,
-          "spilletid_og_fravaer": 0.6,
-          "benkedekning": 0.8,
-          "robusthet": 0.9,
-          "budsjett_og_pris": 0.9,
-          "ft_fleksibilitet": 0.72,
-          "informasjonsklarhet": 0.49,
-          "angerrisiko": 0.86,
-          "datakvalitet": 0.45
-        },
-        "weakest": [
-          {
-            "key": "datakvalitet",
-            "score": 0.45
-          },
-          {
-            "key": "informasjonsklarhet",
-            "score": 0.49
-          },
-          {
-            "key": "spilletid_og_fravaer",
-            "score": 0.6
-          }
-        ]
-      }
+      "timing_notes": []
     }
   ],
   "recent_form": {
@@ -7080,7 +6006,7 @@
         "name": "Hill",
         "team": 3,
         "element_type": 2,
-        "now_cost": 60,
+        "now_cost": 59,
         "horizon": 9.86,
         "xp": {
           "20": 2.154,
@@ -7122,7 +6048,7 @@
         "name": "Tavernier",
         "team": 3,
         "element_type": 3,
-        "now_cost": 66,
+        "now_cost": 65,
         "horizon": 12.839,
         "xp": {
           "20": 3.63,
@@ -7178,7 +6104,7 @@
         "name": "Evanilson",
         "team": 3,
         "element_type": 4,
-        "now_cost": 65,
+        "now_cost": 64,
         "horizon": 12.552,
         "xp": {
           "20": 3.596,
@@ -7696,7 +6622,7 @@
         "name": "João Pedro",
         "team": 6,
         "element_type": 4,
-        "now_cost": 78,
+        "now_cost": 79,
         "horizon": 11.489,
         "xp": {
           "20": 3.917,
@@ -7724,7 +6650,7 @@
         "name": "Delap",
         "team": 18,
         "element_type": 4,
-        "now_cost": 53,
+        "now_cost": 54,
         "horizon": 8.97,
         "xp": {
           "20": 2.796,
@@ -7934,13 +6860,13 @@
         "name": "Dewsbury-Hall",
         "team": 9,
         "element_type": 3,
-        "now_cost": 66,
-        "horizon": 13.504,
+        "now_cost": 65,
+        "horizon": 13.503,
         "xp": {
-          "20": 4.115,
+          "20": 4.114,
           "21": 4.452,
           "22": 4.009,
-          "23": 3.96
+          "23": 3.959
         }
       },
       {
@@ -8032,7 +6958,7 @@
         "name": "Belloumi",
         "team": 11,
         "element_type": 3,
-        "now_cost": 50,
+        "now_cost": 49,
         "horizon": 10.674,
         "xp": {
           "20": 3.158,
@@ -8131,12 +7057,12 @@
         "team": 13,
         "element_type": 2,
         "now_cost": 50,
-        "horizon": 12.174,
+        "horizon": 12.173,
         "xp": {
           "20": 3.941,
           "21": 3.551,
           "22": 3.642,
-          "23": 3.843
+          "23": 3.842
         }
       },
       {
@@ -8173,12 +7099,12 @@
         "team": 13,
         "element_type": 3,
         "now_cost": 56,
-        "horizon": 9.316,
+        "horizon": 9.305,
         "xp": {
-          "20": 2.875,
-          "21": 2.621,
-          "22": 2.963,
-          "23": 3.1
+          "20": 2.872,
+          "21": 2.618,
+          "22": 2.959,
+          "23": 3.096
         }
       },
       {
@@ -8201,12 +7127,12 @@
         "team": 13,
         "element_type": 4,
         "now_cost": 66,
-        "horizon": 16.894,
+        "horizon": 16.882,
         "xp": {
-          "20": 5.163,
-          "21": 4.701,
-          "22": 5.443,
-          "23": 5.697
+          "20": 5.159,
+          "21": 4.698,
+          "22": 5.439,
+          "23": 5.693
         }
       },
       {
@@ -8256,7 +7182,7 @@
         "name": "Wirtz",
         "team": 14,
         "element_type": 3,
-        "now_cost": 81,
+        "now_cost": 82,
         "horizon": 16.832,
         "xp": {
           "20": 5.174,
@@ -8736,7 +7662,7 @@
     "mode": "shadow",
     "affects_transfer_ranking": false,
     "squad_source": "confirmed_fpl + bootstrap-static",
-    "squad_players_found": 15,
+    "squad_players_found": 11,
     "bank": 0.0,
     "flexibility": {
       "grade": "LAV",
@@ -8744,21 +7670,36 @@
       "note": "Lite eller ingen reserve til neste trekk."
     },
     "premium_locked_value": 27.7,
-    "squad_market_value": 98.1,
+    "squad_market_value": 98.2,
     "premium_share": 0.282,
     "premium_share_pct": 28.2,
     "price_pressure_method": "net event transfers + event price change; timing context only",
     "price_prediction": false,
     "watchlist": [
       {
+        "id": 346,
+        "name": "Calvert-Lewin",
+        "signal": {
+          "score": 0.199,
+          "label": "rolig",
+          "net_transfers": 19886,
+          "transfers_in": 24228,
+          "transfers_out": 4342,
+          "cost_change_event": 0,
+          "prediction": false
+        },
+        "bank_after": 1.3,
+        "horizon_gain": 5.39
+      },
+      {
         "id": 453,
         "name": "Barnes",
         "signal": {
-          "score": 0.089,
+          "score": 0.133,
           "label": "rolig",
-          "net_transfers": 8862,
-          "transfers_in": 9738,
-          "transfers_out": 876,
+          "net_transfers": 13298,
+          "transfers_in": 14622,
+          "transfers_out": 1324,
           "cost_change_event": 0,
           "prediction": false
         },
@@ -8769,11 +7710,11 @@
         "id": 53,
         "name": "Manzambi",
         "signal": {
-          "score": 0.076,
+          "score": 0.117,
           "label": "rolig",
-          "net_transfers": 7581,
-          "transfers_in": 8743,
-          "transfers_out": 1162,
+          "net_transfers": 11746,
+          "transfers_in": 13489,
+          "transfers_out": 1743,
           "cost_change_event": 0,
           "prediction": false
         },
@@ -8781,49 +7722,34 @@
         "horizon_gain": 7.65
       },
       {
-        "id": 127,
-        "name": "Gomez",
+        "id": 138,
+        "name": "Kostoulas",
         "signal": {
-          "score": 0.001,
+          "score": 0.013,
           "label": "rolig",
-          "net_transfers": 143,
-          "transfers_in": 1531,
-          "transfers_out": 1388,
+          "net_transfers": 1259,
+          "transfers_in": 2713,
+          "transfers_out": 1454,
           "cost_change_event": 0,
           "prediction": false
         },
-        "bank_after": 2.5,
-        "horizon_gain": 8.02
+        "bank_after": 0.1,
+        "horizon_gain": 5.71
       },
       {
-        "id": 127,
-        "name": "Gomez",
+        "id": 45,
+        "name": "McGinn",
         "signal": {
-          "score": 0.001,
+          "score": 0.008,
           "label": "rolig",
-          "net_transfers": 143,
-          "transfers_in": 1531,
-          "transfers_out": 1388,
+          "net_transfers": 822,
+          "transfers_in": 1339,
+          "transfers_out": 517,
           "cost_change_event": 0,
           "prediction": false
         },
-        "bank_after": 0.9,
-        "horizon_gain": 6.26
-      },
-      {
-        "id": 124,
-        "name": "Groß",
-        "signal": {
-          "score": -0.004,
-          "label": "rolig",
-          "net_transfers": -424,
-          "transfers_in": 2011,
-          "transfers_out": 2435,
-          "cost_change_event": 0,
-          "prediction": false
-        },
-        "bank_after": 1.2,
-        "horizon_gain": 10.4
+        "bank_after": 0.7,
+        "horizon_gain": 5.62
       }
     ],
     "note": "Prispress brukes kun som timing-/tie-break-informasjon. Forventede poeng og fler-GW-plan har prioritet."
@@ -9889,8 +8815,8 @@
         "team_id": 6,
         "team": "Chelsea",
         "position": "FWD",
-        "price": 7.8,
-        "selling_price": 7.8,
+        "price": 7.9,
+        "selling_price": 7.9,
         "xp": 3.92,
         "xp_low": 0,
         "xp_high": 9.11,
@@ -11489,8 +10415,8 @@
         "team_id": 6,
         "team": "Chelsea",
         "position": "FWD",
-        "price": 7.8,
-        "selling_price": 7.8,
+        "price": 7.9,
+        "selling_price": 7.9,
         "xp": 3.92,
         "xp_low": 0,
         "xp_high": 9.11,
@@ -11779,8 +10705,8 @@
         "team_id": 6,
         "team": "Chelsea",
         "position": "FWD",
-        "price": 7.8,
-        "selling_price": 7.8,
+        "price": 7.9,
+        "selling_price": 7.9,
         "xp": 3.92,
         "xp_low": 0,
         "xp_high": 9.11,
@@ -12964,3049 +11890,5 @@
     "version": "1.0",
     "active": false,
     "reason": "No completed current-GW transfer requiring post-transfer re-optimization."
-  },
-  "transfer_timing": {
-    "version": "1.0-shadow",
-    "mode": "shadow",
-    "hours_to_deadline": 91.8,
-    "affects_transfer_ranking": false,
-    "price_prediction": false,
-    "method": "price-pressure risk x affordability fragility versus information value",
-    "candidates": [
-      {
-        "candidate_index": 0,
-        "label": "Cunha → Barnes",
-        "timing": {
-          "version": "1.0",
-          "label": "VENT PÅ MER INFO",
-          "note": "Informasjonsverdien er høyere enn prisrisikoen akkurat nå.",
-          "hours_to_deadline": 91.8,
-          "affordability_fragility": 0.1,
-          "incoming_price_pressure_risk": 0.089,
-          "outgoing_price_pressure_risk": 0.009,
-          "lock_risk": 0.007,
-          "information_value": 0.904,
-          "net_early_action_case": -0.897,
-          "price_prediction": false,
-          "affects_ranking": false
-        }
-      },
-      {
-        "candidate_index": 1,
-        "label": "Cunha → Groß",
-        "timing": {
-          "version": "1.0",
-          "label": "VENT PÅ MER INFO",
-          "note": "Informasjonsverdien er høyere enn prisrisikoen akkurat nå.",
-          "hours_to_deadline": 91.8,
-          "affordability_fragility": 0.1,
-          "incoming_price_pressure_risk": 0.0,
-          "outgoing_price_pressure_risk": 0.009,
-          "lock_risk": 0.0,
-          "information_value": 0.904,
-          "net_early_action_case": -0.904,
-          "price_prediction": false,
-          "affects_ranking": false
-        }
-      },
-      {
-        "candidate_index": 2,
-        "label": "Cunha → Gomez",
-        "timing": {
-          "version": "1.0",
-          "label": "VENT PÅ MER INFO",
-          "note": "Informasjonsverdien er høyere enn prisrisikoen akkurat nå.",
-          "hours_to_deadline": 91.8,
-          "affordability_fragility": 0.1,
-          "incoming_price_pressure_risk": 0.001,
-          "outgoing_price_pressure_risk": 0.009,
-          "lock_risk": 0.0,
-          "information_value": 0.904,
-          "net_early_action_case": -0.904,
-          "price_prediction": false,
-          "affects_ranking": false
-        }
-      },
-      {
-        "candidate_index": 3,
-        "label": "Cunha → Manzambi",
-        "timing": {
-          "version": "1.0",
-          "label": "VENT PÅ MER INFO",
-          "note": "Informasjonsverdien er høyere enn prisrisikoen akkurat nå.",
-          "hours_to_deadline": 91.8,
-          "affordability_fragility": 0.1,
-          "incoming_price_pressure_risk": 0.076,
-          "outgoing_price_pressure_risk": 0.009,
-          "lock_risk": 0.006,
-          "information_value": 0.904,
-          "net_early_action_case": -0.898,
-          "price_prediction": false,
-          "affects_ranking": false
-        }
-      },
-      {
-        "candidate_index": 4,
-        "label": "Cunha → Dewsbury-Hall",
-        "timing": {
-          "version": "1.0",
-          "label": "VENT PÅ MER INFO",
-          "note": "Informasjonsverdien er høyere enn prisrisikoen akkurat nå.",
-          "hours_to_deadline": 91.8,
-          "affordability_fragility": 0.1,
-          "incoming_price_pressure_risk": 0.0,
-          "outgoing_price_pressure_risk": 0.009,
-          "lock_risk": 0.0,
-          "information_value": 0.904,
-          "net_early_action_case": -0.904,
-          "price_prediction": false,
-          "affects_ranking": false
-        }
-      },
-      {
-        "candidate_index": 5,
-        "label": "Tzolis → Gomez",
-        "timing": {
-          "version": "1.0",
-          "label": "VENT PÅ MER INFO",
-          "note": "Informasjonsverdien er høyere enn prisrisikoen akkurat nå.",
-          "hours_to_deadline": 91.8,
-          "affordability_fragility": 0.1,
-          "incoming_price_pressure_risk": 0.001,
-          "outgoing_price_pressure_risk": 0.0,
-          "lock_risk": 0.0,
-          "information_value": 0.872,
-          "net_early_action_case": -0.872,
-          "price_prediction": false,
-          "affects_ranking": false
-        }
-      }
-    ],
-    "note": "Timing-signalet avgjør når et ellers godt bytte eventuelt bør gjøres. Det skal ikke gjøre et dårlig bytte godt, og det forsøker ikke å forutsi FPLs skjulte prisalgoritme."
-  },
-  "transfer_option_value": {
-    "version": "1.1-shadow",
-    "mode": "shadow",
-    "affects_transfer_ranking": false,
-    "source": "data.json transfer_option_pool",
-    "free_transfer_point_value": 0.45,
-    "bank_point_value_per_million": 0.16,
-    "bank_value_cap_million": 1.5,
-    "upgrade_threshold": 0.75,
-    "baseline_bank_action": {
-      "bank": 0.0,
-      "future_free_transfers": 2,
-      "option_value": 1.5,
-      "affordable_upgrade_paths": 9,
-      "top_upgrade_paths": [
-        {
-          "out_id": 428,
-          "out_name": "Cunha",
-          "in_id": 453,
-          "in_name": "Barnes",
-          "gain": 7.16,
-          "cost": 6.8
-        },
-        {
-          "out_id": 165,
-          "out_name": "João Pedro",
-          "in_id": 346,
-          "in_name": "Calvert-Lewin",
-          "gain": 4.16,
-          "cost": 6.6
-        },
-        {
-          "out_id": 557,
-          "out_name": "Tzolis",
-          "in_id": 127,
-          "in_name": "Gomez",
-          "gain": 4.11,
-          "cost": 5.1
-        },
-        {
-          "out_id": 569,
-          "out_name": "Gonzalo",
-          "in_id": 138,
-          "in_name": "Kostoulas",
-          "gain": 3.74,
-          "cost": 5.4
-        },
-        {
-          "out_id": 488,
-          "out_name": "I.Sangaré",
-          "in_id": 378,
-          "in_name": "McConnell",
-          "gain": 3.53,
-          "cost": 4.3
-        }
-      ]
-    },
-    "candidates": [
-      {
-        "candidate_index": 0,
-        "label": "Cunha → Barnes",
-        "horizon_gain": 11.47,
-        "bank_after": 0.8,
-        "option_value": 1.178,
-        "vs_bank": -0.322,
-        "upgrade_paths": 12
-      },
-      {
-        "candidate_index": 1,
-        "label": "Cunha → Groß",
-        "horizon_gain": 10.4,
-        "bank_after": 1.2,
-        "option_value": 1.242,
-        "vs_bank": -0.258,
-        "upgrade_paths": 12
-      },
-      {
-        "candidate_index": 2,
-        "label": "Cunha → Gomez",
-        "horizon_gain": 8.02,
-        "bank_after": 2.5,
-        "option_value": 1.29,
-        "vs_bank": -0.21,
-        "upgrade_paths": 13
-      },
-      {
-        "candidate_index": 3,
-        "label": "Cunha → Manzambi",
-        "horizon_gain": 7.65,
-        "bank_after": 1.2,
-        "option_value": 1.242,
-        "vs_bank": -0.258,
-        "upgrade_paths": 13
-      },
-      {
-        "candidate_index": 4,
-        "label": "Cunha → Dewsbury-Hall",
-        "horizon_gain": 7.46,
-        "bank_after": 1.0,
-        "option_value": 1.21,
-        "vs_bank": -0.29,
-        "upgrade_paths": 13
-      },
-      {
-        "candidate_index": 5,
-        "label": "Tzolis → Gomez",
-        "horizon_gain": 6.26,
-        "bank_after": 0.9,
-        "option_value": 1.194,
-        "vs_bank": -0.306,
-        "upgrade_paths": 12
-      }
-    ],
-    "note": "Shadow-mål: verdien av bank, lagrede gratisbytter og realistiske oppgraderingsveier. Påvirker ikke anbefalingen før backtest viser gevinst."
-  },
-  "transfer_robustness": {
-    "version": "1.0-shadow",
-    "affects_transfer_ranking": false,
-    "candidate_count": 6,
-    "robust_count": 6,
-    "purpose": "Cross-horizon agreement check before committing a transfer."
-  },
-  "bench_replacement_model": {
-    "version": "1.0-shadow",
-    "affects_transfer_ranking": false,
-    "current_xi_players": 11,
-    "bench_players": 4,
-    "purpose": "Unngå at skadebytter overvurderes ved å sammenligne mot mulig benkeinnhopp."
-  },
-  "absence_severity_model": {
-    "version": "1.0-shadow",
-    "affects_transfer_ranking": false,
-    "candidate_count": 6,
-    "purpose": "Skiller bekreftet/langvarig fravær fra én kamp ute, tvil og vanlig minuttrisiko; brukes som sikkerhetsinformasjon."
-  },
-  "transfer_necessity_model": {
-    "version": "1.0-shadow",
-    "affects_transfer_ranking": false,
-    "candidate_count": 6,
-    "scale": [
-      "SPAR FT",
-      "LUKSUSBYTTE",
-      "FORNUFTIG",
-      "NØDVENDIG"
-    ],
-    "purpose": "Svar på om FT faktisk bør brukes, ikke bare hvilket bytte som rangeres høyest."
-  },
-  "transfer_regret_model": {
-    "version": "1.0-shadow",
-    "affects_transfer_ranking": false,
-    "candidate_count": 6,
-    "purpose": "Sammenligner risikoen for å angre på å gjøre byttet mot risikoen for å angre på å spare FT. Brukes som konservativt sikkerhets-/forklaringslag."
-  },
-  "decision_confidence_model": {
-    "version": "1.0-shadow",
-    "affects_transfer_ranking": false,
-    "candidate_count": 6,
-    "purpose": "Bryter total sikkerhet ned i sportslig verdi, fravær, benk, robusthet, økonomi, FT-fleksibilitet, informasjon, angerrisiko og datakvalitet."
-  },
-  "candidate_selection": {
-    "version": "1.1-decision-ready",
-    "method": "bench + horizons + reliability + option value + timing + regret",
-    "selected_candidate_index": 0,
-    "selected_signature": "428>453",
-    "selected_label": "Cunha → Barnes",
-    "agrees_with_optimizer_first_move": false,
-    "automatic_go_requires_optimizer_agreement": false,
-    "package_comparison_authoritative": true,
-    "rows": [
-      {
-        "candidate_index": 0,
-        "signature": "428>453",
-        "label": "Cunha → Barnes",
-        "decision_score": 4.522,
-        "reliability": 0.81,
-        "availability_floor": 1.0,
-        "minutes_floor": 80.5,
-        "next_gw_gain_after_bench": 2.47,
-        "three_gw_gain_after_bench": 9.31,
-        "plan_gain_after_bench": 9.62,
-        "information_penalty": 0.497,
-        "option_value_vs_bank": -0.322,
-        "regret_advantage_vs_bank": 0.27
-      },
-      {
-        "candidate_index": 1,
-        "signature": "428>124",
-        "label": "Cunha → Groß",
-        "decision_score": 3.878,
-        "reliability": 0.81,
-        "availability_floor": 1.0,
-        "minutes_floor": 80.7,
-        "next_gw_gain_after_bench": 2.12,
-        "three_gw_gain_after_bench": 7.94,
-        "plan_gain_after_bench": 8.55,
-        "information_penalty": 0.497,
-        "option_value_vs_bank": -0.258,
-        "regret_advantage_vs_bank": 0.27
-      },
-      {
-        "candidate_index": 5,
-        "signature": "557>127",
-        "label": "Tzolis → Gomez",
-        "decision_score": 2.788,
-        "reliability": 0.78,
-        "availability_floor": 1.0,
-        "minutes_floor": 75.8,
-        "next_gw_gain_after_bench": 2.15,
-        "three_gw_gain_after_bench": 5.77,
-        "plan_gain_after_bench": 6.26,
-        "information_penalty": 0.48,
-        "option_value_vs_bank": -0.306,
-        "regret_advantage_vs_bank": 0.28
-      },
-      {
-        "candidate_index": 2,
-        "signature": "428>127",
-        "label": "Cunha → Gomez",
-        "decision_score": 2.598,
-        "reliability": 0.77,
-        "availability_floor": 1.0,
-        "minutes_floor": 75.8,
-        "next_gw_gain_after_bench": 1.31,
-        "three_gw_gain_after_bench": 5.73,
-        "plan_gain_after_bench": 6.17,
-        "information_penalty": 0.497,
-        "option_value_vs_bank": -0.21,
-        "regret_advantage_vs_bank": 0.27
-      },
-      {
-        "candidate_index": 4,
-        "signature": "428>236",
-        "label": "Cunha → Dewsbury-Hall",
-        "decision_score": 2.098,
-        "reliability": 0.72,
-        "availability_floor": 1.0,
-        "minutes_floor": 85.7,
-        "next_gw_gain_after_bench": 0.9,
-        "three_gw_gain_after_bench": 5.29,
-        "plan_gain_after_bench": 5.61,
-        "information_penalty": 0.497,
-        "option_value_vs_bank": -0.29,
-        "regret_advantage_vs_bank": 0.14
-      },
-      {
-        "candidate_index": 3,
-        "signature": "428>53",
-        "label": "Cunha → Manzambi",
-        "decision_score": 2.074,
-        "reliability": 0.664,
-        "availability_floor": 1.0,
-        "minutes_floor": 54.1,
-        "next_gw_gain_after_bench": 0.79,
-        "three_gw_gain_after_bench": 5.39,
-        "plan_gain_after_bench": 5.8,
-        "information_penalty": 0.497,
-        "option_value_vs_bank": -0.258,
-        "regret_advantage_vs_bank": 0.14
-      }
-    ]
-  },
-  "action_package_selection": {
-    "version": "1.1-common-action-surface",
-    "choices": [
-      {
-        "kind": "double",
-        "label": "Cunha → Barnes + Tzolis → Groß",
-        "signature": "428>453|557>124",
-        "pairs": [
-          {
-            "out": {
-              "id": 428,
-              "name": "Cunha",
-              "team_id": 16,
-              "team": "Man Utd",
-              "position": "MID",
-              "price": 7.6,
-              "selling_price": 7.6,
-              "xp": 1.36,
-              "xp_low": 0,
-              "xp_high": 4.16,
-              "risk": "høy",
-              "volatility": 1.6,
-              "fixture": "Newcastle (H)",
-              "fixture_outlook": [
-                {
-                  "gw": 20,
-                  "label": "NEW H",
-                  "difficulty": 2,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 1.36
-                },
-                {
-                  "gw": 21,
-                  "label": "AST A",
-                  "difficulty": 4,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 1.81
-                },
-                {
-                  "gw": 22,
-                  "label": "LIV H",
-                  "difficulty": 3,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 2.26
-                }
-              ],
-              "availability": 0.5,
-              "expected_minutes": 24.7,
-              "news": "Unspecified injury - 50% chance of playing",
-              "change": "out",
-              "set_piece_role": {
-                "penalty_taker_share": 0,
-                "source_version": "2026-08-28-manual-v2"
-              },
-              "form": {
-                "season_multiplier": 0.999,
-                "recent_multiplier": 1.021,
-                "recent_xgi90": 0.604,
-                "recent_minutes": 135.0,
-                "recent_matches": 8,
-                "recent_confidence": 0.273
-              },
-              "historical_prior": {
-                "prev_minutes": 2493.0,
-                "prev_goal90": 0.361,
-                "prev_assist90": 0.144,
-                "goal_prior_used": 0.318,
-                "assist_prior_used": 0.154
-              },
-              "xp_breakdown": {
-                "appearance": 0.57,
-                "goals": 0.42,
-                "assists": 0.22,
-                "clean_sheet": 0.06,
-                "saves": 0,
-                "defensive": 0.0,
-                "bonus": 0.09,
-                "penalty": 0.0,
-                "conceded": 0,
-                "cards": 0,
-                "displayed_sum": 1.36,
-                "reconciled": true
-              },
-              "set_pieces": {
-                "penalty_taker_share": 0.0,
-                "penalty_role": "unknown",
-                "source": "none"
-              }
-            },
-            "in": {
-              "id": 453,
-              "name": "Barnes",
-              "team_id": 17,
-              "team": "Newcastle",
-              "position": "MID",
-              "price": 6.8,
-              "selling_price": null,
-              "xp": 5.68,
-              "xp_low": 0,
-              "xp_high": 11.76,
-              "risk": "middels",
-              "volatility": 0.84,
-              "fixture": "Man Utd (A)",
-              "fixture_outlook": [
-                {
-                  "gw": 20,
-                  "label": "MAN A",
-                  "difficulty": 3,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 5.68
-                },
-                {
-                  "gw": 21,
-                  "label": "FUL H",
-                  "difficulty": 3,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 5.41
-                },
-                {
-                  "gw": 22,
-                  "label": "ARS A",
-                  "difficulty": 3,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 5.51
-                }
-              ],
-              "availability": 1.0,
-              "expected_minutes": 80.5,
-              "news": "",
-              "change": "in",
-              "set_piece_role": {
-                "penalty_taker_share": 0,
-                "source_version": "2026-08-28-manual-v2"
-              },
-              "form": {
-                "season_multiplier": 1.018,
-                "recent_multiplier": 1.074,
-                "recent_xgi90": 0.744,
-                "recent_minutes": 609.0,
-                "recent_matches": 8,
-                "recent_confidence": 0.628
-              },
-              "historical_prior": {
-                "prev_minutes": 1951.0,
-                "prev_goal90": 0.323,
-                "prev_assist90": 0.046,
-                "goal_prior_used": 0.284,
-                "assist_prior_used": 0.088
-              },
-              "xp_breakdown": {
-                "appearance": 1.84,
-                "goals": 2.41,
-                "assists": 0.55,
-                "clean_sheet": 0.23,
-                "saves": 0,
-                "defensive": 0.1,
-                "bonus": 0.6,
-                "penalty": 0.0,
-                "conceded": 0,
-                "cards": -0.05,
-                "displayed_sum": 5.68,
-                "reconciled": true
-              },
-              "set_pieces": {
-                "penalty_taker_share": 0.0,
-                "penalty_role": "unknown",
-                "source": "none"
-              }
-            }
-          },
-          {
-            "out": {
-              "id": 557,
-              "name": "Tzolis",
-              "team_id": 1,
-              "team": "Arsenal",
-              "position": "MID",
-              "price": 6.0,
-              "selling_price": 6.0,
-              "xp": 2.37,
-              "xp_low": 0,
-              "xp_high": 5.7,
-              "risk": "høy",
-              "volatility": 1.1,
-              "fixture": "Brentford (H)",
-              "fixture_outlook": [
-                {
-                  "gw": 20,
-                  "label": "BRE H",
-                  "difficulty": 2,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 2.37
-                },
-                {
-                  "gw": 21,
-                  "label": "HUL A",
-                  "difficulty": 3,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 2.45
-                },
-                {
-                  "gw": 22,
-                  "label": "NEW H",
-                  "difficulty": 2,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 2.43
-                }
-              ],
-              "availability": 1.0,
-              "expected_minutes": 47.4,
-              "news": "",
-              "change": "out",
-              "set_piece_role": {
-                "penalty_taker_share": 0,
-                "source_version": "2026-08-28-manual-v2"
-              },
-              "form": {
-                "season_multiplier": 0.997,
-                "recent_multiplier": 1.049,
-                "recent_xgi90": 0.662,
-                "recent_minutes": 391.0,
-                "recent_matches": 8,
-                "recent_confidence": 0.521
-              },
-              "historical_prior": {
-                "prev_minutes": 326.0,
-                "prev_goal90": 0.0,
-                "prev_assist90": 0.0,
-                "goal_prior_used": 0.147,
-                "assist_prior_used": 0.132
-              },
-              "xp_breakdown": {
-                "appearance": 1.24,
-                "goals": 0.45,
-                "assists": 0.42,
-                "clean_sheet": 0.18,
-                "saves": 0,
-                "defensive": 0.0,
-                "bonus": 0.24,
-                "penalty": 0.0,
-                "conceded": 0,
-                "cards": -0.15,
-                "other_model_components": -0.01,
-                "displayed_sum": 2.37,
-                "reconciled": true
-              },
-              "set_pieces": {
-                "penalty_taker_share": 0.0,
-                "penalty_role": "unknown",
-                "source": "none"
-              }
-            },
-            "in": {
-              "id": 124,
-              "name": "Groß",
-              "team_id": 5,
-              "team": "Brighton",
-              "position": "MID",
-              "price": 6.4,
-              "selling_price": null,
-              "xp": 5.33,
-              "xp_low": 0,
-              "xp_high": 10.83,
-              "risk": "middels",
-              "volatility": 0.8,
-              "fixture": "Bournemouth (H)",
-              "fixture_outlook": [
-                {
-                  "gw": 20,
-                  "label": "BOU H",
-                  "difficulty": 3,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 5.33
-                },
-                {
-                  "gw": 21,
-                  "label": "BRE A",
-                  "difficulty": 3,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 4.84
-                },
-                {
-                  "gw": 22,
-                  "label": "MAN H",
-                  "difficulty": 2,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 5.06
-                }
-              ],
-              "availability": 1.0,
-              "expected_minutes": 80.7,
-              "news": "",
-              "change": "in",
-              "set_piece_role": {
-                "penalty_taker_share": 0,
-                "source_version": "2026-08-28-manual-v2"
-              },
-              "form": {
-                "season_multiplier": 1.033,
-                "recent_multiplier": 1.062,
-                "recent_xgi90": 0.676,
-                "recent_minutes": 630.0,
-                "recent_matches": 8,
-                "recent_confidence": 0.636
-              },
-              "historical_prior": {
-                "prev_minutes": 1636.0,
-                "prev_goal90": 0.055,
-                "prev_assist90": 0.33,
-                "goal_prior_used": 0.106,
-                "assist_prior_used": 0.277
-              },
-              "xp_breakdown": {
-                "appearance": 1.87,
-                "goals": 1.45,
-                "assists": 1.18,
-                "clean_sheet": 0.31,
-                "saves": 0,
-                "defensive": 0.13,
-                "bonus": 0.6,
-                "penalty": 0.0,
-                "conceded": 0,
-                "cards": -0.2,
-                "other_model_components": -0.01,
-                "displayed_sum": 5.33,
-                "reconciled": true
-              },
-              "set_pieces": {
-                "penalty_taker_share": 0.0,
-                "penalty_role": "unknown",
-                "source": "none"
-              }
-            }
-          }
-        ],
-        "transfers": 2,
-        "hit": 4,
-        "next_gw_gain_after_cost": 2.24,
-        "three_gw_gain_after_cost": 13.53,
-        "plan_gain_after_cost": 13.53,
-        "reliability": 1.0,
-        "availability_floor": 1.0,
-        "minutes_floor": 80.5,
-        "information_penalty": 0.497,
-        "score": 5.991,
-        "bank_after": 0.4,
-        "free_transfers_next_gw": 1
-      },
-      {
-        "kind": "single",
-        "label": "Cunha → Barnes",
-        "signature": "428>453",
-        "pairs": [
-          {
-            "out": {
-              "id": 428,
-              "name": "Cunha",
-              "team_id": 16,
-              "team": "Man Utd",
-              "position": "MID",
-              "price": 7.6,
-              "selling_price": 7.6,
-              "xp": 1.36,
-              "xp_low": 0,
-              "xp_high": 4.16,
-              "risk": "høy",
-              "volatility": 1.6,
-              "fixture": "Newcastle (H)",
-              "fixture_outlook": [
-                {
-                  "gw": 20,
-                  "label": "NEW H",
-                  "difficulty": 2,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 1.36
-                },
-                {
-                  "gw": 21,
-                  "label": "AST A",
-                  "difficulty": 4,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 1.81
-                },
-                {
-                  "gw": 22,
-                  "label": "LIV H",
-                  "difficulty": 3,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 2.26
-                }
-              ],
-              "availability": 0.5,
-              "expected_minutes": 24.7,
-              "news": "Unspecified injury - 50% chance of playing",
-              "change": null,
-              "set_piece_role": {
-                "penalty_taker_share": 0,
-                "source_version": "2026-08-28-manual-v2"
-              },
-              "form": {
-                "season_multiplier": 0.999,
-                "recent_multiplier": 1.021,
-                "recent_xgi90": 0.604,
-                "recent_minutes": 135.0,
-                "recent_matches": 8,
-                "recent_confidence": 0.273
-              },
-              "historical_prior": {
-                "prev_minutes": 2493.0,
-                "prev_goal90": 0.361,
-                "prev_assist90": 0.144,
-                "goal_prior_used": 0.318,
-                "assist_prior_used": 0.154
-              },
-              "xp_breakdown": {
-                "appearance": 0.57,
-                "goals": 0.42,
-                "assists": 0.22,
-                "clean_sheet": 0.06,
-                "saves": 0,
-                "defensive": 0.0,
-                "bonus": 0.09,
-                "penalty": 0.0,
-                "conceded": 0,
-                "cards": 0,
-                "displayed_sum": 1.36,
-                "reconciled": true
-              },
-              "set_pieces": {
-                "penalty_taker_share": 0.0,
-                "penalty_role": "unknown",
-                "source": "none"
-              }
-            },
-            "in": {
-              "id": 453,
-              "name": "Barnes",
-              "team_id": 17,
-              "team": "Newcastle",
-              "position": "MID",
-              "price": 6.8,
-              "selling_price": null,
-              "xp": 5.68,
-              "xp_low": 0,
-              "xp_high": 11.76,
-              "risk": "middels",
-              "volatility": 0.84,
-              "fixture": "Man Utd (A)",
-              "fixture_outlook": [
-                {
-                  "gw": 20,
-                  "label": "MAN A",
-                  "difficulty": 3,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 5.68
-                },
-                {
-                  "gw": 21,
-                  "label": "FUL H",
-                  "difficulty": 3,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 5.41
-                },
-                {
-                  "gw": 22,
-                  "label": "ARS A",
-                  "difficulty": 3,
-                  "difficulty_basis": "opponent-defence",
-                  "xp": 5.51
-                }
-              ],
-              "availability": 1.0,
-              "expected_minutes": 80.5,
-              "news": "",
-              "change": null,
-              "set_piece_role": {
-                "penalty_taker_share": 0,
-                "source_version": "2026-08-28-manual-v2"
-              },
-              "form": {
-                "season_multiplier": 1.018,
-                "recent_multiplier": 1.074,
-                "recent_xgi90": 0.744,
-                "recent_minutes": 609.0,
-                "recent_matches": 8,
-                "recent_confidence": 0.628
-              },
-              "historical_prior": {
-                "prev_minutes": 1951.0,
-                "prev_goal90": 0.323,
-                "prev_assist90": 0.046,
-                "goal_prior_used": 0.284,
-                "assist_prior_used": 0.088
-              },
-              "xp_breakdown": {
-                "appearance": 1.84,
-                "goals": 2.41,
-                "assists": 0.55,
-                "clean_sheet": 0.23,
-                "saves": 0,
-                "defensive": 0.1,
-                "bonus": 0.6,
-                "penalty": 0.0,
-                "conceded": 0,
-                "cards": -0.05,
-                "displayed_sum": 5.68,
-                "reconciled": true
-              },
-              "set_pieces": {
-                "penalty_taker_share": 0.0,
-                "penalty_role": "unknown",
-                "source": "none"
-              }
-            }
-          }
-        ],
-        "candidate_index": 0,
-        "transfers": 1,
-        "hit": 0,
-        "next_gw_gain_after_cost": 3.31,
-        "three_gw_gain_after_cost": 9.61,
-        "plan_gain_after_cost": 9.61,
-        "reliability": 0.81,
-        "information_penalty": 0.497,
-        "score": 4.739,
-        "bank_after": 0.8,
-        "free_transfers_next_gw": 1
-      },
-      {
-        "kind": "bank",
-        "label": "SPAR GRATISBYTTET",
-        "signature": "BANK",
-        "pairs": [],
-        "transfers": 0,
-        "hit": 0,
-        "next_gw_gain_after_cost": 0.0,
-        "three_gw_gain_after_cost": 0.0,
-        "plan_gain_after_cost": 0.0,
-        "reliability": 1.0,
-        "score": 0.0,
-        "bank_after": 0.0,
-        "free_transfers_next_gw": 2
-      }
-    ],
-    "selected": {
-      "kind": "double",
-      "label": "Cunha → Barnes + Tzolis → Groß",
-      "signature": "428>453|557>124",
-      "pairs": [
-        {
-          "out": {
-            "id": 428,
-            "name": "Cunha",
-            "team_id": 16,
-            "team": "Man Utd",
-            "position": "MID",
-            "price": 7.6,
-            "selling_price": 7.6,
-            "xp": 1.36,
-            "xp_low": 0,
-            "xp_high": 4.16,
-            "risk": "høy",
-            "volatility": 1.6,
-            "fixture": "Newcastle (H)",
-            "fixture_outlook": [
-              {
-                "gw": 20,
-                "label": "NEW H",
-                "difficulty": 2,
-                "difficulty_basis": "opponent-defence",
-                "xp": 1.36
-              },
-              {
-                "gw": 21,
-                "label": "AST A",
-                "difficulty": 4,
-                "difficulty_basis": "opponent-defence",
-                "xp": 1.81
-              },
-              {
-                "gw": 22,
-                "label": "LIV H",
-                "difficulty": 3,
-                "difficulty_basis": "opponent-defence",
-                "xp": 2.26
-              }
-            ],
-            "availability": 0.5,
-            "expected_minutes": 24.7,
-            "news": "Unspecified injury - 50% chance of playing",
-            "change": "out",
-            "set_piece_role": {
-              "penalty_taker_share": 0,
-              "source_version": "2026-08-28-manual-v2"
-            },
-            "form": {
-              "season_multiplier": 0.999,
-              "recent_multiplier": 1.021,
-              "recent_xgi90": 0.604,
-              "recent_minutes": 135.0,
-              "recent_matches": 8,
-              "recent_confidence": 0.273
-            },
-            "historical_prior": {
-              "prev_minutes": 2493.0,
-              "prev_goal90": 0.361,
-              "prev_assist90": 0.144,
-              "goal_prior_used": 0.318,
-              "assist_prior_used": 0.154
-            },
-            "xp_breakdown": {
-              "appearance": 0.57,
-              "goals": 0.42,
-              "assists": 0.22,
-              "clean_sheet": 0.06,
-              "saves": 0,
-              "defensive": 0.0,
-              "bonus": 0.09,
-              "penalty": 0.0,
-              "conceded": 0,
-              "cards": 0,
-              "displayed_sum": 1.36,
-              "reconciled": true
-            },
-            "set_pieces": {
-              "penalty_taker_share": 0.0,
-              "penalty_role": "unknown",
-              "source": "none"
-            }
-          },
-          "in": {
-            "id": 453,
-            "name": "Barnes",
-            "team_id": 17,
-            "team": "Newcastle",
-            "position": "MID",
-            "price": 6.8,
-            "selling_price": null,
-            "xp": 5.68,
-            "xp_low": 0,
-            "xp_high": 11.76,
-            "risk": "middels",
-            "volatility": 0.84,
-            "fixture": "Man Utd (A)",
-            "fixture_outlook": [
-              {
-                "gw": 20,
-                "label": "MAN A",
-                "difficulty": 3,
-                "difficulty_basis": "opponent-defence",
-                "xp": 5.68
-              },
-              {
-                "gw": 21,
-                "label": "FUL H",
-                "difficulty": 3,
-                "difficulty_basis": "opponent-defence",
-                "xp": 5.41
-              },
-              {
-                "gw": 22,
-                "label": "ARS A",
-                "difficulty": 3,
-                "difficulty_basis": "opponent-defence",
-                "xp": 5.51
-              }
-            ],
-            "availability": 1.0,
-            "expected_minutes": 80.5,
-            "news": "",
-            "change": "in",
-            "set_piece_role": {
-              "penalty_taker_share": 0,
-              "source_version": "2026-08-28-manual-v2"
-            },
-            "form": {
-              "season_multiplier": 1.018,
-              "recent_multiplier": 1.074,
-              "recent_xgi90": 0.744,
-              "recent_minutes": 609.0,
-              "recent_matches": 8,
-              "recent_confidence": 0.628
-            },
-            "historical_prior": {
-              "prev_minutes": 1951.0,
-              "prev_goal90": 0.323,
-              "prev_assist90": 0.046,
-              "goal_prior_used": 0.284,
-              "assist_prior_used": 0.088
-            },
-            "xp_breakdown": {
-              "appearance": 1.84,
-              "goals": 2.41,
-              "assists": 0.55,
-              "clean_sheet": 0.23,
-              "saves": 0,
-              "defensive": 0.1,
-              "bonus": 0.6,
-              "penalty": 0.0,
-              "conceded": 0,
-              "cards": -0.05,
-              "displayed_sum": 5.68,
-              "reconciled": true
-            },
-            "set_pieces": {
-              "penalty_taker_share": 0.0,
-              "penalty_role": "unknown",
-              "source": "none"
-            }
-          }
-        },
-        {
-          "out": {
-            "id": 557,
-            "name": "Tzolis",
-            "team_id": 1,
-            "team": "Arsenal",
-            "position": "MID",
-            "price": 6.0,
-            "selling_price": 6.0,
-            "xp": 2.37,
-            "xp_low": 0,
-            "xp_high": 5.7,
-            "risk": "høy",
-            "volatility": 1.1,
-            "fixture": "Brentford (H)",
-            "fixture_outlook": [
-              {
-                "gw": 20,
-                "label": "BRE H",
-                "difficulty": 2,
-                "difficulty_basis": "opponent-defence",
-                "xp": 2.37
-              },
-              {
-                "gw": 21,
-                "label": "HUL A",
-                "difficulty": 3,
-                "difficulty_basis": "opponent-defence",
-                "xp": 2.45
-              },
-              {
-                "gw": 22,
-                "label": "NEW H",
-                "difficulty": 2,
-                "difficulty_basis": "opponent-defence",
-                "xp": 2.43
-              }
-            ],
-            "availability": 1.0,
-            "expected_minutes": 47.4,
-            "news": "",
-            "change": "out",
-            "set_piece_role": {
-              "penalty_taker_share": 0,
-              "source_version": "2026-08-28-manual-v2"
-            },
-            "form": {
-              "season_multiplier": 0.997,
-              "recent_multiplier": 1.049,
-              "recent_xgi90": 0.662,
-              "recent_minutes": 391.0,
-              "recent_matches": 8,
-              "recent_confidence": 0.521
-            },
-            "historical_prior": {
-              "prev_minutes": 326.0,
-              "prev_goal90": 0.0,
-              "prev_assist90": 0.0,
-              "goal_prior_used": 0.147,
-              "assist_prior_used": 0.132
-            },
-            "xp_breakdown": {
-              "appearance": 1.24,
-              "goals": 0.45,
-              "assists": 0.42,
-              "clean_sheet": 0.18,
-              "saves": 0,
-              "defensive": 0.0,
-              "bonus": 0.24,
-              "penalty": 0.0,
-              "conceded": 0,
-              "cards": -0.15,
-              "other_model_components": -0.01,
-              "displayed_sum": 2.37,
-              "reconciled": true
-            },
-            "set_pieces": {
-              "penalty_taker_share": 0.0,
-              "penalty_role": "unknown",
-              "source": "none"
-            }
-          },
-          "in": {
-            "id": 124,
-            "name": "Groß",
-            "team_id": 5,
-            "team": "Brighton",
-            "position": "MID",
-            "price": 6.4,
-            "selling_price": null,
-            "xp": 5.33,
-            "xp_low": 0,
-            "xp_high": 10.83,
-            "risk": "middels",
-            "volatility": 0.8,
-            "fixture": "Bournemouth (H)",
-            "fixture_outlook": [
-              {
-                "gw": 20,
-                "label": "BOU H",
-                "difficulty": 3,
-                "difficulty_basis": "opponent-defence",
-                "xp": 5.33
-              },
-              {
-                "gw": 21,
-                "label": "BRE A",
-                "difficulty": 3,
-                "difficulty_basis": "opponent-defence",
-                "xp": 4.84
-              },
-              {
-                "gw": 22,
-                "label": "MAN H",
-                "difficulty": 2,
-                "difficulty_basis": "opponent-defence",
-                "xp": 5.06
-              }
-            ],
-            "availability": 1.0,
-            "expected_minutes": 80.7,
-            "news": "",
-            "change": "in",
-            "set_piece_role": {
-              "penalty_taker_share": 0,
-              "source_version": "2026-08-28-manual-v2"
-            },
-            "form": {
-              "season_multiplier": 1.033,
-              "recent_multiplier": 1.062,
-              "recent_xgi90": 0.676,
-              "recent_minutes": 630.0,
-              "recent_matches": 8,
-              "recent_confidence": 0.636
-            },
-            "historical_prior": {
-              "prev_minutes": 1636.0,
-              "prev_goal90": 0.055,
-              "prev_assist90": 0.33,
-              "goal_prior_used": 0.106,
-              "assist_prior_used": 0.277
-            },
-            "xp_breakdown": {
-              "appearance": 1.87,
-              "goals": 1.45,
-              "assists": 1.18,
-              "clean_sheet": 0.31,
-              "saves": 0,
-              "defensive": 0.13,
-              "bonus": 0.6,
-              "penalty": 0.0,
-              "conceded": 0,
-              "cards": -0.2,
-              "other_model_components": -0.01,
-              "displayed_sum": 5.33,
-              "reconciled": true
-            },
-            "set_pieces": {
-              "penalty_taker_share": 0.0,
-              "penalty_role": "unknown",
-              "source": "none"
-            }
-          }
-        }
-      ],
-      "transfers": 2,
-      "hit": 4,
-      "next_gw_gain_after_cost": 2.24,
-      "three_gw_gain_after_cost": 13.53,
-      "plan_gain_after_cost": 13.53,
-      "reliability": 1.0,
-      "availability_floor": 1.0,
-      "minutes_floor": 80.5,
-      "information_penalty": 0.497,
-      "score": 5.991,
-      "bank_after": 0.4,
-      "free_transfers_next_gw": 1
-    },
-    "rule": "BANK, single and optimiser package use the same legal-XI baseline. Hits are charged exactly once."
-  },
-  "selected_package_lineup": {
-    "version": "1.1-selected-package-xi",
-    "lineup": [
-      {
-        "id": 411,
-        "name": "Haaland",
-        "team_id": 15,
-        "team": "Man City",
-        "position": "FWD",
-        "price": 15.9,
-        "selling_price": 15.9,
-        "xp": 5.59,
-        "xp_low": 0.18,
-        "xp_high": 11.0,
-        "risk": "middels",
-        "volatility": 0.76,
-        "fixture": "LEE (A)",
-        "fixture_outlook": [
-          {
-            "gw": 20,
-            "label": "LEE A",
-            "difficulty": 2,
-            "difficulty_basis": "opponent-defence",
-            "xp": 5.59
-          },
-          {
-            "gw": 21,
-            "label": "NOT H",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-defence",
-            "xp": 7.39
-          },
-          {
-            "gw": 22,
-            "label": "BRI A",
-            "difficulty": 2,
-            "difficulty_basis": "opponent-defence",
-            "xp": 5.61
-          }
-        ],
-        "availability": 1.0,
-        "expected_minutes": 82.8,
-        "news": "",
-        "change": null,
-        "set_piece_role": {
-          "penalty_taker_share": 0.95,
-          "source_version": "2026-08-28-manual-v2"
-        },
-        "form": {
-          "season_multiplier": 1.082,
-          "recent_multiplier": 1.093,
-          "recent_xgi90": 0.835,
-          "recent_minutes": 630.0,
-          "recent_matches": 8,
-          "recent_confidence": 0.636
-        },
-        "historical_prior": {
-          "prev_minutes": 2953.0,
-          "prev_goal90": 0.823,
-          "prev_assist90": 0.244,
-          "goal_prior_used": 0.703,
-          "assist_prior_used": 0.222
-        },
-        "xp_breakdown": {
-          "appearance": 1.93,
-          "goals": 2.41,
-          "assists": 0.24,
-          "clean_sheet": 0.0,
-          "saves": 0,
-          "defensive": 0.01,
-          "bonus": 1.01,
-          "penalty": -0.01,
-          "conceded": 0,
-          "cards": 0,
-          "displayed_sum": 5.59,
-          "reconciled": true
-        },
-        "captain": true,
-        "vice": false,
-        "set_pieces": {
-          "penalty_taker_share": 0.95,
-          "penalty_role": "first-choice",
-          "source": "set_piece_roles.json"
-        },
-        "confirmed_position": 9,
-        "confirmed_multiplier": 2,
-        "optimal_start": true,
-        "optimal_captain": true,
-        "optimal_vice": false
-      },
-      {
-        "id": 165,
-        "name": "João Pedro",
-        "team_id": 6,
-        "team": "Chelsea",
-        "position": "FWD",
-        "price": 7.8,
-        "selling_price": 7.8,
-        "xp": 3.92,
-        "xp_low": 0,
-        "xp_high": 9.11,
-        "risk": "middels",
-        "volatility": 1.03,
-        "fixture": "CRY (A)",
-        "fixture_outlook": [
-          {
-            "gw": 20,
-            "label": "CRY A",
-            "difficulty": 4,
-            "difficulty_basis": "opponent-defence",
-            "xp": 3.92
-          },
-          {
-            "gw": 21,
-            "label": "SUN H",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-defence",
-            "xp": 3.39
-          },
-          {
-            "gw": 22,
-            "label": "LEE A",
-            "difficulty": 2,
-            "difficulty_basis": "opponent-defence",
-            "xp": 3.14
-          }
-        ],
-        "availability": 1.0,
-        "expected_minutes": 40.5,
-        "news": "",
-        "change": null,
-        "set_piece_role": {
-          "penalty_taker_share": 0,
-          "source_version": "2026-08-28-manual-v2"
-        },
-        "form": {
-          "season_multiplier": 1.053,
-          "recent_multiplier": 1.064,
-          "recent_xgi90": 1.313,
-          "recent_minutes": 103.0,
-          "recent_matches": 8,
-          "recent_confidence": 0.222
-        },
-        "historical_prior": {
-          "prev_minutes": 2658.0,
-          "prev_goal90": 0.508,
-          "prev_assist90": 0.305,
-          "goal_prior_used": 0.458,
-          "assist_prior_used": 0.266
-        },
-        "xp_breakdown": {
-          "appearance": 0.94,
-          "goals": 1.96,
-          "assists": 0.61,
-          "clean_sheet": 0.0,
-          "saves": 0,
-          "defensive": 0.0,
-          "bonus": 0.46,
-          "penalty": 0.0,
-          "conceded": 0,
-          "cards": -0.06,
-          "other_model_components": 0.01,
-          "displayed_sum": 3.92,
-          "reconciled": true
-        },
-        "captain": false,
-        "vice": false,
-        "set_pieces": {
-          "penalty_taker_share": 0.0,
-          "penalty_role": "unknown",
-          "source": "none"
-        },
-        "confirmed_position": 10,
-        "confirmed_multiplier": 1,
-        "optimal_start": true,
-        "optimal_captain": false,
-        "optimal_vice": false
-      },
-      {
-        "id": 453,
-        "name": "Barnes",
-        "team_id": 17,
-        "team": "Newcastle",
-        "position": "MID",
-        "price": 6.8,
-        "selling_price": null,
-        "xp": 5.68,
-        "xp_low": 0,
-        "xp_high": 11.76,
-        "risk": "middels",
-        "volatility": 0.84,
-        "fixture": "Man Utd (A)",
-        "fixture_outlook": [
-          {
-            "gw": 20,
-            "label": "MAN A",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-defence",
-            "xp": 5.68
-          },
-          {
-            "gw": 21,
-            "label": "FUL H",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-defence",
-            "xp": 5.41
-          },
-          {
-            "gw": 22,
-            "label": "ARS A",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-defence",
-            "xp": 5.51
-          }
-        ],
-        "availability": 1.0,
-        "expected_minutes": 80.5,
-        "news": "",
-        "change": "in",
-        "set_piece_role": {
-          "penalty_taker_share": 0,
-          "source_version": "2026-08-28-manual-v2"
-        },
-        "form": {
-          "season_multiplier": 1.018,
-          "recent_multiplier": 1.074,
-          "recent_xgi90": 0.744,
-          "recent_minutes": 609.0,
-          "recent_matches": 8,
-          "recent_confidence": 0.628
-        },
-        "historical_prior": {
-          "prev_minutes": 1951.0,
-          "prev_goal90": 0.323,
-          "prev_assist90": 0.046,
-          "goal_prior_used": 0.284,
-          "assist_prior_used": 0.088
-        },
-        "xp_breakdown": {
-          "appearance": 1.84,
-          "goals": 2.41,
-          "assists": 0.55,
-          "clean_sheet": 0.23,
-          "saves": 0,
-          "defensive": 0.1,
-          "bonus": 0.6,
-          "penalty": 0.0,
-          "conceded": 0,
-          "cards": -0.05,
-          "displayed_sum": 5.68,
-          "reconciled": true
-        },
-        "set_pieces": {
-          "penalty_taker_share": 0.0,
-          "penalty_role": "unknown",
-          "source": "none"
-        },
-        "captain": false,
-        "vice": true
-      },
-      {
-        "id": 426,
-        "name": "B.Fernandes",
-        "team_id": 16,
-        "team": "Man Utd",
-        "position": "MID",
-        "price": 11.8,
-        "selling_price": 11.8,
-        "xp": 5.45,
-        "xp_low": 0,
-        "xp_high": 11.2,
-        "risk": "middels",
-        "volatility": 0.82,
-        "fixture": "NEW (H)",
-        "fixture_outlook": [
-          {
-            "gw": 20,
-            "label": "NEW H",
-            "difficulty": 2,
-            "difficulty_basis": "opponent-defence",
-            "xp": 5.45
-          },
-          {
-            "gw": 21,
-            "label": "AST A",
-            "difficulty": 4,
-            "difficulty_basis": "opponent-defence",
-            "xp": 5.46
-          },
-          {
-            "gw": 22,
-            "label": "LIV H",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-defence",
-            "xp": 5.84
-          }
-        ],
-        "availability": 1.0,
-        "expected_minutes": 80.0,
-        "news": "",
-        "change": null,
-        "set_piece_role": {
-          "penalty_taker_share": 0,
-          "source_version": "2026-08-28-manual-v2"
-        },
-        "form": {
-          "season_multiplier": 1.067,
-          "recent_multiplier": 1.094,
-          "recent_xgi90": 0.843,
-          "recent_minutes": 630.0,
-          "recent_matches": 8,
-          "recent_confidence": 0.636
-        },
-        "historical_prior": {
-          "prev_minutes": 3065.0,
-          "prev_goal90": 0.264,
-          "prev_assist90": 0.705,
-          "goal_prior_used": 0.25,
-          "assist_prior_used": 0.576
-        },
-        "xp_breakdown": {
-          "appearance": 1.87,
-          "goals": 1.81,
-          "assists": 1.07,
-          "clean_sheet": 0.18,
-          "saves": 0,
-          "defensive": 0.15,
-          "bonus": 0.58,
-          "penalty": 0.0,
-          "conceded": 0,
-          "cards": -0.21,
-          "displayed_sum": 5.45,
-          "reconciled": true
-        },
-        "captain": false,
-        "vice": false,
-        "set_pieces": {
-          "penalty_taker_share": 0.0,
-          "penalty_role": "unknown",
-          "source": "none"
-        },
-        "confirmed_position": 5,
-        "confirmed_multiplier": 1,
-        "optimal_start": true,
-        "optimal_captain": false,
-        "optimal_vice": true
-      },
-      {
-        "id": 124,
-        "name": "Groß",
-        "team_id": 5,
-        "team": "Brighton",
-        "position": "MID",
-        "price": 6.4,
-        "selling_price": null,
-        "xp": 5.33,
-        "xp_low": 0,
-        "xp_high": 10.83,
-        "risk": "middels",
-        "volatility": 0.8,
-        "fixture": "Bournemouth (H)",
-        "fixture_outlook": [
-          {
-            "gw": 20,
-            "label": "BOU H",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-defence",
-            "xp": 5.33
-          },
-          {
-            "gw": 21,
-            "label": "BRE A",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-defence",
-            "xp": 4.84
-          },
-          {
-            "gw": 22,
-            "label": "MAN H",
-            "difficulty": 2,
-            "difficulty_basis": "opponent-defence",
-            "xp": 5.06
-          }
-        ],
-        "availability": 1.0,
-        "expected_minutes": 80.7,
-        "news": "",
-        "change": "in",
-        "set_piece_role": {
-          "penalty_taker_share": 0,
-          "source_version": "2026-08-28-manual-v2"
-        },
-        "form": {
-          "season_multiplier": 1.033,
-          "recent_multiplier": 1.062,
-          "recent_xgi90": 0.676,
-          "recent_minutes": 630.0,
-          "recent_matches": 8,
-          "recent_confidence": 0.636
-        },
-        "historical_prior": {
-          "prev_minutes": 1636.0,
-          "prev_goal90": 0.055,
-          "prev_assist90": 0.33,
-          "goal_prior_used": 0.106,
-          "assist_prior_used": 0.277
-        },
-        "xp_breakdown": {
-          "appearance": 1.87,
-          "goals": 1.45,
-          "assists": 1.18,
-          "clean_sheet": 0.31,
-          "saves": 0,
-          "defensive": 0.13,
-          "bonus": 0.6,
-          "penalty": 0.0,
-          "conceded": 0,
-          "cards": -0.2,
-          "other_model_components": -0.01,
-          "displayed_sum": 5.33,
-          "reconciled": true
-        },
-        "set_pieces": {
-          "penalty_taker_share": 0.0,
-          "penalty_role": "unknown",
-          "source": "none"
-        },
-        "captain": false,
-        "vice": false
-      },
-      {
-        "id": 290,
-        "name": "Slater",
-        "team_id": 11,
-        "team": "Hull City",
-        "position": "MID",
-        "price": 4.5,
-        "selling_price": 4.5,
-        "xp": 3.01,
-        "xp_low": 0,
-        "xp_high": 6.16,
-        "risk": "middels",
-        "volatility": 0.81,
-        "fixture": "NOT (A)",
-        "fixture_outlook": [
-          {
-            "gw": 20,
-            "label": "NOT A",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-defence",
-            "xp": 3.01
-          },
-          {
-            "gw": 21,
-            "label": "ARS H",
-            "difficulty": 2,
-            "difficulty_basis": "opponent-defence",
-            "xp": 2.96
-          },
-          {
-            "gw": 22,
-            "label": "IPS A",
-            "difficulty": 4,
-            "difficulty_basis": "opponent-defence",
-            "xp": 3.29
-          }
-        ],
-        "availability": 1.0,
-        "expected_minutes": 79.9,
-        "news": "",
-        "change": null,
-        "set_piece_role": {
-          "penalty_taker_share": 0,
-          "source_version": "2026-08-28-manual-v2"
-        },
-        "form": {
-          "season_multiplier": 0.929,
-          "recent_multiplier": 0.95,
-          "recent_xgi90": 0.086,
-          "recent_minutes": 622.0,
-          "recent_matches": 8,
-          "recent_confidence": 0.633
-        },
-        "historical_prior": {
-          "prev_minutes": 0.0,
-          "prev_goal90": 0.0,
-          "prev_assist90": 0.0,
-          "goal_prior_used": 0.2,
-          "assist_prior_used": 0.18
-        },
-        "xp_breakdown": {
-          "appearance": 1.85,
-          "goals": 0.41,
-          "assists": 0.31,
-          "clean_sheet": 0.24,
-          "saves": 0,
-          "defensive": 0.19,
-          "bonus": 0.18,
-          "penalty": 0.0,
-          "conceded": 0,
-          "cards": -0.15,
-          "other_model_components": -0.02,
-          "displayed_sum": 3.01,
-          "reconciled": true
-        },
-        "captain": false,
-        "vice": false,
-        "set_pieces": {
-          "penalty_taker_share": 0.0,
-          "penalty_role": "unknown",
-          "source": "none"
-        },
-        "confirmed_position": 14,
-        "confirmed_multiplier": 1,
-        "optimal_start": true,
-        "optimal_captain": false,
-        "optimal_vice": false
-      },
-      {
-        "id": 4,
-        "name": "Gabriel",
-        "team_id": 1,
-        "team": "Arsenal",
-        "position": "DEF",
-        "price": 8.4,
-        "selling_price": 8.4,
-        "xp": 3.74,
-        "xp_low": 0,
-        "xp_high": 8.01,
-        "risk": "middels",
-        "volatility": 0.89,
-        "fixture": "BRE (H)",
-        "fixture_outlook": [
-          {
-            "gw": 20,
-            "label": "BRE H",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-attack",
-            "xp": 3.74
-          },
-          {
-            "gw": 21,
-            "label": "HUL A",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-attack",
-            "xp": 4.1
-          },
-          {
-            "gw": 22,
-            "label": "NEW H",
-            "difficulty": 4,
-            "difficulty_basis": "opponent-attack",
-            "xp": 3.66
-          }
-        ],
-        "availability": 1.0,
-        "expected_minutes": 81.0,
-        "news": "",
-        "change": null,
-        "set_piece_role": {
-          "penalty_taker_share": 0,
-          "source_version": "2026-08-28-manual-v2"
-        },
-        "form": {
-          "season_multiplier": 0.939,
-          "recent_multiplier": 0.955,
-          "recent_xgi90": 0.114,
-          "recent_minutes": 630.0,
-          "recent_matches": 8,
-          "recent_confidence": 0.636
-        },
-        "historical_prior": {
-          "prev_minutes": 2750.0,
-          "prev_goal90": 0.098,
-          "prev_assist90": 0.164,
-          "goal_prior_used": 0.088,
-          "assist_prior_used": 0.143
-        },
-        "xp_breakdown": {
-          "appearance": 1.9,
-          "goals": 0.52,
-          "assists": 0.22,
-          "clean_sheet": 0.89,
-          "saves": 0,
-          "defensive": 0.46,
-          "bonus": 0.31,
-          "penalty": 0.0,
-          "conceded": -0.41,
-          "cards": -0.15,
-          "displayed_sum": 3.74,
-          "reconciled": true
-        },
-        "captain": false,
-        "vice": false,
-        "set_pieces": {
-          "penalty_taker_share": 0.0,
-          "penalty_role": "unknown",
-          "source": "none"
-        },
-        "confirmed_position": 2,
-        "confirmed_multiplier": 1,
-        "optimal_start": true,
-        "optimal_captain": false,
-        "optimal_vice": false
-      },
-      {
-        "id": 173,
-        "name": "Thomas",
-        "team_id": 7,
-        "team": "Coventry City",
-        "position": "DEF",
-        "price": 3.9,
-        "selling_price": 3.9,
-        "xp": 3.21,
-        "xp_low": 0,
-        "xp_high": 6.83,
-        "risk": "middels",
-        "volatility": 0.88,
-        "fixture": "IPS (A)",
-        "fixture_outlook": [
-          {
-            "gw": 20,
-            "label": "IPS A",
-            "difficulty": 2,
-            "difficulty_basis": "opponent-attack",
-            "xp": 3.21
-          },
-          {
-            "gw": 21,
-            "label": "EVE H",
-            "difficulty": 2,
-            "difficulty_basis": "opponent-attack",
-            "xp": 2.97
-          },
-          {
-            "gw": 22,
-            "label": "SUN A",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-attack",
-            "xp": 2.88
-          }
-        ],
-        "availability": 1.0,
-        "expected_minutes": 71.9,
-        "news": "",
-        "change": null,
-        "set_piece_role": {
-          "penalty_taker_share": 0,
-          "source_version": "2026-08-28-manual-v2"
-        },
-        "form": {
-          "season_multiplier": 0.928,
-          "recent_multiplier": 0.936,
-          "recent_xgi90": 0.013,
-          "recent_minutes": 630.0,
-          "recent_matches": 8,
-          "recent_confidence": 0.636
-        },
-        "historical_prior": {
-          "prev_minutes": 0.0,
-          "prev_goal90": 0.0,
-          "prev_assist90": 0.0,
-          "goal_prior_used": 0.055,
-          "assist_prior_used": 0.08
-        },
-        "xp_breakdown": {
-          "appearance": 1.65,
-          "goals": 0.1,
-          "assists": 0.07,
-          "clean_sheet": 0.96,
-          "saves": 0,
-          "defensive": 0.58,
-          "bonus": 0.17,
-          "penalty": 0.0,
-          "conceded": -0.32,
-          "cards": 0,
-          "displayed_sum": 3.21,
-          "reconciled": true
-        },
-        "captain": false,
-        "vice": false,
-        "set_pieces": {
-          "penalty_taker_share": 0.0,
-          "penalty_role": "unknown",
-          "source": "none"
-        },
-        "confirmed_position": 15,
-        "confirmed_multiplier": 0,
-        "optimal_start": true,
-        "optimal_captain": false,
-        "optimal_vice": false
-      },
-      {
-        "id": 8,
-        "name": "Calafiori",
-        "team_id": 1,
-        "team": "Arsenal",
-        "position": "DEF",
-        "price": 5.4,
-        "selling_price": 5.4,
-        "xp": 2.64,
-        "xp_low": 0,
-        "xp_high": 6.36,
-        "risk": "høy",
-        "volatility": 1.1,
-        "fixture": "BRE (H)",
-        "fixture_outlook": [
-          {
-            "gw": 20,
-            "label": "BRE H",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-attack",
-            "xp": 2.64
-          },
-          {
-            "gw": 21,
-            "label": "HUL A",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-attack",
-            "xp": 2.92
-          },
-          {
-            "gw": 22,
-            "label": "NEW H",
-            "difficulty": 4,
-            "difficulty_basis": "opponent-attack",
-            "xp": 2.57
-          }
-        ],
-        "availability": 1.0,
-        "expected_minutes": 55.6,
-        "news": "",
-        "change": null,
-        "set_piece_role": {
-          "penalty_taker_share": 0,
-          "source_version": "2026-08-28-manual-v2"
-        },
-        "form": {
-          "season_multiplier": 0.955,
-          "recent_multiplier": 0.97,
-          "recent_xgi90": 0.096,
-          "recent_minutes": 231.0,
-          "recent_matches": 8,
-          "recent_confidence": 0.391
-        },
-        "historical_prior": {
-          "prev_minutes": 1697.0,
-          "prev_goal90": 0.053,
-          "prev_assist90": 0.106,
-          "goal_prior_used": 0.054,
-          "assist_prior_used": 0.097
-        },
-        "xp_breakdown": {
-          "appearance": 1.44,
-          "goals": 0.25,
-          "assists": 0.32,
-          "clean_sheet": 0.83,
-          "saves": 0,
-          "defensive": 0.03,
-          "bonus": 0.16,
-          "penalty": 0.0,
-          "conceded": -0.28,
-          "cards": -0.1,
-          "other_model_components": -0.01,
-          "displayed_sum": 2.64,
-          "reconciled": true
-        },
-        "captain": false,
-        "vice": false,
-        "set_pieces": {
-          "penalty_taker_share": 0.0,
-          "penalty_role": "unknown",
-          "source": "none"
-        },
-        "confirmed_position": 3,
-        "confirmed_multiplier": 0,
-        "optimal_start": true,
-        "optimal_captain": false,
-        "optimal_vice": false
-      },
-      {
-        "id": 277,
-        "name": "Egan",
-        "team_id": 11,
-        "team": "Hull City",
-        "position": "DEF",
-        "price": 3.9,
-        "selling_price": 3.9,
-        "xp": 2.63,
-        "xp_low": 0,
-        "xp_high": 6.14,
-        "risk": "middels",
-        "volatility": 1.04,
-        "fixture": "NOT (A)",
-        "fixture_outlook": [
-          {
-            "gw": 20,
-            "label": "NOT A",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-attack",
-            "xp": 2.63
-          },
-          {
-            "gw": 21,
-            "label": "ARS H",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-attack",
-            "xp": 2.53
-          },
-          {
-            "gw": 22,
-            "label": "IPS A",
-            "difficulty": 2,
-            "difficulty_basis": "opponent-attack",
-            "xp": 3.09
-          }
-        ],
-        "availability": 1.0,
-        "expected_minutes": 67.8,
-        "news": "",
-        "change": null,
-        "set_piece_role": {
-          "penalty_taker_share": 0,
-          "source_version": "2026-08-28-manual-v2"
-        },
-        "form": {
-          "season_multiplier": 0.931,
-          "recent_multiplier": 0.986,
-          "recent_xgi90": 0.269,
-          "recent_minutes": 510.0,
-          "recent_matches": 8,
-          "recent_confidence": 0.586
-        },
-        "historical_prior": {
-          "prev_minutes": 482.0,
-          "prev_goal90": 0.0,
-          "prev_assist90": 0.0,
-          "goal_prior_used": 0.036,
-          "assist_prior_used": 0.052
-        },
-        "xp_breakdown": {
-          "appearance": 1.61,
-          "goals": 0.2,
-          "assists": 0.04,
-          "clean_sheet": 0.86,
-          "saves": 0,
-          "defensive": 0.36,
-          "bonus": 0.1,
-          "penalty": 0.0,
-          "conceded": -0.34,
-          "cards": -0.2,
-          "displayed_sum": 2.63,
-          "reconciled": true
-        },
-        "captain": false,
-        "vice": false,
-        "set_pieces": {
-          "penalty_taker_share": 0.0,
-          "penalty_role": "unknown",
-          "source": "none"
-        },
-        "confirmed_position": 13,
-        "confirmed_multiplier": 1,
-        "optimal_start": true,
-        "optimal_captain": false,
-        "optimal_vice": false
-      },
-      {
-        "id": 496,
-        "name": "Kinsky",
-        "team_id": 19,
-        "team": "Spurs",
-        "position": "GK",
-        "price": 4.5,
-        "selling_price": 4.5,
-        "xp": 3.51,
-        "xp_low": 0.17,
-        "xp_high": 6.85,
-        "risk": "middels",
-        "volatility": 0.74,
-        "fixture": "FUL (A)",
-        "fixture_outlook": [
-          {
-            "gw": 20,
-            "label": "FUL A",
-            "difficulty": 2,
-            "difficulty_basis": "opponent-attack",
-            "xp": 3.51
-          },
-          {
-            "gw": 21,
-            "label": "LEE H",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-attack",
-            "xp": 3.42
-          },
-          {
-            "gw": 22,
-            "label": "CRY A",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-attack",
-            "xp": 3.33
-          }
-        ],
-        "availability": 1.0,
-        "expected_minutes": 80.7,
-        "news": "",
-        "change": null,
-        "set_piece_role": {
-          "penalty_taker_share": 0,
-          "source_version": "2026-08-28-manual-v2"
-        },
-        "form": {
-          "season_multiplier": 0.903,
-          "recent_multiplier": 0.933,
-          "recent_xgi90": 0.0,
-          "recent_minutes": 630.0,
-          "recent_matches": 8,
-          "recent_confidence": 0.636
-        },
-        "historical_prior": {
-          "prev_minutes": 630.0,
-          "prev_goal90": 0.0,
-          "prev_assist90": 0.0,
-          "goal_prior_used": 0.006,
-          "assist_prior_used": 0.006
-        },
-        "xp_breakdown": {
-          "appearance": 1.9,
-          "goals": 0.01,
-          "assists": 0.01,
-          "clean_sheet": 1.17,
-          "saves": 0.43,
-          "defensive": 0,
-          "bonus": 0.25,
-          "penalty": 0.04,
-          "conceded": -0.3,
-          "cards": 0,
-          "displayed_sum": 3.51,
-          "reconciled": true
-        },
-        "captain": false,
-        "vice": false,
-        "set_pieces": {
-          "penalty_taker_share": 0.0,
-          "penalty_role": "unknown",
-          "source": "none"
-        },
-        "confirmed_position": 1,
-        "confirmed_multiplier": 1,
-        "optimal_start": true,
-        "optimal_captain": false,
-        "optimal_vice": false
-      }
-    ],
-    "bench": [
-      {
-        "id": 418,
-        "name": "Maguire",
-        "team_id": 16,
-        "team": "Man Utd",
-        "position": "DEF",
-        "price": 4.5,
-        "selling_price": 4.5,
-        "xp": 2.4,
-        "xp_low": 0,
-        "xp_high": 5.6,
-        "risk": "middels",
-        "volatility": 1.04,
-        "fixture": "NEW (H)",
-        "fixture_outlook": [
-          {
-            "gw": 20,
-            "label": "NEW H",
-            "difficulty": 4,
-            "difficulty_basis": "opponent-attack",
-            "xp": 2.4
-          },
-          {
-            "gw": 21,
-            "label": "AST A",
-            "difficulty": 4,
-            "difficulty_basis": "opponent-attack",
-            "xp": 2.19
-          },
-          {
-            "gw": 22,
-            "label": "LIV H",
-            "difficulty": 4,
-            "difficulty_basis": "opponent-attack",
-            "xp": 2.46
-          }
-        ],
-        "availability": 1.0,
-        "expected_minutes": 73.4,
-        "news": "",
-        "change": null,
-        "set_piece_role": {
-          "penalty_taker_share": 0,
-          "source_version": "2026-08-28-manual-v2"
-        },
-        "form": {
-          "season_multiplier": 0.937,
-          "recent_multiplier": 0.972,
-          "recent_xgi90": 0.194,
-          "recent_minutes": 526.0,
-          "recent_matches": 8,
-          "recent_confidence": 0.594
-        },
-        "historical_prior": {
-          "prev_minutes": 1649.0,
-          "prev_goal90": 0.055,
-          "prev_assist90": 0.109,
-          "goal_prior_used": 0.055,
-          "assist_prior_used": 0.099
-        },
-        "xp_breakdown": {
-          "appearance": 1.74,
-          "goals": 0.1,
-          "assists": 0.26,
-          "clean_sheet": 0.66,
-          "saves": 0,
-          "defensive": 0.25,
-          "bonus": 0.14,
-          "penalty": 0.0,
-          "conceded": -0.44,
-          "cards": -0.3,
-          "other_model_components": -0.01,
-          "displayed_sum": 2.4,
-          "reconciled": true
-        },
-        "set_pieces": {
-          "penalty_taker_share": 0.0,
-          "penalty_role": "unknown",
-          "source": "none"
-        },
-        "captain": false,
-        "vice": false,
-        "confirmed_position": 4,
-        "confirmed_multiplier": 1,
-        "optimal_start": true,
-        "optimal_captain": false,
-        "optimal_vice": false
-      },
-      {
-        "id": 569,
-        "name": "Gonzalo",
-        "team_id": 10,
-        "team": "Fulham",
-        "position": "FWD",
-        "price": 5.5,
-        "selling_price": 5.5,
-        "xp": 1.87,
-        "xp_low": 0,
-        "xp_high": 4.35,
-        "risk": "middels",
-        "volatility": 1.03,
-        "fixture": "SPU (H)",
-        "fixture_outlook": [
-          {
-            "gw": 20,
-            "label": "SPU H",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-defence",
-            "xp": 1.87
-          },
-          {
-            "gw": 21,
-            "label": "NEW A",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-defence",
-            "xp": 1.92
-          },
-          {
-            "gw": 22,
-            "label": "AST H",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-defence",
-            "xp": 1.85
-          }
-        ],
-        "availability": 1.0,
-        "expected_minutes": 54.8,
-        "news": "",
-        "change": null,
-        "set_piece_role": {
-          "penalty_taker_share": 0,
-          "source_version": "2026-08-28-manual-v2"
-        },
-        "form": {
-          "season_multiplier": 1.001,
-          "recent_multiplier": 1.001,
-          "recent_xgi90": 0.357,
-          "recent_minutes": 200.0,
-          "recent_matches": 8,
-          "recent_confidence": 0.357
-        },
-        "historical_prior": {
-          "prev_minutes": 0.0,
-          "prev_goal90": 0.0,
-          "prev_assist90": 0.0,
-          "goal_prior_used": 0.31,
-          "assist_prior_used": 0.15
-        },
-        "xp_breakdown": {
-          "appearance": 1.35,
-          "goals": 0.37,
-          "assists": 0.1,
-          "clean_sheet": 0.0,
-          "saves": 0,
-          "defensive": 0.0,
-          "bonus": 0.11,
-          "penalty": 0.0,
-          "conceded": 0,
-          "cards": -0.05,
-          "other_model_components": -0.01,
-          "displayed_sum": 1.87,
-          "reconciled": true
-        },
-        "set_pieces": {
-          "penalty_taker_share": 0.0,
-          "penalty_role": "unknown",
-          "source": "none"
-        },
-        "captain": false,
-        "vice": false,
-        "confirmed_position": 11,
-        "confirmed_multiplier": 1,
-        "optimal_start": false,
-        "optimal_captain": false,
-        "optimal_vice": false
-      },
-      {
-        "id": 488,
-        "name": "I.Sangaré",
-        "team_id": 18,
-        "team": "Nott'm Forest",
-        "position": "MID",
-        "price": 4.6,
-        "selling_price": 4.6,
-        "xp": 1.35,
-        "xp_low": 0,
-        "xp_high": 3.51,
-        "risk": "høy",
-        "volatility": 1.25,
-        "fixture": "HUL (H)",
-        "fixture_outlook": [
-          {
-            "gw": 20,
-            "label": "HUL H",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-defence",
-            "xp": 1.35
-          },
-          {
-            "gw": 21,
-            "label": "MAN A",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-defence",
-            "xp": 1.28
-          },
-          {
-            "gw": 22,
-            "label": "BOU H",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-defence",
-            "xp": 1.36
-          }
-        ],
-        "availability": 1.0,
-        "expected_minutes": 33.9,
-        "news": "",
-        "change": null,
-        "set_piece_role": {
-          "penalty_taker_share": 0,
-          "source_version": "2026-08-28-manual-v2"
-        },
-        "form": {
-          "season_multiplier": 0.958,
-          "recent_multiplier": 0.974,
-          "recent_xgi90": 0.165,
-          "recent_minutes": 325.0,
-          "recent_matches": 8,
-          "recent_confidence": 0.474
-        },
-        "historical_prior": {
-          "prev_minutes": 2073.0,
-          "prev_goal90": 0.087,
-          "prev_assist90": 0.087,
-          "goal_prior_used": 0.121,
-          "assist_prior_used": 0.115
-        },
-        "xp_breakdown": {
-          "appearance": 0.95,
-          "goals": 0.14,
-          "assists": 0.15,
-          "clean_sheet": 0.09,
-          "saves": 0,
-          "defensive": 0.0,
-          "bonus": 0.15,
-          "penalty": 0.0,
-          "conceded": 0,
-          "cards": -0.14,
-          "other_model_components": 0.01,
-          "displayed_sum": 1.35,
-          "reconciled": true
-        },
-        "set_pieces": {
-          "penalty_taker_share": 0.0,
-          "penalty_role": "unknown",
-          "source": "none"
-        },
-        "captain": false,
-        "vice": false,
-        "confirmed_position": 8,
-        "confirmed_multiplier": 1,
-        "optimal_start": false,
-        "optimal_captain": false,
-        "optimal_vice": false
-      },
-      {
-        "id": 497,
-        "name": "Dubravka",
-        "team_id": 19,
-        "team": "Spurs",
-        "position": "GK",
-        "price": 3.8,
-        "selling_price": 3.8,
-        "xp": 0.0,
-        "xp_low": 0,
-        "xp_high": 0.76,
-        "risk": "lav",
-        "volatility": 0.59,
-        "fixture": "FUL (A)",
-        "fixture_outlook": [
-          {
-            "gw": 20,
-            "label": "FUL A",
-            "difficulty": 2,
-            "difficulty_basis": "opponent-attack",
-            "xp": 0.0
-          },
-          {
-            "gw": 21,
-            "label": "LEE H",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-attack",
-            "xp": 0.0
-          },
-          {
-            "gw": 22,
-            "label": "CRY A",
-            "difficulty": 3,
-            "difficulty_basis": "opponent-attack",
-            "xp": 0.0
-          }
-        ],
-        "availability": 0.0,
-        "expected_minutes": 0.0,
-        "news": "Knee injury - Expected back 3 Jan",
-        "change": null,
-        "set_piece_role": {
-          "penalty_taker_share": 0,
-          "source_version": "2026-08-28-manual-v2"
-        },
-        "form": {
-          "season_multiplier": 1.0,
-          "recent_multiplier": 1.0,
-          "recent_xgi90": 0.0,
-          "recent_minutes": 0.0,
-          "recent_matches": 8,
-          "recent_confidence": 0.0
-        },
-        "historical_prior": {
-          "prev_minutes": 3150.0,
-          "prev_goal90": 0.0,
-          "prev_assist90": 0.0,
-          "goal_prior_used": 0.003,
-          "assist_prior_used": 0.003
-        },
-        "xp_breakdown": {
-          "appearance": 0.0,
-          "goals": 0.0,
-          "assists": 0.0,
-          "clean_sheet": 0.0,
-          "saves": 0.0,
-          "defensive": 0,
-          "bonus": 0.0,
-          "penalty": 0.0,
-          "conceded": 0.0,
-          "cards": 0,
-          "displayed_sum": 0.0,
-          "reconciled": true
-        },
-        "set_pieces": {
-          "penalty_taker_share": 0.0,
-          "penalty_role": "unknown",
-          "source": "none"
-        },
-        "captain": false,
-        "vice": false,
-        "confirmed_position": 12,
-        "confirmed_multiplier": 0,
-        "optimal_start": false,
-        "optimal_captain": false,
-        "optimal_vice": false
-      }
-    ],
-    "formation": "4-4-2",
-    "captain_id": 411,
-    "vice_id": 453,
-    "expected_team_score": 44.71,
-    "pairs": [
-      {
-        "out": {
-          "id": 428,
-          "name": "Cunha",
-          "team_id": 16,
-          "team": "Man Utd",
-          "position": "MID",
-          "price": 7.6,
-          "selling_price": 7.6,
-          "xp": 1.36,
-          "xp_low": 0,
-          "xp_high": 4.16,
-          "risk": "høy",
-          "volatility": 1.6,
-          "fixture": "Newcastle (H)",
-          "fixture_outlook": [
-            {
-              "gw": 20,
-              "label": "NEW H",
-              "difficulty": 2,
-              "difficulty_basis": "opponent-defence",
-              "xp": 1.36
-            },
-            {
-              "gw": 21,
-              "label": "AST A",
-              "difficulty": 4,
-              "difficulty_basis": "opponent-defence",
-              "xp": 1.81
-            },
-            {
-              "gw": 22,
-              "label": "LIV H",
-              "difficulty": 3,
-              "difficulty_basis": "opponent-defence",
-              "xp": 2.26
-            }
-          ],
-          "availability": 0.5,
-          "expected_minutes": 24.7,
-          "news": "Unspecified injury - 50% chance of playing",
-          "change": "out",
-          "set_piece_role": {
-            "penalty_taker_share": 0,
-            "source_version": "2026-08-28-manual-v2"
-          },
-          "form": {
-            "season_multiplier": 0.999,
-            "recent_multiplier": 1.021,
-            "recent_xgi90": 0.604,
-            "recent_minutes": 135.0,
-            "recent_matches": 8,
-            "recent_confidence": 0.273
-          },
-          "historical_prior": {
-            "prev_minutes": 2493.0,
-            "prev_goal90": 0.361,
-            "prev_assist90": 0.144,
-            "goal_prior_used": 0.318,
-            "assist_prior_used": 0.154
-          },
-          "xp_breakdown": {
-            "appearance": 0.57,
-            "goals": 0.42,
-            "assists": 0.22,
-            "clean_sheet": 0.06,
-            "saves": 0,
-            "defensive": 0.0,
-            "bonus": 0.09,
-            "penalty": 0.0,
-            "conceded": 0,
-            "cards": 0,
-            "displayed_sum": 1.36,
-            "reconciled": true
-          },
-          "set_pieces": {
-            "penalty_taker_share": 0.0,
-            "penalty_role": "unknown",
-            "source": "none"
-          }
-        },
-        "in": {
-          "id": 453,
-          "name": "Barnes",
-          "team_id": 17,
-          "team": "Newcastle",
-          "position": "MID",
-          "price": 6.8,
-          "selling_price": null,
-          "xp": 5.68,
-          "xp_low": 0,
-          "xp_high": 11.76,
-          "risk": "middels",
-          "volatility": 0.84,
-          "fixture": "Man Utd (A)",
-          "fixture_outlook": [
-            {
-              "gw": 20,
-              "label": "MAN A",
-              "difficulty": 3,
-              "difficulty_basis": "opponent-defence",
-              "xp": 5.68
-            },
-            {
-              "gw": 21,
-              "label": "FUL H",
-              "difficulty": 3,
-              "difficulty_basis": "opponent-defence",
-              "xp": 5.41
-            },
-            {
-              "gw": 22,
-              "label": "ARS A",
-              "difficulty": 3,
-              "difficulty_basis": "opponent-defence",
-              "xp": 5.51
-            }
-          ],
-          "availability": 1.0,
-          "expected_minutes": 80.5,
-          "news": "",
-          "change": "in",
-          "set_piece_role": {
-            "penalty_taker_share": 0,
-            "source_version": "2026-08-28-manual-v2"
-          },
-          "form": {
-            "season_multiplier": 1.018,
-            "recent_multiplier": 1.074,
-            "recent_xgi90": 0.744,
-            "recent_minutes": 609.0,
-            "recent_matches": 8,
-            "recent_confidence": 0.628
-          },
-          "historical_prior": {
-            "prev_minutes": 1951.0,
-            "prev_goal90": 0.323,
-            "prev_assist90": 0.046,
-            "goal_prior_used": 0.284,
-            "assist_prior_used": 0.088
-          },
-          "xp_breakdown": {
-            "appearance": 1.84,
-            "goals": 2.41,
-            "assists": 0.55,
-            "clean_sheet": 0.23,
-            "saves": 0,
-            "defensive": 0.1,
-            "bonus": 0.6,
-            "penalty": 0.0,
-            "conceded": 0,
-            "cards": -0.05,
-            "displayed_sum": 5.68,
-            "reconciled": true
-          },
-          "set_pieces": {
-            "penalty_taker_share": 0.0,
-            "penalty_role": "unknown",
-            "source": "none"
-          }
-        }
-      },
-      {
-        "out": {
-          "id": 557,
-          "name": "Tzolis",
-          "team_id": 1,
-          "team": "Arsenal",
-          "position": "MID",
-          "price": 6.0,
-          "selling_price": 6.0,
-          "xp": 2.37,
-          "xp_low": 0,
-          "xp_high": 5.7,
-          "risk": "høy",
-          "volatility": 1.1,
-          "fixture": "Brentford (H)",
-          "fixture_outlook": [
-            {
-              "gw": 20,
-              "label": "BRE H",
-              "difficulty": 2,
-              "difficulty_basis": "opponent-defence",
-              "xp": 2.37
-            },
-            {
-              "gw": 21,
-              "label": "HUL A",
-              "difficulty": 3,
-              "difficulty_basis": "opponent-defence",
-              "xp": 2.45
-            },
-            {
-              "gw": 22,
-              "label": "NEW H",
-              "difficulty": 2,
-              "difficulty_basis": "opponent-defence",
-              "xp": 2.43
-            }
-          ],
-          "availability": 1.0,
-          "expected_minutes": 47.4,
-          "news": "",
-          "change": "out",
-          "set_piece_role": {
-            "penalty_taker_share": 0,
-            "source_version": "2026-08-28-manual-v2"
-          },
-          "form": {
-            "season_multiplier": 0.997,
-            "recent_multiplier": 1.049,
-            "recent_xgi90": 0.662,
-            "recent_minutes": 391.0,
-            "recent_matches": 8,
-            "recent_confidence": 0.521
-          },
-          "historical_prior": {
-            "prev_minutes": 326.0,
-            "prev_goal90": 0.0,
-            "prev_assist90": 0.0,
-            "goal_prior_used": 0.147,
-            "assist_prior_used": 0.132
-          },
-          "xp_breakdown": {
-            "appearance": 1.24,
-            "goals": 0.45,
-            "assists": 0.42,
-            "clean_sheet": 0.18,
-            "saves": 0,
-            "defensive": 0.0,
-            "bonus": 0.24,
-            "penalty": 0.0,
-            "conceded": 0,
-            "cards": -0.15,
-            "other_model_components": -0.01,
-            "displayed_sum": 2.37,
-            "reconciled": true
-          },
-          "set_pieces": {
-            "penalty_taker_share": 0.0,
-            "penalty_role": "unknown",
-            "source": "none"
-          }
-        },
-        "in": {
-          "id": 124,
-          "name": "Groß",
-          "team_id": 5,
-          "team": "Brighton",
-          "position": "MID",
-          "price": 6.4,
-          "selling_price": null,
-          "xp": 5.33,
-          "xp_low": 0,
-          "xp_high": 10.83,
-          "risk": "middels",
-          "volatility": 0.8,
-          "fixture": "Bournemouth (H)",
-          "fixture_outlook": [
-            {
-              "gw": 20,
-              "label": "BOU H",
-              "difficulty": 3,
-              "difficulty_basis": "opponent-defence",
-              "xp": 5.33
-            },
-            {
-              "gw": 21,
-              "label": "BRE A",
-              "difficulty": 3,
-              "difficulty_basis": "opponent-defence",
-              "xp": 4.84
-            },
-            {
-              "gw": 22,
-              "label": "MAN H",
-              "difficulty": 2,
-              "difficulty_basis": "opponent-defence",
-              "xp": 5.06
-            }
-          ],
-          "availability": 1.0,
-          "expected_minutes": 80.7,
-          "news": "",
-          "change": "in",
-          "set_piece_role": {
-            "penalty_taker_share": 0,
-            "source_version": "2026-08-28-manual-v2"
-          },
-          "form": {
-            "season_multiplier": 1.033,
-            "recent_multiplier": 1.062,
-            "recent_xgi90": 0.676,
-            "recent_minutes": 630.0,
-            "recent_matches": 8,
-            "recent_confidence": 0.636
-          },
-          "historical_prior": {
-            "prev_minutes": 1636.0,
-            "prev_goal90": 0.055,
-            "prev_assist90": 0.33,
-            "goal_prior_used": 0.106,
-            "assist_prior_used": 0.277
-          },
-          "xp_breakdown": {
-            "appearance": 1.87,
-            "goals": 1.45,
-            "assists": 1.18,
-            "clean_sheet": 0.31,
-            "saves": 0,
-            "defensive": 0.13,
-            "bonus": 0.6,
-            "penalty": 0.0,
-            "conceded": 0,
-            "cards": -0.2,
-            "other_model_components": -0.01,
-            "displayed_sum": 5.33,
-            "reconciled": true
-          },
-          "set_pieces": {
-            "penalty_taker_share": 0.0,
-            "penalty_role": "unknown",
-            "source": "none"
-          }
-        }
-      }
-    ],
-    "action_kind": "double",
-    "hit": 4
-  },
-  "plan_intelligence": {
-    "version": "1.0",
-    "horizon_gws": [
-      20,
-      21,
-      22,
-      23
-    ],
-    "purpose": "Forklare den beste fler-GW-ruten, budsjett, FT og hva som kan endre planen.",
-    "rolling_plan": true,
-    "start_free_transfers": 1
-  },
-  "final_transfer_gate": {
-    "version": "2.4-package-aware",
-    "production_approved": true,
-    "verdict": "WAIT / RECHECK",
-    "authoritative_headline": "VENT – SJEKK IGJEN",
-    "confidence": 0.74,
-    "selected_action_kind": "double",
-    "selected_action_label": "Cunha → Barnes + Tzolis → Groß",
-    "selected_action_score": 5.991,
-    "selected_action_hit": 4,
-    "production_margin_vs_bank": 22.12,
-    "early_season_uncertainty_penalty": 0,
-    "adjusted_margin_vs_bank": 22.12,
-    "candidate_1_vs_2_edge_gap": 0.64,
-    "robustness": "ROBUST",
-    "timing_recommendation": null,
-    "option_value_total": 1.178,
-    "bench_adjusted_next_gw_gain": 2.47,
-    "transfer_necessity": "FORNUFTIG",
-    "transfer_necessity_score": 4.53,
-    "regret_make_transfer": 0.56,
-    "regret_save_ft": 0.83,
-    "regret_verdict": "BYTT HAR LAVERE ANGERRISIKO",
-    "blockers": [],
-    "warnings": [
-      "Trekket er fornuftig, men ikke så nødvendig at andre varselsignaler kan ignoreres.",
-      "Det er høy verdi i å vente på mer lag-/skadeinformasjon."
-    ],
-    "go_triggers": [],
-    "recheck_conditions": [
-      "Kjør ny vurdering etter siste skade-/lagnytt før deadline."
-    ],
-    "next_action": "Vent med å bekrefte. Kjør ny vurdering når recheck-punktene er oppdatert.",
-    "rule": "The common action surface selects one package. Final Gate may downgrade it to WAIT/NO-GO, never promote a production-rejected transfer."
-  },
-  "final_transfer_duel": {
-    "version": "2.2-common-action-surface",
-    "affects_transfer_ranking": false,
-    "production_approved": true,
-    "verdict": "WAIT / RECHECK",
-    "confidence": 0.74,
-    "selected_action_kind": "double",
-    "selected_action_label": "Cunha → Barnes + Tzolis → Groß",
-    "rows": [
-      {
-        "kind": "double",
-        "rank": 1,
-        "label": "Cunha → Barnes + Tzolis → Groß",
-        "selected": true,
-        "score_vs_bank": 5.991,
-        "hit": 4,
-        "next_gw_gain_after_cost": 2.24,
-        "three_gw_gain_after_cost": 13.53,
-        "plan_gain_after_cost": 13.53,
-        "reliability": 1.0,
-        "bank_after": 0.4,
-        "free_transfers_next_gw": 1
-      },
-      {
-        "kind": "single",
-        "rank": 2,
-        "label": "Cunha → Barnes",
-        "selected": false,
-        "score_vs_bank": 4.739,
-        "hit": 0,
-        "next_gw_gain_after_cost": 3.31,
-        "three_gw_gain_after_cost": 9.61,
-        "plan_gain_after_cost": 9.61,
-        "reliability": 0.81,
-        "bank_after": 0.8,
-        "free_transfers_next_gw": 1
-      },
-      {
-        "kind": "bank",
-        "rank": 3,
-        "label": "SPAR GRATISBYTTET",
-        "selected": false,
-        "score_vs_bank": 0.0,
-        "hit": 0,
-        "next_gw_gain_after_cost": 0.0,
-        "three_gw_gain_after_cost": 0.0,
-        "plan_gain_after_cost": 0.0,
-        "reliability": 1.0,
-        "bank_after": 0.0,
-        "free_transfers_next_gw": 2
-      }
-    ],
-    "winner_vs_runner_up_gap": 1.25,
-    "warnings": [
-      "Trekket er fornuftig, men ikke så nødvendig at andre varselsignaler kan ignoreres.",
-      "Det er høy verdi i å vente på mer lag-/skadeinformasjon."
-    ],
-    "blockers": [],
-    "explanation": "Sammenligner SPAR, beste enkeltbytte og optimalisererens pakke på samme kostnadsjusterte flate.",
-    "rule": "Rangeringen velger ett forslag. Final Gate avgjør om det er trygt å gjennomføre nå."
-  },
-  "deadline_lock": {
-    "version": "1.1-package-aware",
-    "affects_transfer_ranking": false,
-    "production_approved": true,
-    "verdict": "UNLOCKED ONLY AFTER RECHECK",
-    "headline": "VENT – SJEKK IGJEN",
-    "selected_action_kind": "double",
-    "selected_action_label": "Cunha → Barnes + Tzolis → Groß",
-    "selected_action_hit": 4,
-    "confidence_score": 0.81,
-    "necessity": "FORNUFTIG",
-    "regret_make_transfer": 0.56,
-    "regret_save_ft": 0.83,
-    "information_value": 0.9,
-    "budget_lock_risk": 0.01,
-    "blockers": [],
-    "warnings": [
-      "Mer informasjon har høy verdi og prisrisikoen forsvarer ikke tidlig handling.",
-      "Final Gate ber fortsatt om ny kontroll."
-    ],
-    "rule": "Deadline Lock evaluates the one selected action and may downgrade it, never promote a production-rejected transfer."
   }
 }
